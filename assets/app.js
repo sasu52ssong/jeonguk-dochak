@@ -12,7 +12,7 @@
   };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
   function fmtNum(n) { return Number(n || 0).toLocaleString('ko-KR'); }
-  function won(n) { return Math.round(n || 0).toLocaleString('ko-KR') + '원'; }
+  function won(n) { return Math.round(n || 0).toLocaleString('ko-KR') + (STATE.lang === 'ko' ? '원' : ' KRW'); }
   function pad2(n) { return (n < 10 ? '0' : '') + n; }
   function hhmm(min) { min = Math.round(min); var h = Math.floor(min / 60) % 24, m = min % 60; return pad2(h) + ':' + pad2(m); }
   function durTxt(min) {
@@ -229,8 +229,8 @@
     dGoogle: ['구글 지도', 'Google Maps', 'Googleマップ', '谷歌地图'],
     dCopy: ['링크 복사', 'Copy link', 'リンクをコピー', '复制链接'],
     dCopied: ['링크를 복사했어요', 'Link copied', 'リンクをコピーしました', '已复制链接'],
-    dAddRoute: ['＋ 동선', '＋ Route', '＋コース', '＋路线'],
-    dInRoute: ['✓ 동선 담김', '✓ In route', '✓ 追加済み', '✓ 已加入'],
+    dAddRoute: ['＋ 내 동선 담기', '＋ Add to my route', '＋コースに追加', '＋加入我的路线'],
+    dInRoute: ['✓ 내 동선 담김', '✓ In my route', '✓ 追加済み', '✓ 已加入'],
     dSnsYt: ['YouTube에서 보기', 'Watch on YouTube', 'YouTubeで見る', '在YouTube观看'],
     dSnsIg: ['Instagram에서 보기', 'View on Instagram', 'Instagramで見る', '在Instagram查看'],
     dMin: ['분', 'min', '分', '分钟'],
@@ -238,7 +238,117 @@
     close: ['닫기', 'Close', '閉じる', '关闭'],
     goHub: ['허브로', 'Hub', 'ハブへ', '返回首页'],
     all: ['전체', 'All', 'すべて', '全部'],
-    searchPh: ['장소·주소·키워드 검색 (예: 해변, 시장, 궁)', 'Search places, addresses or keywords', '場所・住所・キーワード検索（例：海辺、市場、宮）', '搜索地点、地址或关键词（例：海滩、市场、宫）']
+    searchPh: ['장소·주소·키워드 검색 (예: 해변, 시장, 궁)', 'Search places, addresses or keywords', '場所・住所・キーワード検索（例：海辺、市場、宮）', '搜索地点、地址或关键词（例：海滩、市场、宫）'],
+    largeToggle: ['큰 글씨', 'Large text', '大きい文字', '大字体'],
+    easybarHint: ['어린이·어르신도 편하게 — 글자를 크게', 'Easy reading for kids and seniors — bigger text', 'お子様・ご年配の方にも読みやすく — 文字を大きく', '孩子和长辈也能轻松阅读 — 字体放大'],
+    top6Title: ['🔥 인기 여행지 TOP 6', '🔥 Top 6 popular spots', '🔥 人気スポットTOP 6', '🔥 热门景点 TOP 6'],
+    top6Sub: ['{0} 기준 — 카드를 누르면 장소 상세가 열립니다.', 'Based on {0} — tap a card to open its details.', '{0}基準 — カードを押すと詳細が開きます。', '以{0}为基准 — 点击卡片打开详情。'],
+    quickMap: ['지도에서 코스 그리기', 'Draw a route on the map', '地図でコースを描く', '在地图上规划路线'],
+    quickItin: ['맞춤 일정 만들기', 'Build a custom itinerary', 'おまかせ日程を作る', '定制行程'],
+    startMapToast: ['지도의 핀이나 카드의 ＋ 내 동선 담기를 누르면 순서대로 코스가 담깁니다.', 'Tap a map pin or “＋ Add to my route” on a card to build a route in order.', '地図のピンやカードの「＋コースに追加」を押すと順番にコースができます。', '点击地图标记或卡片上的“＋加入路线”即可按顺序规划路线。'],
+    startItinToast: ['맞춤 일정에서 간편/상세 01~09 조건을 골라 일정을 만들어 보세요.', 'Choose quick or detailed 01–09 options to build your itinerary.', 'おまかせ日程で「かんたん／詳細01〜09」の条件を選んでみましょう。', '在定制行程中选择简单/详细01~09条件来生成行程吧。'],
+    tileSpot: ['명소', 'Attractions', '観光名所', '景点'],
+    tileEat: ['맛집·카페', 'Food & Café', 'グルメ・カフェ', '美食·咖啡'],
+    tileStay: ['숙소·예약', 'Stays & booking', '宿泊・予約', '住宿·预订'],
+    tileAct: ['액티비티', 'Activities', 'アクティビティ', '体验活动'],
+    tilePet: ['🐶 반려견 여행', '🐶 Pet travel', '🐶 犬連れ旅', '🐶 携宠旅行'],
+    tileCalc: ['경비 계산기', 'Cost calculator', '費用計算', '费用计算'],
+    tilePartner: ['업체 입점·제휴', 'List your business', '掲載・提携', '商家入驻·合作'],
+    petChip: ['🐶 반려견 동반', '🐶 Dog-friendly', '🐶 犬同伴可', '🐶 可带宠物'],
+    nearMe: ['📍 내 주변 거리', '📍 Near me', '📍 現在地周辺', '📍 我附近的距离'],
+    distAll: ['거리 전체', 'Any distance', '距離すべて', '全部距离'],
+    dist5: ['5km 이내', 'Within 5 km', '5km以内', '5公里内'],
+    dist10: ['10km 이내', 'Within 10 km', '10km以内', '10公里内'],
+    dist20: ['20km 이내', 'Within 20 km', '20km以内', '20公里内'],
+    dist50: ['50km 이내', 'Within 50 km', '50km以内', '50公里内'],
+    distNote: ['📏 {0} 이내 · 기준: {1}', '📏 Within {0} · from {1}', '📏 {0}以内・基準：{1}', '📏 {0}以内 · 基准：{1}'],
+    distRefGeo: ['내 위치', 'my location', '現在地', '我的位置'],
+    distRefCenter: ['지역 중심', 'the region center', '地域の中心', '地区中心'],
+    geoOk: ['내 위치를 기준으로 거리를 계산했어요', 'Now measuring distances from your location', '現在地を基準に距離を計算しました', '已按您的位置计算距离'],
+    geoDenied: ['위치를 확인할 수 없어요. 지역 중심을 기준으로 계산합니다.', 'Location unavailable — using the region center instead.', '位置情報を取得できません。地域の中心で計算します。', '无法获取位置，将以地区中心为基准计算。'],
+    itinSimple: ['간편', 'Quick', 'かんたん', '简单'],
+    itinDetail: ['상세 01~09', 'Detail 01–09', '詳細 01〜09', '详细 01~09'],
+    dOrigin: ['출발 위치', 'Starting point', '出発地点', '出发地点'],
+    dOriginCenter: ['지역 중심', 'Region center', '地域の中心', '地区中心'],
+    dWeather: ['오늘 날씨', 'Today\'s weather', '今日の天気', '今天天气'],
+    dSpan: ['기간', 'Duration', '日数', '天数'],
+    dTheme: ['여행 취향', 'Travel tastes', '旅の好み', '旅行偏好'],
+    dTransport: ['이동 수단', 'Transport', '移動手段', '交通方式'],
+    dPeople: ['여행 인원', 'Travelers', '人数', '出行人数'],
+    dBudget: ['예산 수준', 'Budget level', '予算レベル', '预算水平'],
+    dStart: ['출발 시각', 'Departure time', '出発時刻', '出发时间'],
+    dAges: ['연령대', 'Age groups', '年齢層', '年龄层'],
+    multi: ['복수 선택', 'multi-select', '複数選択', '可多选'],
+    w_clear: ['☀️ 맑음', '☀️ Clear', '☀️ 晴れ', '☀️ 晴'],
+    w_rain: ['🌨️ 눈·비 — 실내 우선', '🌨️ Rain/snow — indoors first', '🌨️ 雨・雪 — 屋内優先', '🌨️ 雨雪 — 室内优先'],
+    w_cold: ['🥶 한파 — 실내 우선', '🥶 Cold wave — indoors first', '🥶 寒波 — 屋内優先', '🥶 寒潮 — 室内优先'],
+    t_car: ['🚗 자동차', '🚗 Car', '🚗 車', '🚗 自驾'],
+    t_bus: ['🚌 대중교통', '🚌 Public transit', '🚌 公共交通', '🚌 公共交通'],
+    t_walk: ['🚶 도보', '🚶 Walking', '🚶 徒歩', '🚶 步行'],
+    p_1: ['1명', '1', '1人', '1人'],
+    p_2: ['2명', '2', '2人', '2人'],
+    p_34: ['3~4명', '3–4', '3〜4人', '3~4人'],
+    p_5: ['5명+', '5+', '5人+', '5人+'],
+    b_save: ['알뜰', 'Budget', '節約', '实惠'],
+    b_normal: ['보통', 'Standard', 'ふつう', '普通'],
+    b_rich: ['여유', 'Comfort', 'ゆとり', '宽裕'],
+    a_infant: ['영유아', 'Infant', '乳幼児', '婴幼儿'],
+    a_kid: ['어린이', 'Kids', '子ども', '儿童'],
+    a_teen: ['청소년', 'Teens', '中高生', '青少年'],
+    a_adult: ['성인', 'Adults', '大人', '成人'],
+    a_senior: ['시니어', 'Seniors', 'シニア', '长者'],
+    th_dog: ['🐶 반려견 동반', '🐶 With a dog', '🐶 犬同伴', '🐶 携宠出游'],
+    th_night: ['🌃 야경', '🌃 Night view', '🌃 夜景', '🌃 夜景'],
+    tabHome: ['홈', 'Home', 'ホーム', '首页'],
+    tabMap: ['지도', 'Map', '地図', '地图'],
+    tabItin: ['맞춤 일정', 'Itinerary', 'おまかせ日程', '定制行程'],
+    tabTrip: ['내 여행', 'My trips', 'マイ旅行', '我的旅行'],
+    tabMenu: ['메뉴', 'Menu', 'メニュー', '菜单'],
+    needRegion: ['시·도를 먼저 골라 주세요.', 'Pick a region first.', '先に市・道を選んでください。', '请先选择市·道。'],
+    menuTitle: ['메뉴', 'Menu', 'メニュー', '菜单'],
+    menuDisplay: ['화면', 'Display', '画面', '显示'],
+    menuTheme: ['🌙 다크/라이트', '🌙 Dark/Light', '🌙 ダーク/ライト', '🌙 深色/浅色'],
+    menuBig: ['🔍 큰 글씨', '🔍 Large text', '🔍 大きい文字', '🔍 大字体'],
+    menuLang: ['언어', 'Language', '言語', '语言'],
+    menuGo: ['바로가기', 'Shortcuts', 'ショートカット', '快捷入口'],
+    menuMore: ['더 보기', 'More', 'その他', '更多'],
+    cardEdit: ['✏️ 정보 수정·폐업 제보', '✏️ Fix info / report closed', '✏️ 情報修正・閉店報告', '✏️ 修改信息·报告停业'],
+    cardBook: ['예약·문의 확인 ↗', 'Reserve / inquire ↗', '予約・問い合わせ ↗', '预订·咨询 ↗'],
+    dirNv: ['네이버', 'Naver', 'Naver', 'Naver'],
+    dirKk: ['카카오', 'Kakao', 'Kakao', 'Kakao'],
+    dirGg: ['구글', 'Google', 'Google', 'Google'],
+    sortDist: ['거리순', 'Nearest', '近い順', '距离最近'],
+    myTripTitle: ['내 여행', 'My trips', 'マイ旅行', '我的旅行'],
+    myTripEmpty: ['아직 저장된 동선·일정·제보가 없어요. 시·도를 고르고 동선을 담아 보세요.', 'No saved routes, itineraries or reports yet. Pick a region and start a route.', '保存されたコース・日程・報告はまだありません。市・道を選んでコースを作ってみましょう。', '还没有保存的路线、行程或报告。选择市·道并开始规划路线吧。'],
+    myTripRoutes: ['저장된 동선', 'Saved routes', '保存されたコース', '已保存的路线'],
+    myTripItins: ['최근 일정', 'Recent itinerary', '最近の日程', '最近行程'],
+    myTripInqs: ['내가 남긴 제보', 'My reports', '送った報告', '我提交的报告'],
+    myTripOpen: ['이어서 보기', 'Open', '開く', '继续查看'],
+    myTripRouteN: ['{0}곳', '{0} places', '{0}か所', '{0}处'],
+    inquiryTitle: ['정보 수정·폐업 제보', 'Fix info / report closed', '情報修正・閉店報告', '修改信息·报告停业'],
+    inquiryDesc: ['잘못된 정보나 폐업한 장소를 알려 주세요. 접수 내용은 이 기기에 저장되고 관리자 확인 후 반영됩니다.', 'Tell us about wrong info or a closed place. Reports are saved on this device and reviewed by an admin.', '誤った情報や閉店した場所をお知らせください。内容はこの端末に保存され、管理者確認後に反映されます。', '请告知错误信息或已停业地点。内容会保存在本设备，经管理员确认后处理。'],
+    inquiryPlace: ['장소명', 'Place name', '場所名', '地点名称'],
+    inquiryType: ['제보 유형', 'Report type', '報告の種類', '报告类型'],
+    inquiryType1: ['정보 수정', 'Info correction', '情報修正', '信息修改'],
+    inquiryType2: ['폐업 제보', 'Permanently closed', '閉店報告', '报告停业'],
+    inquiryContact: ['연락처(선택)', 'Contact (optional)', '連絡先（任意）', '联系方式(可选)'],
+    inquiryMsg: ['내용', 'Details', '内容', '内容'],
+    inquirySubmit: ['제보 보내기', 'Send report', '報告を送る', '提交报告'],
+    inquiryNeedPlace: ['장소명을 입력해 주세요.', 'Please enter the place name.', '場所名を入力してください。', '请填写地点名称。'],
+    inquiryNeedMsg: ['내용을 입력해 주세요.', 'Please enter the details.', '内容を入力してください。', '请填写内容。'],
+    inquiryDone: ['제보가 접수되었습니다', 'Report received', '報告を受け付けました', '报告已受理'],
+    inquiryDoneBody: ['접수번호 {0} · 확인 후 반영하겠습니다.', 'Reference {0} · We will review and update.', '受付番号{0}・確認後に反映します。', '受理编号{0} · 确认后更新。'],
+    verifyTitle: ['7대 검증', '7-point check', '7つの検証', '7项核验'],
+    verify1: ['① 공식·공개 출처', '① Official/public source', '① 公式・公開の出典', '① 官方·公开来源'],
+    verify2: ['② 실좌표(위도·경도)', '② Real coordinates', '② 実座標（緯度・経度）', '② 实际坐标(经纬度)'],
+    verify3: ['③ 영업시간', '③ Hours', '③ 営業時間', '③ 营业时间'],
+    verify4: ['④ 주차 정보', '④ Parking', '④ 駐車場情報', '④ 停车信息'],
+    verify5: ['⑤ 요금·가격대', '⑤ Fees & price', '⑤ 料金・価格帯', '⑤ 费用·价格'],
+    verify6: ['⑥ 실사진', '⑥ Real photo', '⑥ 実写真', '⑥ 实景照片'],
+    verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
+    parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
+    sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
+    footMeta: ['전국도착 v2 · 강원 892곳(강원도착) · 제주 238곳(제주도착) · 15개 시·도 665곳 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v2 · Gangwon 892 (Gangwon Dochak) · Jeju 238 (Jeju Dochak) · 665 places added across 15 regions · Coordinates OpenStreetMap · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v2・江原892（江原到着）・済州238（済州到着）・15市・道665か所を拡充・座標OpenStreetMap・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v2 · 江原892处(江原到达) · 济州238处(济州到达) · 15个市·道扩充665处 · 坐标OpenStreetMap · 照片Google地图·维基共享资源 · 2026.12']
   };
   function t(key) {
     var row = T[key];
@@ -281,17 +391,22 @@
     group: 'all',
     regionId: null, region: null,
     loading: false,
-    filters: { district: 'all', cat: 'all', q: '', sort: 'rec' },
+    filters: { district: 'all', cat: 'all', q: '', sort: 'rec', distKm: 0, pet: false },
+    geo: null,
     limit: 24, selectedId: null,
     route: [], routeData: null, routeSeq: 0, routeTimer: null,
-    itin: { days: 1, theme: 'all', who: 'any' }, itinIds: [], itinData: null,
+    itin: { days: 1, theme: 'all', who: 'any' }, itinMode: 'simple',
+    itinDetail: { origin: 'all', weather: 'clear', span: '1', themes: ['any'], transport: 'car', people: '2', budget: 'normal', startTime: '09:00', ages: ['kid'] },
+    itinIds: [], itinData: null,
     map: { W: 0, H: 0, proj: null, s: 1, x: 0, y: 0, pins: 0 },
-    detailId: null, adminOpen: false
+    detailId: null, adminOpen: false,
+    large: !!LS.get('jd.large.v1', false), activeTab: 'home'
   };
   if (LANGS.indexOf(STATE.lang) < 0) STATE.lang = 'ko';
   window.__JD_STATE = {
     ready: false, lang: STATE.lang, regionId: null, count: 0, filtered: 0,
-    routeLen: 0, itinLen: 0, mapPins: 0, initialBytes: 0, errors: []
+    routeLen: 0, itinLen: 0, mapPins: 0, initialBytes: 0, errors: [],
+    largeText: STATE.large, itinMode: STATE.itinMode, pet: false, distKm: 0, tab: 'home', modal: null
   };
   window.__JD_T = T;
 
@@ -308,14 +423,75 @@
     var cat = CATS[p.cat] ? CATS[p.cat][l] : p.cat;
     var bits = [];
     if (typeof p.rating === 'number') bits.push('★' + p.rating + ' (' + fmtNum(p.reviews) + ' ' + t('dReviews') + ')');
-    if (p.hours) bits.push(p.hours);
-    if (p.kind) bits.push(p.kind);
-    return bits.length ? (cat + ' · ' + bits.join(' · ')) : (p.summary || cat);
+    var kk = kindOf(p); if (kk) bits.push(kk);
+    var hh = hoursText(p); if (hh) bits.push(hh);
+    return bits.length ? (cat + ' · ' + bits.join(' · ')) : cat;
+  }
+  function districtOf(did) {
+    if (!STATE.region) return null;
+    return STATE.region.districts.filter(function (x) { return x.id === did; })[0] || null;
   }
   function districtLabel(d) {
+    if (!d) return '';
     var l = STATE.lang;
-    if (l === 'ko') return d.ko;
-    return d.en || d.ko;
+    var base = l === 'ko' ? d.ko : (d.en || d.ko);
+    var brand = l === 'ko' ? (d.brand || '') : ((d.brandTr && (d.brandTr[l] || d.brandTr.en)) || '');
+    return brand ? (base + ' · ' + brand) : base;
+  }
+  function districtShort(d) {
+    if (!d) return '';
+    return STATE.lang === 'ko' ? d.ko : (d.en || d.ko);
+  }
+  function kindOf(p) {
+    if (STATE.lang === 'ko') return p.kind || '';
+    return (p.kindTr && (p.kindTr[STATE.lang] || p.kindTr.en)) || '';
+  }
+  function hoursIntl(code, lang) {
+    if (!code || !code.length) return '';
+    var all24 = code.every(function (x) { return x === '24'; });
+    if (all24) return { ko: '24시간 영업', en: 'Open 24 hours', ja: '24時間営業', zh: '24小时营业' }[lang] || '';
+    if (code.every(function (x) { return x === null; })) return '';
+    var dn = lang === 'ko' ? DAYS_KO_JS : (lang === 'en' ? ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'] : (lang === 'ja' ? ['月', '火', '水', '木', '金', '土', '日'] : ['周一', '周二', '周三', '周四', '周五', '周六', '周日']));
+    var every = { ko: '매일 ', en: 'Daily ', ja: '毎日 ', zh: '每天 ' }[lang] || '';
+    var closed = { ko: '휴무', en: 'Closed', ja: '定休日', zh: '休息' }[lang] || '';
+    function ts(v) {
+      var o = v[0], c = v[1] % 1440;
+      return ('0' + Math.floor(o / 60)).slice(-2) + ':' + ('0' + (o % 60)).slice(-2) + '–' + ('0' + Math.floor(c / 60)).slice(-2) + ':' + ('0' + (c % 60)).slice(-2);
+    }
+    var groups = [], i = 0;
+    while (i < 7) { var j = i; while (j + 1 < 7 && JSON.stringify(code[j + 1]) === JSON.stringify(code[i])) j++; groups.push([i, j, code[i]]); i = j + 1; }
+    if (groups.length === 1 && groups[0][2] !== null) return every + ts(groups[0][2]);
+    var parts = [];
+    groups.forEach(function (g) {
+      var d = g[0] === g[1] ? dn[g[0]] : dn[g[0]] + (lang === 'zh' ? '–' : '–') + dn[g[1]];
+      parts.push(d + ' ' + (g[2] === null ? closed : (g[2] === '24' ? (lang === 'ko' ? '24시간' : '24h') : ts(g[2]))));
+    });
+    return parts.join(' · ');
+  }
+  var DAYS_KO_JS = ['월', '화', '수', '목', '금', '토', '일'];
+  function hoursText(p) {
+    if (STATE.lang === 'ko') return p.hours || (p.hoursCode && p.hoursCode.length && !(typeof p.hoursCode[0] === 'string') ? hoursIntl(p.hoursCode, 'ko') : '') || '';
+    if (p.hoursCode && p.hoursCode.length && typeof p.hoursCode[0] !== 'string') return hoursIntl(p.hoursCode, STATE.lang);
+    return '';
+  }
+  function addrText(p) {
+    if (!p.addr) return '';
+    if (STATE.lang === 'ko') return p.addr;
+    return (p.addrTr && (p.addrTr[STATE.lang] || p.addrTr.en)) || '';
+  }
+  function parkingText(p) {
+    if (!p.parking) return '';
+    if (STATE.lang === 'ko') return p.parking;
+    return t('parkingNear');
+  }
+  function sourceText(p) {
+    var src = p.source || '';
+    if (STATE.lang === 'ko') return src;
+    if (/Google|Kakao/.test(src)) return 'Google Maps · Kakao Map';
+    if (/OpenStreetMap/.test(src)) return 'OpenStreetMap';
+    if (/위키/.test(src)) return 'Wikipedia · Wikidata';
+    if (/[\uAC00-\uD7A3]/.test(src)) return t('sourcePublic');
+    return src;
   }
   function catLabel(c) { var m = CATS[c]; return m ? m[STATE.lang] || m.ko : c; }
   function sidoName(s) {
@@ -446,7 +622,7 @@
       STATE.loading = false;
       STATE.region = region;
       STATE._pmap = null;
-      STATE.filters = { district: 'all', cat: 'all', q: '', sort: 'rec' };
+      STATE.filters = { district: 'all', cat: 'all', q: '', sort: 'rec', distKm: 0, pet: false };
       STATE.limit = 24; STATE.selectedId = null; STATE.itinIds = []; STATE.itinData = null;
       var valid = {}; region.places.forEach(function (p) { valid[p.id] = 1; });
       STATE.route = (LS.get('jd.route.v1.' + id, []) || []).filter(function (x) { return valid[x]; });
@@ -495,6 +671,14 @@
     else dunit = l === 'en' ? ' districts' : (l === 'ja' ? '市・郡' : (l === 'zh' ? '个市·郡' : '개 시·군'));
     $('#regionDistricts').textContent = r.districts.length + dunit;
     $('#regionHead').style.setProperty('--ac', meta.color || '#00C4B4');
+    // 대표 히어로 사진 (사진이 있는 곳 중 추천 점수 1위)
+    var heroP = null, hsc = -1e9;
+    r.places.forEach(function (p) { if (p.img) { var sc = score(p) + (p.cat === 'spot' ? 12 : 0); if (sc > hsc) { hsc = sc; heroP = p; } } });
+    var hi = $('#regionHeroImg'), hd = $('#regionHead');
+    if (hi && hd) {
+      if (heroP) { hi.src = heroP.img; hi.alt = nameOf(heroP); hi.hidden = false; hd.classList.add('has-hero'); }
+      else { hi.hidden = true; hi.removeAttribute('src'); hd.classList.remove('has-hero'); }
+    }
     // 시·도 바로가기 칩
     var quick = $('#sidoQuick');
     quick.innerHTML = STATE.sidos.map(function (s) {
@@ -509,10 +693,103 @@
     $('#mapSvg').setAttribute('aria-label', T.mapAria[LIDX[l]]);
     renderSortOptions();
     renderChips();
+    renderDistChips();
+    renderPetChip();
+    renderTop6();
+    renderCatTiles();
     renderItinOptions();
+    renderItinMode();
+    paintItinDetail();
+    populateItinOrigin();
     paintDefaultCalc();
     renderRoute();
     applyFilters();
+  }
+  function renderTop6() {
+    var r = STATE.region, grid = $('#top6Grid'); if (!r || !grid) return;
+    var list = r.places.filter(function (p) { return p.img && !p.pet; });
+    if (list.length < 6) list = r.places.filter(function (p) { return p.img; });
+    if (list.length < 6) list = r.places.slice();
+    list.sort(function (a, b) { return score(b) - score(a); });
+    var top = list.slice(0, 6);
+    var sub = $('#top6Sub');
+    if (sub) {
+      var topd = r.districts.slice().sort(function (a, b) { return (b.count || 0) - (a.count || 0); })[0];
+      sub.textContent = t('top6Sub', topd ? districtLabel(topd) : (r.name[STATE.lang] || r.name.ko));
+    }
+    grid.innerHTML = top.map(function (p, i) {
+      var d = districtOf(p.district), m = catOf(p);
+      var media = p.img ? '<img src="' + esc(p.img) + '" alt="' + esc(nameOf(p)) + '" loading="lazy" decoding="async" onerror="this.style.display=\'none\'"><span class="shade"></span>'
+        : '<span class="ph" aria-hidden="true">' + m.emoji + '</span><span class="shade"></span>';
+      var meta = m.emoji + ' ' + (kindOf(p) || (m[STATE.lang] || m.ko)) + (d ? ' · ' + districtShort(d) : '');
+      return '<button type="button" class="top6-card js-detail" data-id="' + esc(p.id) + '" aria-label="' + esc(nameOf(p)) + '">' + media +
+        '<span class="rk">' + (i + 1) + '</span>' +
+        '<span class="tx"><span class="nm">' + esc(nameOf(p)) + '</span><span class="mt">' + esc(meta) + '</span></span></button>';
+    }).join('');
+  }
+  function renderCatTiles() {
+    var r = STATE.region, wrap = $('#catTiles'); if (!r || !wrap) return;
+    function n(cat) { return r.places.filter(function (p) { return p.cat === cat; }).length; }
+    var pets = r.places.filter(function (p) { return p.pet; }).length;
+    var tiles = [
+      ['spot', '🏞️', t('tileSpot'), n('spot'), 'cat:spot'],
+      ['eat', '🍽️', t('tileEat'), n('eat'), 'cat:eat'],
+      ['stay', '🛏️', t('tileStay'), n('stay'), 'cat:stay'],
+      ['act', '🎢', t('tileAct'), n('act'), 'cat:act'],
+      ['pet', '🐶', t('tilePet'), pets, 'pet'],
+      ['calc', '🧮', t('tileCalc'), '', 'calc'],
+      ['partner', '🏢', t('tilePartner'), '', 'partner']
+    ];
+    wrap.innerHTML = tiles.map(function (x) {
+      var pressed = x[0] === 'pet' ? !!STATE.filters.pet : ((x[0] !== 'calc' && x[0] !== 'partner') && STATE.filters.cat === x[0]);
+      return '<button type="button" class="ctile' + (x[0] === 'pet' ? ' pet' : '') + '" data-tile="' + x[4] + '" aria-pressed="' + pressed + '">' +
+        '<span class="ci" aria-hidden="true">' + x[1] + '</span><span class="ct">' + esc(x[2]) + '</span>' + (x[3] !== '' ? '<span class="cn">' + x[3] + '</span>' : '') + '</button>';
+    }).join('');
+  }
+  function renderDistChips() {
+    var wrap = $('#distChips'); if (!wrap) return;
+    var opts = [[0, t('distAll')], [5, t('dist5')], [10, t('dist10')], [20, t('dist20')], [50, t('dist50')]];
+    wrap.innerHTML = opts.map(function (o) {
+      return '<button type="button" class="chip" data-distkm="' + o[0] + '" aria-pressed="' + (Number(STATE.filters.distKm) === o[0]) + '">' + esc(o[1]) + '</button>';
+    }).join('');
+    paintDistNote();
+  }
+  function paintDistNote() {
+    var el = $('#distNote'); if (!el) return;
+    if (!STATE.filters.distKm) { el.hidden = true; el.textContent = ''; return; }
+    el.hidden = false;
+    el.textContent = t('distNote', STATE.filters.distKm + 'km', STATE.geo ? t('distRefGeo') : t('distRefCenter'));
+  }
+  function renderPetChip() {
+    var pc = $('#petChip'); if (pc) pc.setAttribute('aria-pressed', String(!!STATE.filters.pet));
+    var nb = $('#nearMeBtn'); if (nb) nb.setAttribute('aria-pressed', String(!!STATE.geo));
+  }
+  function renderItinMode() {
+    $$('#itinMode [data-itinmode]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-itinmode') === STATE.itinMode)); });
+    var sd = $('#d');
+    var simple = $('#itinSimple'), detail = $('#itinDetail');
+    if (simple) simple.hidden = STATE.itinMode !== 'simple';
+    if (detail) detail.hidden = STATE.itinMode !== 'detail';
+  }
+  function populateItinOrigin() {
+    var sel = $('#dOrigin'); if (!sel || !STATE.region) return;
+    var cur = STATE.itinDetail.origin || 'all';
+    var html = '<option value="all">' + esc(t('dOriginCenter')) + '</option>';
+    STATE.region.districts.forEach(function (d) { html += '<option value="' + esc(d.id) + '">' + esc(districtLabel(d)) + '</option>'; });
+    sel.innerHTML = html;
+    sel.value = STATE.region.districts.some(function (d) { return d.id === cur; }) ? cur : 'all';
+  }
+  function paintItinDetail() {
+    var d = STATE.itinDetail;
+    $$('#itinDetail [data-dw]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-dw') === d.weather)); });
+    $$('#itinDetail [data-dspan]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-dspan') === String(d.span))); });
+    $$('#itinDetail [data-dtheme]').forEach(function (b) { b.setAttribute('aria-pressed', String((d.themes || []).indexOf(b.getAttribute('data-dtheme')) >= 0)); });
+    $$('#itinDetail [data-dt]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-dt') === d.transport)); });
+    $$('#itinDetail [data-dp]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-dp') === String(d.people))); });
+    $$('#itinDetail [data-db]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-db') === d.budget)); });
+    $$('#itinDetail [data-dage]').forEach(function (b) { b.setAttribute('aria-pressed', String((d.ages || []).indexOf(b.getAttribute('data-dage')) >= 0)); });
+    $$('#itinDetail [data-dstart]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-dstart') === d.startTime)); });
+    var ts = $('#dStart'); if (ts && ts.value !== d.startTime) ts.value = d.startTime;
   }
   function renderSortOptions() {
     var sel = $('#sortSel'); if (!sel) return;
@@ -520,7 +797,8 @@
       ['rec', STATE.lang === 'ko' ? '추천순' : STATE.lang === 'en' ? 'Recommended' : STATE.lang === 'ja' ? 'おすすめ順' : '推荐排序'],
       ['rating', STATE.lang === 'ko' ? '평점순' : STATE.lang === 'en' ? 'Top rated' : STATE.lang === 'ja' ? '評価順' : '评分排序'],
       ['reviews', STATE.lang === 'ko' ? '리뷰순' : STATE.lang === 'en' ? 'Most reviewed' : STATE.lang === 'ja' ? '口コミ順' : '点评最多'],
-      ['name', STATE.lang === 'ko' ? '이름순' : STATE.lang === 'en' ? 'Name' : STATE.lang === 'ja' ? '名前順' : '名称排序']
+      ['name', STATE.lang === 'ko' ? '이름순' : STATE.lang === 'en' ? 'Name' : STATE.lang === 'ja' ? '名前順' : '名称排序'],
+      ['dist', t('sortDist')]
     ];
     sel.innerHTML = opts.map(function (o) { return '<option value="' + o[0] + '">' + esc(o[1]) + '</option>'; }).join('');
     sel.value = STATE.filters.sort;
@@ -552,6 +830,11 @@
     if (patch.itinLen !== undefined) window.__JD_STATE.itinLen = patch.itinLen;
     if (patch.mapPins !== undefined) window.__JD_STATE.mapPins = patch.mapPins;
     window.__JD_STATE.lang = STATE.lang;
+    window.__JD_STATE.pet = !!STATE.filters.pet;
+    window.__JD_STATE.distKm = Number(STATE.filters.distKm) || 0;
+    window.__JD_STATE.itinMode = STATE.itinMode;
+    window.__JD_STATE.largeText = !!STATE.large;
+    window.__JD_STATE.tab = STATE.activeTab;
   }
 
   /* ═══════════ 9. 필터·검색·정렬 ═══════════ */
@@ -565,17 +848,21 @@
   }
   function score(p) {
     var tr = p.trust === 'green' ? 12 : p.trust === 'yellow' ? 5 : 0;
-    return (p.rating || 3.5) * 10 + tr + Math.log10((p.reviews || 0) + 1) * 3;
+    return (p.rating || 3.5) * 10 + tr + Math.log10((p.reviews || 0) + 1) * 1.8 + (p.cat === 'spot' ? 4 : 0);
   }
   function filteredList() {
     var r = STATE.region; if (!r) return [];
     var f = STATE.filters, q = normStr(f.q);
+    var ref = STATE.geo || (r.center ? { lat: r.center[0], lng: r.center[1] } : null);
     var arr = r.places.filter(function (p) {
       if (f.district !== 'all' && p.district !== f.district) return false;
       if (f.cat !== 'all' && p.cat !== f.cat) return false;
+      if (f.pet && !p.pet) return false;
+      if (f.distKm > 0 && ref && haversine(ref, p) > f.distKm) return false;
       return matchQ(p, q);
     });
-    if (f.sort === 'rating') arr = arr.slice().sort(function (a, b) { return (b.rating || 0) - (a.rating || 0) || (b.reviews || 0) - (a.reviews || 0); });
+    if (f.sort === 'dist' && ref) arr = arr.slice().sort(function (a, b) { return haversine(ref, a) - haversine(ref, b); });
+    else if (f.sort === 'rating') arr = arr.slice().sort(function (a, b) { return (b.rating || 0) - (a.rating || 0) || (b.reviews || 0) - (a.reviews || 0); });
     else if (f.sort === 'reviews') arr = arr.slice().sort(function (a, b) { return (b.reviews || 0) - (a.reviews || 0); });
     else if (f.sort === 'name') arr = arr.slice().sort(function (a, b) { return nameOf(a).localeCompare(nameOf(b), STATE.lang === 'ko' ? 'ko' : 'en'); });
     else arr = arr.slice().sort(function (a, b) { return score(b) - score(a); });
@@ -664,7 +951,7 @@
       var cx = pts.reduce(function (a, q) { return a + q[0]; }, 0) / pts.length;
       var cy = pts.reduce(function (a, q) { return a + q[1]; }, 0) / pts.length;
       if (W >= 300 && (r.districts.length <= 20 || d.count > 8)) {
-        labelHtml += '<text class="district-label" x="' + cx.toFixed(1) + '" y="' + (cy - 12).toFixed(1) + '">' + esc(districtLabel(d)) + '</text>';
+        labelHtml += '<text class="district-label" x="' + cx.toFixed(1) + '" y="' + (cy - 12).toFixed(1) + '">' + esc(districtShort(d)) + '</text>';
       }
     });
 
@@ -768,41 +1055,57 @@
 
   /* ═══════════ 11. 카드 목록 ═══════════ */
   function cardHTML(p) {
-    var l = STATE.lang, m = catOf(p), d = districtLabel({ ko: p.district, en: (function () {
-      var dd = STATE.region.districts.filter(function (x) { return x.id === p.district; })[0]; return dd ? dd.en || dd.ko : p.district;
-    })() });
+    var l = STATE.lang, m = catOf(p);
+    var dd = districtOf(p.district);
+    var dlabel = districtLabel(dd) || p.district;
     var inRoute = STATE.route.indexOf(p.id) >= 0;
     var nm = nameOf(p);
     var sum = summaryOf(p);
     var trust = p.trust || 'yellow';
-    var unit = l === 'ko' ? '곳' : '';
     var facts = [];
-    if (p.addr) facts.push('📍 ' + p.addr);
-    if (p.hours) facts.push('🕒 ' + p.hours);
-    else if (p.period) facts.push('📅 ' + p.period);
-    else if (p.fee) facts.push('🎟 ' + p.fee);
-    else if (p.price) facts.push('💰 ' + p.price);
+    var at = addrText(p);
+    if (at) facts.push('📍 ' + at);
+    var ht = hoursText(p);
+    if (ht) facts.push('🕒 ' + ht);
+    else if (p.period && l === 'ko') facts.push('📅 ' + p.period);
+    if (l === 'ko') {
+      if (p.price) facts.push('💰 ' + p.price);
+      else if (p.fee) facts.push('🎟 ' + p.fee);
+    }
+    var kk = kindOf(p);
+    if (kk) facts.push('🏷️ ' + kk);
     var media = p.img
       ? '<img src="' + esc(p.img) + '" alt="' + esc(nm) + '" loading="lazy" decoding="async" onerror="this.style.display=\'none\'">'
       : '<div class="ph" aria-hidden="true">' + m.emoji + '<small>' + esc(m[l] || m.ko) + '</small></div>';
     var rating = typeof p.rating === 'number' ? '★ ' + p.rating + ' · ' + fmtNum(p.reviews) : '';
-    var ytQ = encodeURIComponent(nm + (STATE.region ? ' ' + (STATE.region.name[STATE.lang] || '') : '') + ' 여행');
-    var igQ = encodeURIComponent(nm.replace(/\s+/g, ''));
+    var ytQ = encodeURIComponent(p.name + (STATE.region ? ' ' + (STATE.region.name.ko || '') : '') + ' 여행');
+    var igQ = encodeURIComponent(p.name.replace(/\s+/g, ''));
+    var urls = dirUrls(p);
+    var bookUrl = p.website || p.mapsUrl || p.link || urls.naver;
+    var parkHtml = p.parking ? '<div class="pcard-parking">🅿️ ' + esc(parkingText(p)) + '</div>' : '';
     return '<article class="pcard' + (STATE.selectedId === p.id ? ' sel' : '') + '" data-id="' + esc(p.id) + '" style="--cc:' + m.color + '">' +
       '<div class="pcard-media js-detail" role="button" tabindex="0" aria-label="' + esc(nm) + '">' + media +
         '<div class="pcard-badges"><span class="badge cat">' + m.emoji + ' ' + esc(m[l] || m.ko) + '</span>' +
-        (p.img ? '' : '<span class="badge">' + esc(d) + '</span>') + '</div>' +
+        (p.pet ? '<span class="badge pet-badge">🐶</span>' : '') + '</div>' +
       '</div>' +
       '<div class="pcard-body">' +
         '<h3 class="pcard-name js-detail">' + esc(nm) + '</h3>' +
-        '<div class="pcard-meta"><span class="trust-dot ' + trust + '" title="' + esc(trustLabel(trust)) + '"></span><span>' + esc(trustLabel(trust)) + '</span>' +
-          (p.img ? '<span class="sep">·</span><span>' + esc(d) + '</span>' : '') +
+        '<div class="pcard-meta"><span class="trust-dot ' + trust + '" title="' + esc(trustLabel(trust)) + '"></span><span class="trust-emoji" aria-hidden="true">' + TRUST[trust].emoji + '</span><span>' + esc(trustLabel(trust)) + '</span>' +
+          '<span class="sep">·</span><span>' + esc(dlabel) + '</span>' +
           (rating ? '<span class="sep">·</span><span>' + esc(rating) + '</span>' : '') + '</div>' +
         '<p class="pcard-sum">' + esc(sum) + '</p>' +
         '<div class="pcard-facts">' + facts.map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + '</div>' +
+        parkHtml +
         '<div class="pcard-actions">' +
           '<button class="btn cta js-detail" type="button">' + (l === 'ko' ? '상세' : l === 'en' ? 'Details' : l === 'ja' ? '詳細' : '详情') + '</button>' +
           '<button class="btn ghost js-route" type="button" data-id="' + esc(p.id) + '">' + (inRoute ? t('dInRoute') : t('dAddRoute')) + '</button>' +
+          '<a class="btn ghost sm book-btn" href="' + esc(bookUrl) + '" target="_blank" rel="noopener">' + esc(t('cardBook')) + '</a>' +
+          '<button class="btn ghost sm edit-btn js-inquiry" type="button" data-id="' + esc(p.id) + '">' + esc(t('cardEdit')) + '</button>' +
+        '</div>' +
+        '<div class="pcard-dirs">' +
+          '<a class="dir-link nv" href="' + esc(urls.naver) + '" target="_blank" rel="noopener" aria-label="' + esc(t('dNaver')) + '">' + esc(t('dirNv')) + '</a>' +
+          '<a class="dir-link kk" href="' + esc(urls.kakao) + '" target="_blank" rel="noopener" aria-label="' + esc(t('dKakao')) + '">' + esc(t('dirKk')) + '</a>' +
+          '<a class="dir-link gg" href="' + esc(urls.google) + '" target="_blank" rel="noopener" aria-label="' + esc(t('dGoogle')) + '">' + esc(t('dirGg')) + '</a>' +
           '<a class="icon-sns" data-sns="youtube" href="https://www.youtube.com/results?search_query=' + ytQ + '" target="_blank" rel="noopener" aria-label="' + esc(t('dSnsYt')) + '" title="' + esc(t('dSnsYt')) + '"><svg class="sns-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-yt"/></svg></a>' +
           '<a class="icon-sns" data-sns="instagram" href="https://www.instagram.com/explore/tags/' + igQ + '/" target="_blank" rel="noopener" aria-label="' + esc(t('dSnsIg')) + '" title="' + esc(t('dSnsIg')) + '"><svg class="sns-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-ig"/></svg></a>' +
         '</div>' +
@@ -949,40 +1252,75 @@
     row($('#itinTheme'), THEMES.map(function (x) { return 'th_' + x; }), 'th_' + STATE.itin.theme, 'data-theme');
     row($('#itinWho'), WHOS.map(function (x) { return 'who_' + x; }), 'who_' + STATE.itin.who, 'data-who');
   }
-  function itinScore(p, th, who) {
+  function itinScore(p, themes, who, det) {
     var s = score(p);
-    if (th === 'nature' && ((p.tags || []).indexOf('sea') >= 0 || (p.tags || []).indexOf('nature') >= 0)) s += 30;
-    if (th === 'history' && ((p.tags || []).indexOf('history') >= 0)) s += 30;
-    if (th === 'market' && (((p.tags || []).indexOf('market') >= 0) || p.cat === 'market' || p.cat === 'eat')) s += 30;
-    if (th === 'family' && ((p.tags || []).indexOf('family') >= 0)) s += 30;
-    if (who !== 'any' && ((p.tags || []).indexOf(who) >= 0)) s += 14;
+    var tg = p.tags || [];
+    (themes || []).forEach(function (th) {
+      if (th === 'nature' && (tg.indexOf('sea') >= 0 || tg.indexOf('nature') >= 0 || p.cat === 'act')) s += 30;
+      if (th === 'history' && tg.indexOf('history') >= 0) s += 30;
+      if (th === 'market' && (tg.indexOf('market') >= 0 || p.cat === 'market' || p.cat === 'eat')) s += 30;
+      if (th === 'family' && tg.indexOf('family') >= 0) s += 30;
+      if (th === 'dog' && p.pet) s += 60;
+      if (th === 'night' && (tg.indexOf('night') >= 0 || (tg.indexOf('couple') >= 0 && p.cat === 'spot'))) s += 24;
+    });
+    if (who !== 'any' && tg.indexOf(who) >= 0) s += 14;
+    if (det) {
+      var rain = det.weather === 'rain' || det.weather === 'cold';
+      if (rain && p.inout === 'indoor') s += 42;
+      if (rain && p.inout === 'both') s += 18;
+      if (rain && p.inout === 'outdoor') s -= 22;
+      var ages = det.ages || [];
+      if (ages.indexOf('kid') >= 0 || ages.indexOf('infant') >= 0 || ages.indexOf('senior') >= 0) {
+        if (tg.indexOf('family') >= 0 || p.inout === 'indoor') s += 22;
+        if (p.cat === 'act' && tg.indexOf('family') < 0) s -= 12;
+      }
+      if (ages.indexOf('teen') >= 0 && tg.indexOf('friends') >= 0) s += 12;
+      if (det.origin && det.origin !== 'all' && STATE.region) {
+        var od = STATE.region.districts.filter(function (x) { return x.id === det.origin; })[0];
+        if (od && od.center) s += Math.max(0, 26 - haversine({ lat: p.lat, lng: p.lng }, { lat: od.center[0], lng: od.center[1] }) * 0.8);
+      }
+    }
     return s;
   }
   function buildItinerary() {
     var r = STATE.region; if (!r) return;
-    var it = STATE.itin, l = STATE.lang;
-    var days = it.days;
+    var it0 = STATE.itin, l = STATE.lang, det = null;
+    var days = it0.days, who = it0.who, themeList = [];
+    if (STATE.itinMode === 'detail') {
+      det = STATE.itinDetail;
+      days = parseInt(det.span, 10) || 0;
+      who = 'any';
+      themeList = (det.themes || []).filter(function (x) { return x !== 'any'; });
+      if (det.ages && (det.ages.indexOf('kid') >= 0 || det.ages.indexOf('infant') >= 0) && themeList.indexOf('family') < 0) themeList.push('family');
+    } else if (it0.theme !== 'all') {
+      themeList = [it0.theme];
+    }
     var dfilter = STATE.filters.district;
     var base = r.places.filter(function (p) { return dfilter === 'all' || p.district === dfilter; });
     var meals = base.filter(function (p) { return p.cat === 'eat' || p.cat === 'market'; });
     var attrs = base.filter(function (p) { return (p.cat === 'spot' || p.cat === 'act' || p.cat === 'festival') && p.trust !== 'white'; });
-    if (it.theme !== 'all') {
+    if (themeList.length) {
       var filtered = attrs.filter(function (p) {
         var tg = p.tags || [];
-        if (it.theme === 'nature') return tg.indexOf('sea') >= 0 || tg.indexOf('nature') >= 0 || p.cat === 'act';
-        if (it.theme === 'history') return tg.indexOf('history') >= 0;
-        if (it.theme === 'market') return tg.indexOf('market') >= 0 || p.cat === 'market';
-        if (it.theme === 'family') return tg.indexOf('family') >= 0;
-        return true;
+        return themeList.some(function (th) {
+          if (th === 'nature') return tg.indexOf('sea') >= 0 || tg.indexOf('nature') >= 0 || p.cat === 'act';
+          if (th === 'history') return tg.indexOf('history') >= 0;
+          if (th === 'market') return tg.indexOf('market') >= 0 || p.cat === 'market';
+          if (th === 'family') return tg.indexOf('family') >= 0;
+          if (th === 'dog') return !!p.pet;
+          if (th === 'night') return tg.indexOf('night') >= 0;
+          return true;
+        });
       });
       if (filtered.length >= (days + 1) * 2) attrs = filtered;
     }
+    // 비·한파 → 실내 우선 정렬이 점수에 반영되도록, 일정 후보가 충분하면 실외 위주는 뒤로
     var need = (days + 1) * 4;
-    // 지역(시군구) 라운드로빈으로 다양하게 뽑기
     var buckets = {};
     attrs.forEach(function (p) { (buckets[p.district] = buckets[p.district] || []).push(p); });
     var keys = Object.keys(buckets);
-    keys.forEach(function (k) { buckets[k].sort(function (a, b) { return itinScore(b, it.theme, it.who) - itinScore(a, it.theme, it.who); }); });
+    keys.forEach(function (k) { buckets[k].sort(function (a, b) { return itinScore(b, themeList, who, det) - itinScore(a, themeList, who, det); }); });
+    keys.sort(function (a, b) { return itinScore(buckets[b][0], themeList, who, det) - itinScore(buckets[a][0], themeList, who, det); });
     var picked = [], guard = 0;
     while (picked.length < need && guard++ < 500) {
       var added = false;
@@ -996,13 +1334,20 @@
       var out0 = $('#itinOut'); out0.hidden = false; out0.innerHTML = '<p class="muted small">' + esc(t('itinNoData')) + '</p>';
       STATE.itinIds = []; STATE.itinData = null; updateState({ itinLen: 0 }); renderMap(); return;
     }
+    // 이동 수단 · 출발 시각
+    var startMin = 9 * 60, speed = 50, moveExtra = 4, distMul = 1.3;
+    if (det) {
+      var mstart = /^(\d{1,2}):(\d{2})$/.exec(det.startTime || '');
+      if (mstart) startMin = parseInt(mstart[1], 10) * 60 + parseInt(mstart[2], 10);
+      if (det.transport === 'bus') { speed = 30; moveExtra = 12; distMul = 1.4; }
+      else if (det.transport === 'walk') { speed = 4.5; moveExtra = 1; distMul = 1.15; }
+    }
     var usedMeals = {};
     var dayArr = [], flat = [], totalKm = 0, totalMin = 0, seq = 0;
     var idx = 0;
     for (var d = 0; d <= days; d++) {
       var dayStops = picked.slice(idx, idx + 4); idx += 4;
       if (!dayStops.length) break;
-      // 점심: 2번째 장소 뒤, 같은 시군구 또는 가까운 eat/market
       var meal = null, anchor = dayStops[1] || dayStops[0];
       var cands = meals.filter(function (m) { return !usedMeals[m.id]; });
       if (cands.length) {
@@ -1011,11 +1356,11 @@
       }
       var stops = [];
       dayStops.forEach(function (p, i) { stops.push({ p: p, kind: 'spot' }); if (i === 1 && meal) stops.push({ p: meal, kind: 'meal' }); });
-      var tmin = 9 * 60, prev = null, dayKm = 0, dayItems = [];
+      var tmin = (d === 0 ? startMin : 9 * 60), prev = null, dayKm = 0, dayItems = [];
       stops.forEach(function (st) {
         var p = st.p;
         var moveKm = 0, moveMin = 0;
-        if (prev) { moveKm = haversine(prev, p) * 1.3; moveMin = moveKm / 50 * 60 + 4; totalKm += moveKm; dayKm += moveKm; }
+        if (prev) { moveKm = haversine(prev, p) * distMul; moveMin = moveKm / speed * 60 + moveExtra; totalKm += moveKm; dayKm += moveKm; }
         tmin += moveMin;
         var stay = st.kind === 'meal' ? 60 : (p.cat === 'act' ? 90 : 80);
         var arrive = tmin, depart = tmin + stay;
@@ -1027,8 +1372,8 @@
       });
       dayArr.push({ stops: dayItems, km: dayKm });
     }
-    STATE.itinIds = flat; STATE.itinData = { days: dayArr, totalKm: totalKm, totalMin: totalMin };
-    var dayNames = [t('itinDayTrip'), t('day_1').replace(/^\S+\s*/, ''), t('day_2').replace(/^\S+\s*/, '')];
+    STATE.itinIds = flat; STATE.itinData = { days: dayArr, totalKm: totalKm, totalMin: totalMin, mode: STATE.itinMode, days_n: days };
+    try { if (STATE.regionId) LS.set('jd.itin.v1.' + STATE.regionId, { ids: flat.slice(), at: new Date().toISOString().slice(0, 16).replace('T', ' '), mode: STATE.itinMode, days: days }); } catch (e) {}
     var spanTxt = days === 0 ? t('itinDayTrip') : (days === 1 ? (l === 'ko' ? '1박 2일' : l === 'en' ? '1 night 2 days' : l === 'ja' ? '1泊2日' : '1晚2天') : (l === 'ko' ? '2박 3일' : l === 'en' ? '2 nights 3 days' : l === 'ja' ? '2泊3日' : '2晚3天'));
     var html = '<div class="itin-total">' + esc(t('itinSummary', spanTxt, flat.length, totalKm.toFixed(1), durTxt(totalMin))) + '</div>';
     dayArr.forEach(function (day, di) {
@@ -1102,27 +1447,26 @@
       : '<div class="ph" aria-hidden="true">' + m.emoji + '</div>';
     var facts = [];
     function fact(k, v) { if (v) facts.push('<div class="fact"><dt>' + esc(k) + '</dt><dd>' + esc(v) + '</dd></div>'); }
-    fact(t('dAddr'), p.addr);
-    fact(t('dHours'), p.hours);
-    fact(t('dFee'), p.fee);
-    fact(t('dParking'), p.parking);
-    fact(t('dPrice'), p.price);
-    fact(t('dPeriod'), p.period);
-    fact(t('dKind'), p.kind);
+    fact(t('dAddr'), addrText(p));
+    fact(t('dHours'), hoursText(p) || (l === 'ko' ? p.hours : ''));
+    if (l === 'ko') { fact(t('dFee'), p.fee); fact(t('dPrice'), p.price); fact(t('dPeriod'), p.period); }
+    fact(t('dParking'), parkingText(p));
+    fact(t('dKind'), kindOf(p));
     if (p.stayMin) fact(t('dStay'), p.stayMin + ' ' + t('dMin'));
     fact(t('dPhone'), p.phone);
     if (typeof p.rating === 'number') fact(t('dRating'), '★ ' + p.rating + ' · ' + t('dReviews') + ' ' + fmtNum(p.reviews));
-    fact(t('dSource'), p.source);
+    fact(t('dSource'), sourceText(p));
     fact(t('dVerified'), p.verifiedAt);
-    var ytQ = encodeURIComponent(p.name + (STATE.region ? ' ' + STATE.region.name[STATE.lang] : '') + ' 여행');
+    var ytQ = encodeURIComponent(p.name + (STATE.region ? ' ' + STATE.region.name.ko : '') + ' 여행');
     var igQ = encodeURIComponent(p.name.replace(/\s+/g, ''));
     var inRoute = STATE.route.indexOf(id) >= 0;
+    var bookUrl = p.website || p.mapsUrl || p.link || urls.naver;
     var html = '<div class="detail-hero" style="--cc:' + m.color + '">' + media +
       '<button class="modal-x" type="button" data-close="detailModal" aria-label="' + esc(t('dClose')) + '">✕</button>' +
-      '<div class="pcard-badges"><span class="badge cat">' + m.emoji + ' ' + esc(m[l] || m.ko) + '</span></div></div>' +
+      '<div class="pcard-badges"><span class="badge cat">' + m.emoji + ' ' + esc(m[l] || m.ko) + '</span>' + (p.pet ? '<span class="badge">🐶</span>' : '') + '</div></div>' +
       '<div class="detail-body">' +
       '<h2 class="detail-title" id="detailTitle">' + esc(nm) + '</h2>' +
-      '<div class="detail-meta"><span class="badge"><span class="trust-dot ' + trust + '"></span> ' + esc(trustLabel(trust)) + '</span>' +
+      '<div class="detail-meta"><span class="badge"><span class="trust-dot ' + trust + '"></span> ' + TRUST[trust].emoji + ' ' + esc(trustLabel(trust)) + '</span>' +
         '<span class="badge">' + esc(districtLabelID(p.district)) + '</span>' +
         (typeof p.rating === 'number' ? '<span class="badge">★ ' + p.rating + ' · ' + fmtNum(p.reviews) + '</span>' : '') +
         (STATE.region ? '<span class="badge">' + esc(STATE.region.brand[l] || STATE.region.brand.ko) + '</span>' : '') + '</div>' +
@@ -1134,6 +1478,8 @@
         '<a class="btn ghost" href="' + urls.naver + '" target="_blank" rel="noopener">' + esc(t('dNaver')) + ' ↗</a>' +
         '<a class="btn ghost" href="' + urls.kakao + '" target="_blank" rel="noopener">' + esc(t('dKakao')) + ' ↗</a>' +
         '<a class="btn ghost" href="' + urls.google + '" target="_blank" rel="noopener">' + esc(t('dGoogle')) + ' ↗</a>' +
+        '<a class="btn ghost book-btn" href="' + esc(bookUrl) + '" target="_blank" rel="noopener">' + esc(t('cardBook')) + '</a>' +
+        '<button class="btn ghost edit-btn js-inquiry" type="button" data-id="' + esc(p.id) + '">' + esc(t('cardEdit')) + '</button>' +
         '<button class="btn ghost" type="button" id="detailCopy">' + esc(t('dCopy')) + '</button>' +
       '</div>' +
       '<div class="detail-sns">' +
@@ -1142,7 +1488,7 @@
       '</div>' +
       '</div>';
     $('#detailPanel').innerHTML = html;
-    $('#detailModal').hidden = false;
+    showModal('detailModal');
     setUrl({ sido: STATE.regionId, place: id });
     try { var u = new URL(location.href); u.searchParams.set('place', id); history.replaceState(null, '', u.pathname + u.search); } catch (e) {}
     $('#detailCopy').addEventListener('click', function () {
@@ -1164,9 +1510,23 @@
       document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
     } catch (e) {}
   }
-  function closeModal(id) {
+  var modalPushed = false, activeModal = null;
+  function showModal(id) {
+    var m = $('#' + id); if (!m) return;
+    m.hidden = false; activeModal = id;
+    try { window.__JD_STATE.modal = id; } catch (e) {}
+    if (!modalPushed) { try { history.pushState({ jdModal: id }, '', location.href); modalPushed = true; } catch (e) {} }
+  }
+  function hideModal(id) {
     var m = $('#' + id); if (m) m.hidden = true;
     if (id === 'detailModal') { STATE.detailId = null; setUrl({ sido: STATE.regionId || null }); }
+    if (activeModal === id) activeModal = null;
+    try { window.__JD_STATE.modal = activeModal; } catch (e) {}
+  }
+  function closeModal(id) {
+    var m = $('#' + id); if (!m || m.hidden) return;
+    if (modalPushed) { modalPushed = false; try { history.back(); return; } catch (e) {} }
+    hideModal(id);
   }
 
   /* ═══════════ 16. 테마·언어 적용 ═══════════ */
@@ -1239,7 +1599,7 @@
     }).join('') : '<p class="muted small">' + esc(t('adminEmptyInbox')) + '</p>';
   }
   function openAdmin() {
-    $('#adminModal').hidden = false;
+    showModal('adminModal');
     renderAdmin();
     if (!adminAuthed()) setTimeout(function () { var el = $('#adminPw'); if (el) el.focus(); }, 50);
   }
@@ -1247,12 +1607,12 @@
     var sel = $('#pSido'); if (!sel) return;
     var cur = sel.value;
     sel.innerHTML = STATE.sidos.map(function (s) {
-      return '<option value="' + esc(s.ko) + '">' + esc((STATE.lang === 'ko' ? '' : s.en + ' · ') + s.ko) + '</option>';
+      return '<option value="' + esc(s.ko) + '">' + esc(STATE.lang === 'ko' ? s.ko : s.en) + '</option>';
     }).join('');
     if (cur) sel.value = cur;
   }
   function openPartner() {
-    $('#partnerModal').hidden = false;
+    showModal('partnerModal');
     $('#partnerDone').hidden = true;
     $('#partnerForm').hidden = false;
     paintPartnerSelect();
@@ -1356,7 +1716,9 @@
     });
     $('#catChips').addEventListener('click', function (e) {
       var b = e.target.closest('[data-cat]'); if (!b) return;
-      STATE.filters.cat = b.getAttribute('data-cat'); applyFilters();
+      STATE.filters.cat = b.getAttribute('data-cat');
+      if (STATE.filters.cat !== 'all') STATE.filters.pet = false;
+      applyFilters(); renderCatTiles(); renderPetChip();
     });
     $('#moreBtn').addEventListener('click', function () { STATE.limit += 24; renderCards(window.__jdList || filteredList()); });
     // 지도 인터랙션
@@ -1480,6 +1842,199 @@
     var toTop = $('#toTop');
     window.addEventListener('scroll', function () { toTop.hidden = window.scrollY < 600; }, { passive: true });
     toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    bindV2();
+  }
+
+  /* ═══════════ 18b. v2 기능 (큰 글씨·탭·반려견·거리·제보·내 여행·메뉴) ═══════════ */
+  function applyLarge(on, silent) {
+    STATE.large = !!on;
+    document.documentElement.classList.toggle('large-text', STATE.large);
+    LS.set('jd.large.v1', STATE.large);
+    $$('#largeBtn, [data-large-toggle]').forEach(function (b) { b.setAttribute('aria-pressed', String(STATE.large)); });
+    var mb = $('#menuModal [data-menu="large"]'); if (mb) mb.setAttribute('aria-pressed', String(STATE.large));
+    window.__JD_STATE.largeText = STATE.large;
+    if (!silent) toast(t('largeToggle') + (STATE.large ? ' ON' : ' OFF'));
+  }
+  function toggleLarge() { applyLarge(!STATE.large); }
+  function paintTabs(tab) {
+    if (tab) STATE.activeTab = tab;
+    $$('#tabbar [data-tab]').forEach(function (b) { b.setAttribute('aria-current', String(b.getAttribute('data-tab') === STATE.activeTab)); });
+    window.__JD_STATE.tab = STATE.activeTab;
+  }
+  function scrollToEl(sel) {
+    var el = $(sel); if (!el) return;
+    try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+  }
+  function openInquiry(placeId) {
+    var p = placeId ? SIDO_PLACE(placeId) : null;
+    $('#inquiryDone').hidden = true;
+    $('#inquiryForm').hidden = false;
+    $('#inquiryStatus').textContent = '';
+    $('#inqPlace').value = p ? nameOf(p) : '';
+    $('#inquiryModal').setAttribute('data-place', placeId || '');
+    showModal('inquiryModal');
+    setTimeout(function () { var el = p ? $('#inqMsg') : $('#inqPlace'); if (el) el.focus(); }, 50);
+  }
+  function submitInquiry(e) {
+    e.preventDefault();
+    var place = ($('#inqPlace').value || '').trim(), msg = ($('#inqMsg').value || '').trim();
+    if (!place) { $('#inquiryStatus').textContent = t('inquiryNeedPlace'); $('#inqPlace').focus(); return; }
+    if (!msg) { $('#inquiryStatus').textContent = t('inquiryNeedMsg'); $('#inqMsg').focus(); return; }
+    var now = new Date();
+    var no = 'JK-I-' + now.getFullYear() + pad2(now.getMonth() + 1) + pad2(now.getDate()) + '-' + String(Math.floor(1000 + Math.random() * 9000));
+    var rec = { no: no, at: now.toISOString().slice(0, 16).replace('T', ' '), place: place, type: $('#inqType').value, msg: msg,
+      contact: ($('#inqContact').value || '').trim(), sido: STATE.regionId || '' };
+    var list = LS.get('jd.inquiry.v1', []) || []; list.unshift(rec); if (list.length > 50) list.length = 50; LS.set('jd.inquiry.v1', list);
+    $('#inquiryForm').hidden = true;
+    var box = $('#inquiryDone'); box.hidden = false;
+    box.innerHTML = '<b>' + esc(t('inquiryDone')) + '</b><div>' + esc(t('inquiryDoneBody', no)) + '</div><button class="btn ghost sm" type="button" data-close="inquiryModal">' + esc(t('close')) + '</button>';
+    toast(t('inquiryDone'));
+  }
+  function openMyTrip() {
+    var body = $('#myTripBody'); if (!body) return;
+    var html = '';
+    var routes = [];
+    STATE.sidos.forEach(function (s) { var rt = LS.get('jd.route.v1.' + s.id, []); if (rt && rt.length) routes.push({ s: s, n: rt.length }); });
+    html += '<div class="mytrip-sec"><h3>🗺️ ' + esc(t('myTripRoutes')) + '</h3>';
+    if (routes.length) routes.forEach(function (x) { html += '<div class="mytrip-row"><span>' + esc(brandOf(x.s)) + ' · ' + esc(t('myTripRouteN', x.n)) + '</span><button class="btn ghost sm" type="button" data-trip-open="' + esc(x.s.id) + '">' + esc(t('myTripOpen')) + '</button></div>'; });
+    else html += '<p class="muted small">' + esc(t('myTripEmpty')) + '</p>';
+    html += '</div>';
+    var itins = [];
+    STATE.sidos.forEach(function (s) { var it = LS.get('jd.itin.v1.' + s.id, null); if (it && it.ids && it.ids.length) itins.push({ s: s, it: it }); });
+    if (itins.length) {
+      html += '<div class="mytrip-sec"><h3>✨ ' + esc(t('myTripItins')) + '</h3>';
+      itins.forEach(function (x) { html += '<div class="mytrip-row"><span>' + esc(brandOf(x.s)) + ' · ' + esc(t('myTripRouteN', x.it.ids.length)) + ' · ' + esc(x.it.at || '') + '</span><button class="btn ghost sm" type="button" data-trip-open="' + esc(x.s.id) + '">' + esc(t('myTripOpen')) + '</button></div>'; });
+      html += '</div>';
+    }
+    var inq = LS.get('jd.inquiry.v1', []) || [];
+    html += '<div class="mytrip-sec"><h3>✏️ ' + esc(t('myTripInqs')) + ' (' + inq.length + ')</h3>';
+    if (inq.length) inq.slice(0, 10).forEach(function (q) { html += '<div class="mytrip-row"><span>' + esc(q.no) + ' · ' + esc(q.place) + ' · ' + esc(q.type) + '</span><span class="muted small">' + esc(q.at || '') + '</span></div>'; });
+    else html += '<p class="muted small">' + esc(t('myTripEmpty')) + '</p>';
+    html += '</div>';
+    body.innerHTML = html;
+    showModal('myTripModal');
+  }
+  function openMenu() { showModal('menuModal'); }
+  function replaceModal(fromId, toId) {
+    var m = $('#' + fromId); if (m) m.hidden = true;
+    if (activeModal === fromId) activeModal = null;
+    showModal(toId);
+  }
+  function bindV2() {
+    var lb = $('#largeBtn'); if (lb) lb.addEventListener('click', toggleLarge);
+    $$('[data-large-toggle]').forEach(function (b) { b.addEventListener('click', toggleLarge); });
+    var ct = $('#catTiles');
+    if (ct) ct.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-tile]'); if (!b) return;
+      var act = b.getAttribute('data-tile');
+      if (act.indexOf('cat:') === 0) {
+        var c = act.slice(4);
+        STATE.filters.cat = (STATE.filters.cat === c && !STATE.filters.pet) ? 'all' : c;
+        STATE.filters.pet = false;
+        applyFilters(); renderCatTiles(); renderPetChip(); scrollToEl('#listTitle');
+      } else if (act === 'pet') {
+        STATE.filters.pet = !STATE.filters.pet; STATE.filters.cat = 'all';
+        applyFilters(); renderCatTiles(); renderPetChip(); scrollToEl('#listTitle');
+      } else if (act === 'calc') { scrollToEl('#calcCard'); }
+      else if (act === 'partner') { openPartner(); }
+    });
+    var dc = $('#distChips');
+    if (dc) dc.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-distkm]'); if (!b) return;
+      STATE.filters.distKm = parseInt(b.getAttribute('data-distkm'), 10) || 0;
+      applyFilters(); renderDistChips(); renderCatTiles();
+    });
+    var pc = $('#petChip');
+    if (pc) pc.addEventListener('click', function () {
+      STATE.filters.pet = !STATE.filters.pet;
+      applyFilters(); renderPetChip(); renderCatTiles();
+    });
+    var nm = $('#nearMeBtn');
+    if (nm) nm.addEventListener('click', function () {
+      if (!navigator.geolocation) { toast(t('geoDenied')); return; }
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        STATE.geo = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+        if (!STATE.filters.distKm) STATE.filters.distKm = 20;
+        applyFilters(); renderDistChips(); renderPetChip(); renderCatTiles(); toast(t('geoOk'));
+      }, function () { toast(t('geoDenied')); }, { timeout: 6000, maximumAge: 300000 });
+    });
+    var sm = $('#startMap'); if (sm) sm.addEventListener('click', function () { paintTabs('map'); scrollToEl('#mapCard'); toast(t('startMapToast')); });
+    var si = $('#startItin'); if (si) si.addEventListener('click', function () { paintTabs('itin'); scrollToEl('#itinCard'); toast(t('startItinToast')); });
+    var im = $('#itinMode');
+    if (im) im.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-itinmode]'); if (!b) return;
+      STATE.itinMode = b.getAttribute('data-itinmode');
+      renderItinMode(); paintItinDetail(); populateItinOrigin(); updateState({});
+    });
+    var idt = $('#itinDetail');
+    if (idt) idt.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-dw],[data-dspan],[data-dtheme],[data-dt],[data-dp],[data-db],[data-dage],[data-dstart]'); if (!b) return;
+      var d = STATE.itinDetail;
+      if (b.hasAttribute('data-dw')) d.weather = b.getAttribute('data-dw');
+      else if (b.hasAttribute('data-dspan')) d.span = b.getAttribute('data-dspan');
+      else if (b.hasAttribute('data-dt')) d.transport = b.getAttribute('data-dt');
+      else if (b.hasAttribute('data-dp')) d.people = b.getAttribute('data-dp');
+      else if (b.hasAttribute('data-db')) d.budget = b.getAttribute('data-db');
+      else if (b.hasAttribute('data-dstart')) d.startTime = b.getAttribute('data-dstart');
+      else if (b.hasAttribute('data-dtheme')) {
+        var th = b.getAttribute('data-dtheme'); var arr = (d.themes || ['any']).slice();
+        if (th === 'any') arr = ['any'];
+        else { arr = arr.filter(function (x) { return x !== 'any'; }); var ix = arr.indexOf(th); if (ix >= 0) arr.splice(ix, 1); else arr.push(th); if (!arr.length) arr = ['any']; }
+        d.themes = arr;
+      } else if (b.hasAttribute('data-dage')) {
+        var ag = b.getAttribute('data-dage'); var aa = (d.ages || []).slice(); var i2 = aa.indexOf(ag); if (i2 >= 0) aa.splice(i2, 1); else aa.push(ag); d.ages = aa;
+      }
+      paintItinDetail();
+    });
+    var ds = $('#dStart'); if (ds) ds.addEventListener('change', function () { STATE.itinDetail.startTime = ds.value || '09:00'; paintItinDetail(); });
+    var dorg = $('#dOrigin'); if (dorg) dorg.addEventListener('change', function () { STATE.itinDetail.origin = dorg.value || 'all'; });
+    var tb = $('#tabbar');
+    if (tb) tb.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-tab]'); if (!b) return;
+      var tab = b.getAttribute('data-tab');
+      if (tab === 'home') { paintTabs('home'); if (STATE.regionId) backToHub(); else window.scrollTo({ top: 0, behavior: 'smooth' }); }
+      else if (tab === 'map') { if (STATE.regionId && STATE.region) { paintTabs('map'); scrollToEl('#mapCard'); } else { paintTabs('home'); toast(t('needRegion')); } }
+      else if (tab === 'itin') { if (STATE.regionId && STATE.region) { paintTabs('itin'); scrollToEl('#itinCard'); } else { paintTabs('home'); toast(t('needRegion')); } }
+      else if (tab === 'trip') { paintTabs('trip'); openMyTrip(); }
+      else if (tab === 'menu') { paintTabs('menu'); openMenu(); }
+    });
+    var mm = $('#menuModal');
+    if (mm) mm.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-menu],[data-lang]'); if (!b) return;
+      if (b.hasAttribute('data-lang')) { applyLang(b.getAttribute('data-lang')); closeModal('menuModal'); return; }
+      var act = b.getAttribute('data-menu');
+      if (act === 'theme') { toggleTheme(); return; }
+      if (act === 'large') { toggleLarge(); return; }
+      if (act === 'partner') { replaceModal('menuModal', 'partnerModal'); openPartner(); return; }
+      if (act === 'inquiry') { replaceModal('menuModal', 'inquiryModal'); openInquiry(); return; }
+      if (act === 'admin') { replaceModal('menuModal', 'adminModal'); openAdmin(); return; }
+      closeModal('menuModal');
+      if (act === 'hub') backToHub();
+      else if (act === 'calc') { if (STATE.region) scrollToEl('#calcCard'); }
+      else if (act === 'pet') { if (!STATE.region) { toast(t('needRegion')); return; } STATE.filters.pet = true; STATE.filters.cat = 'all'; applyFilters(); renderCatTiles(); renderPetChip(); scrollToEl('#listTitle'); }
+      else if (act.indexOf('cat:') === 0) { if (!STATE.region) { toast(t('needRegion')); return; } STATE.filters.cat = act.slice(4); STATE.filters.pet = false; applyFilters(); renderCatTiles(); renderPetChip(); scrollToEl('#listTitle'); }
+    });
+    var mtb = $('#myTripBody');
+    if (mtb) mtb.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-trip-open]'); if (!b) return;
+      var sid = b.getAttribute('data-trip-open');
+      hideModal('myTripModal');
+      if (modalPushed) { modalPushed = false; try { history.back(); } catch (err) {} }
+      setTimeout(function () { openSido(sid); }, 90);
+    });
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('.js-inquiry'); if (!b) return;
+      e.preventDefault();
+      openInquiry(b.getAttribute('data-id') || null);
+    });
+    var iq = $('#inquiryForm'); if (iq) iq.addEventListener('submit', submitInquiry);
+    window.addEventListener('popstate', function () {
+      modalPushed = false;
+      if (activeModal) { hideModal(activeModal); activeModal = null; return; }
+      ['detailModal', 'partnerModal', 'adminModal', 'inquiryModal', 'myTripModal', 'menuModal'].forEach(function (id) {
+        var m = $('#' + id); if (m && !m.hidden) hideModal(id);
+      });
+    });
   }
 
   /* ═══════════ 19. 부팅 ═══════════ */
@@ -1488,6 +2043,8 @@
     bind();
     // 초기 언어 적용(저장된 언어가 한국어가 아니면 정적 문구·브랜드·제목을 먼저 번역)
     applyLang(STATE.lang);
+    applyLarge(STATE.large, true);
+    paintTabs('home');
     var ito = $('#itinOut'); if (ito) ito.hidden = true;
     loadIndex().then(function (data) {
       STATE.index = data; STATE.sidos = data.sidos || []; STATE.groups = data.groups || [];
@@ -1515,7 +2072,8 @@
     openSido: openSido, backToHub: backToHub, applyLang: applyLang, applyFilters: applyFilters,
     routeAdd: routeAdd, routeRemove: routeRemove, optimizeRoute: optimizeRoute, buildItinerary: buildItinerary,
     openDetail: openDetail, closeModal: closeModal, openAdmin: openAdmin, openPartner: openPartner,
-    calcRoute: calcRoute, toast: toast, state: STATE
+    calcRoute: calcRoute, toast: toast, state: STATE,
+    openInquiry: openInquiry, openMyTrip: openMyTrip, openMenu: openMenu, toggleLarge: toggleLarge, paintTabs: paintTabs
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
