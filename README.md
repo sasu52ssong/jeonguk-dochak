@@ -40,4 +40,4 @@
 ## 검증
 
 - `work_jeonguk/verify_v2.py` — 로컬 + 라이브(`https://sasu52ssong.github.io/jeonguk-dochak/`) × 4뷰포트(`390-dark`, `360-dark`, `390-light`, `1440-dark`) = 뷰포트당 325개 검사. 결과 `v2_report_{local,live}.json`, 스크린샷 `verify_v2_shots/`.
-- 개인 생활권 하드코딩(`장흥면`, `37.7232`, `126.9464`) 0건 · 다국어 한글 잔여 0건 유지.
+- 개인 생활권 하드코딩 0건 · 다국어 한글 잔여 0건 유지.
