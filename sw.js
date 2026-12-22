@@ -1,7 +1,7 @@
-/* 전국도착 v4d 서비스워커 — 지역 JSON 네트워크 8초 타임아웃 → 캐시 폴백 → 503 */
-var CACHE = 'jeonguk-dochak-v4d';
+/* 전국도착 v4e 서비스워커 — 지역 JSON 네트워크 8초 타임아웃 → 캐시 폴백 → 503 */
+var CACHE = 'jeonguk-dochak-v4e';
 var NET_TIMEOUT_MS = 8000;
-var CORE = ['/', './', 'index.html', 'assets/app.css?v=4d', 'assets/app.js?v=4d', 'data/regions/index.json', 'icons/favicon.svg', 'manifest.webmanifest'];
+var CORE = ['/', './', 'index.html', 'assets/app.css?v=4e', 'assets/app.js?v=4e', 'data/regions/index.json', 'icons/favicon.svg', 'manifest.webmanifest'];
 
 function fetchWithTimeout(req, ms) {
   return new Promise(function (resolve, reject) {

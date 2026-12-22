@@ -13,11 +13,12 @@
 })();
 </script>
 <script id="jd-large-boot">
-/* v4d: 글씨 크기 3단계 — 큰 글씨(big, 기본) · 중간(mid) · 작은(small).
-   새 키 jd.textSize.v1('big'|'mid'|'small'), 기존 jd.large.v1(true→big, false/0→small) 호환.
-   첫 페인트 전에 html[data-text-size]와 클래스를 붙여 깜빡임을 막는다 */
+/* v4e: 글씨 크기 3단계 — 기본 중간 글씨(mid, 1.07배) · 큰 글씨(big, 1.15배) · 작은 글씨(small, 1.0배).
+   강원도착 v47과 같은 배율·같은 기본값. 새 키 jd.textSize.v1('big'|'mid'|'small'),
+   기존 jd.large.v1(true→big, false/0→small) 호환, 저장값 없음→mid.
+   실제 배율(px 스케일)은 app.js applyTextSize 가 HTML 전체 글자 크기에 곱해 적용한다. */
 (function () {
-  var size = 'big';
+  var size = 'mid';
   try {
     var raw = localStorage.getItem('jd.textSize.v1');
     var v = null;
@@ -31,7 +32,7 @@
         size = (o === false || o === 0 || o === '0' || o === 'false') ? 'small' : 'big';
       }
     }
-  } catch (e) { size = 'big'; }
+  } catch (e) { size = 'mid'; }
   var h = document.documentElement;
   h.setAttribute('data-text-size', size);
   h.classList.toggle('large-text', size === 'big');
@@ -40,13 +41,13 @@
 })();
 </script>
 <title>전국도착 — 대한민국 17개 시·도 여행 지도·맞춤 일정</title>
-<meta name="description" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서. 강원 892곳·제주 241곳·15개 시·도 950곳(전국 2,083곳, 182개 시·군·구 교통 거점)의 지도 핀, 시군구·카테고리 필터, OSRM 실제 도로 동선, 맞춤 일정, 경비 계산기, 한/영/일/중 언어 지원.">
+<meta name="description" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서. 강원 892곳·제주 241곳·15개 시·도 950곳(전국 2,088곳, 182개 시·군·구 교통 거점·캐릭터)의 지도, 시군구·카테고리 필터, OSRM 실제 도로 동선, 맞춤 일정, 경비 계산기, 한/영/일/중 언어 지원.">
 <meta name="keywords" content="전국도착, 전국 여행, 강원도착, 제주도착, 17개 시도, 대한민국 여행 지도, 맞춤 일정, 여행 경비 계산기">
 <link rel="canonical" href="https://sasu52ssong.github.io/jeonguk-dochak/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="전국도착">
 <meta property="og:title" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서">
-<meta property="og:description" content="17개 시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 2,083곳 · 182개 도시 거점.">
+<meta property="og:description" content="17개 시·도를 고르면 캐릭터 핀 지도·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 2,088곳 · 182개 시·군·구 캐릭터.">
 <meta property="og:url" content="https://sasu52ssong.github.io/jeonguk-dochak/">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
@@ -57,7 +58,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
-<link rel="stylesheet" href="assets/app.css?v=4d">
+<link rel="stylesheet" href="assets/app.css?v=4e">
 <script type="application/ld+json" id="jd-jsonld">{"@context":"https://schema.org","@type":"WebApplication","name":"전국도착","alternateName":"Jeonguk Dochak","url":"https://sasu52ssong.github.io/jeonguk-dochak/","description":"대한민국 17개 시·도 여행을 한곳에서 — 지도 핀, 시군구·카테고리 필터, OSRM 도로 동선, 맞춤 일정, 경비 계산기.","applicationCategory":"TravelApplication","operatingSystem":"Web","inLanguage":["ko","en","ja","zh"]}</script>
 </head>
 <body>
@@ -90,15 +91,18 @@
 
 <header class="top" id="top">
   <div class="wrap top-in">
-    <a class="brand" href="#" id="brandHome" aria-label="전국도착">
+    <a class="brand" href="./" id="brandHome" aria-label="전국도착">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#ico-logo"/></svg>
       <span class="brand-name" id="brandName">전국<span class="a">도착</span></span>
       <span class="brand-tag" data-i18n="sloganShort">대한민국 17개 시·도 여행을 한곳에서</span>
     </a>
     <div class="top-actions">
+      <button id="themeBtn" class="top-btn icon-btn" type="button" aria-label="다크/라이트 전환" title="다크/라이트">🌙</button>
+      <button id="reloadBtn" class="top-btn icon-btn" type="button" aria-label="새로고침" title="새로고침">↻</button>
+      <button id="largeBtn" class="top-btn icon-btn" type="button" aria-label="글씨 크기: 중간 글씨" title="글씨 크기" aria-pressed="true">🔍</button>
       <div class="lang-wrap">
-        <button id="langBtn" class="top-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="언어 바꾸기 (한국어/English/日本語/中文)">
-          <span id="langCur">한국어</span><span class="caret" aria-hidden="true">▾</span>
+        <button id="langBtn" class="top-btn lang-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="언어 바꾸기 (한국어/English/日本語/中文)">
+          <span class="lang-globe" aria-hidden="true">🌐</span><span id="langCur">한</span>
         </button>
         <div id="langMenu" class="menu" role="listbox" hidden>
           <button role="option" data-lang="ko">한국어</button>
@@ -107,35 +111,73 @@
           <button role="option" data-lang="zh">中文</button>
         </div>
       </div>
-      <button id="themeBtn" class="top-btn icon-btn" aria-label="다크/라이트 전환" title="다크/라이트">🌙</button>
-      <button id="largeBtn" class="top-btn icon-btn" type="button" aria-label="글씨 크기: 큰 글씨 — 누르면 중간 글씨" title="글씨 크기: 큰 글씨 — 누르면 중간 글씨" aria-pressed="true">🔍</button>
-      <button id="adminBtn" class="top-btn icon-btn" aria-label="관리자 잠금" title="관리자">🔒</button>
+      <button id="menuBtn" class="top-btn icon-btn" type="button" aria-label="메뉴" title="메뉴">☰</button>
     </div>
   </div>
 </header>
+<!-- 강원도착 v47처럼 상단 바 아래 날짜·날씨·기준지 스트립 -->
+<div id="statusStrip" class="status-strip" aria-live="polite">
+  <div class="wrap status-strip-in">
+    <span class="ss-date" id="ssDate">📅</span>
+    <span class="ss-sep" aria-hidden="true">·</span>
+    <span class="ss-wx" id="ssWx" data-kind="fallback">❄️ 동절기</span>
+    <span class="ss-sep" aria-hidden="true">·</span>
+    <span class="ss-loc" id="ssLoc">📍 17개 시·도</span>
+    <button id="ssInfo" class="ss-info" type="button" aria-label="안내">ⓘ</button>
+  </div>
+</div>
 
 <main id="main" class="wrap">
   <!-- ═══ 17개 시·도 통합 허브 ═══ -->
   <section id="hub" class="hub" aria-labelledby="heroTitle">
-    <div class="hero">
-      <div class="hero-kicker" data-i18n="heroKicker">전국 17개 시·도 통합 여행 허브</div>
-      <h1 class="hero-title" id="heroTitle"><span data-i18n="heroT1">대한민국 17개 시·도 여행을</span> <em data-i18n="heroT2">한곳에서</em></h1>
-      <p class="hero-sub" id="heroSub" data-i18n="heroSub">시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 2,083곳 · 182개 도시 거점.</p>
-      <div class="hero-chips">
-        <span class="hero-stat"><b>17</b><span data-i18n="statSido">개 시·도</span></span>
-        <span class="hero-stat"><b id="statPlaces">2,083</b><span data-i18n="statPlaces">곳 장소</span></span>
-        <span class="hero-stat"><b>4</b><span data-i18n="statLangs">개 언어</span></span>
-        <span class="hero-stat"><b class="dots"><i class="g">●</i><i class="y">●</i><i class="w">●</i></b><span data-i18n="statTrust">신뢰도 3단계</span></span>
+    <div class="mast">
+      <div class="mast-in">
+        <div class="easybar" role="group" aria-label="글씨 크기">
+          <div class="size-seg" id="textSizeSeg" role="group" aria-label="글씨 크기">
+            <span class="size-ic" aria-hidden="true">🔍</span>
+            <button type="button" class="size-btn" data-size-pick="big" aria-pressed="false" aria-label="큰 글씨로 보기">큰 글씨</button>
+            <button type="button" class="size-btn" data-size-pick="mid" aria-pressed="true" aria-label="중간 글씨로 보기">중간 글씨</button>
+            <button type="button" class="size-btn" data-size-pick="small" aria-pressed="false" aria-label="작은 글씨로 보기">작은 글씨</button>
+          </div>
+          <span class="easybar-hint" id="easybarHint">기본 중간 글씨 — 위에서 크기를 바꿀 수 있어요</span>
+        </div>
+        <p class="mast-kicker" data-i18n="heroKicker">전국 17개 시·도 통합 여행 허브</p>
+        <h1 class="mast-title" id="heroTitle"><span data-i18n="heroT1">대한민국 17개 시·도 여행을</span> <em data-i18n="heroT2">한곳에서</em></h1>
+        <p class="mast-lede" id="heroSub" data-i18n="heroSub">시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 2,088곳.</p>
+        <div class="hero-chips">
+          <span class="hero-stat"><b>17</b><span data-i18n="statSido">개 시·도</span></span>
+          <span class="hero-stat"><b id="statPlaces">2,088</b><span data-i18n="statPlaces">곳 장소</span></span>
+          <span class="hero-stat"><b>4</b><span data-i18n="statLangs">개 언어</span></span>
+          <span class="hero-stat"><b class="dots"><i class="g">●</i><i class="y">●</i><i class="w">●</i></b><span data-i18n="statTrust">신뢰도 3단계</span></span>
+        </div>
+        <!-- ① 통합 검색 & 여행 시작 (강원도착 v47 첫 화면과 같은 구조) -->
+        <div class="hero-search" id="hubSearchBox" role="search">
+          <p class="step-kicker">① <span data-i18n="stepSearch">통합 검색 &amp; 여행 시작</span></p>
+          <div class="search-row hub-search-row">
+            <label class="search-box">
+              <span aria-hidden="true">🔍</span>
+              <input id="hubSearchInput" type="search" autocomplete="off" inputmode="search" spellcheck="false" aria-label="시·도 검색" data-i18n-ph="hubSearchPh" placeholder="시·도·지역·별칭 검색">
+              <button id="hubSearchClear" class="x-btn" type="button" aria-label="검색 지우기" hidden>✕</button>
+            </label>
+            <button id="hubSearchGo" class="btn cta search-go" type="button">🔍 <span data-i18n="searchGo">검색</span></button>
+          </div>
+          <p class="hub-search-note" id="hubSearchNote" hidden></p>
+        </div>
+        <p class="start-kicker">🧭 <span data-i18n="startLabel">여행 시작하기</span></p>
+        <div class="start-btns">
+          <button id="hubStartMap" class="start-btn" type="button"><span aria-hidden="true">🗺️</span> <b data-i18n="quickMap">지도에서 코스 그리기</b></button>
+          <button id="hubStartItin" class="start-btn cta" type="button"><span aria-hidden="true">✨</span> <b data-i18n="quickItin">맞춤 일정 만들기</b></button>
+        </div>
+        <!-- 17개 시·도 네이밍 칩 바 (강원도착의 시·군 네이밍 칩 바와 같은 위치·모양) -->
+        <section class="area-naming hub-naming" id="hubNaming" aria-labelledby="hubNamingTitle">
+          <div class="area-nh">
+            <p class="area-nh-t" id="hubNamingTitle"><span aria-hidden="true">🏷️</span> <span data-i18n="hubNamingTitle">17개 시·도 별칭</span></p>
+            <span class="area-nh-s" data-i18n="hubNamingHint">누르면 그 시·도가 바로 열립니다</span>
+          </div>
+          <div class="area-nb" id="hubSidoChips" role="group" aria-label="17개 시·도 별칭 칩"></div>
+          <p class="v47-nscroll" id="hubNamingScroll" hidden>← 옆으로 밀어 더 보기 →</p>
+        </section>
       </div>
-    </div>
-
-    <div class="easybar" role="group" aria-label="글씨 크기">
-      <div class="size-seg" id="textSizeSeg" role="group" aria-label="글씨 크기">
-        <button type="button" class="btn ghost sm size-btn" data-size-pick="big" aria-pressed="true" aria-label="큰 글씨로 보기">큰 글씨</button>
-        <button type="button" class="btn ghost sm size-btn" data-size-pick="mid" aria-pressed="false" aria-label="중간 글씨로 보기">중간 글씨</button>
-        <button type="button" class="btn ghost sm size-btn" data-size-pick="small" aria-pressed="false" aria-label="작은 글씨로 보기">작은 글씨</button>
-      </div>
-      <span class="muted small" id="easybarHint">지금은 큰 글씨 — 🔍 를 누르면 중간 글씨로 바뀌어요</span>
     </div>
     <div class="hub-head">
       <div class="group-tabs" id="groupTabs" role="tablist" aria-label="권역"></div>
@@ -210,8 +252,9 @@
 
     <div id="regionBody" hidden>
       <div class="quick-start" id="quickStart">
+        <p class="start-kicker">① <span data-i18n="startLabel">여행 시작하기</span></p>
         <button id="startMap" class="qs-btn" type="button"><span aria-hidden="true">🗺️</span> <b data-i18n="quickMap">지도에서 코스 그리기</b></button>
-        <button id="startItin" class="qs-btn" type="button"><span aria-hidden="true">✨</span> <b data-i18n="quickItin">맞춤 일정 만들기</b></button>
+        <button id="startItin" class="qs-btn cta" type="button"><span aria-hidden="true">✨</span> <b data-i18n="quickItin">맞춤 일정 만들기</b></button>
       </div>
 
       <!-- 시·군·구 네이밍 칩 바 (첫 화면 가로 스크롤 · 누르면 해당 시·군으로 필터/스크롤) -->
@@ -221,13 +264,14 @@
           <span class="area-nh-s" id="areaNamingHint">누르면 그 시·군으로 바로 이동</span>
         </div>
         <div class="area-nb" id="areaChips" role="group" aria-label="시·군 네이밍 칩"></div>
+        <p class="v47-nscroll" id="areaScrollHint" hidden>← 옆으로 밀어 더 보기 →</p>
       </section>
 
       <!-- v4: 도시 거점 상세 카드 (시·군 네이밍 칩 또는 지도 거점 핀을 누르면 펼쳐짐) -->
       <section class="dhc card" id="districtHubCard" hidden aria-live="polite" aria-label="도시 거점 상세 카드">
         <div class="dhc-top">
           <div class="dhc-id">
-            <span class="dhc-emoji" id="dhcEmoji" aria-hidden="true">🏷️</span>
+            <span class="dhc-avatar" id="dhcAvatar" aria-hidden="true"><img id="dhcChar" class="dhc-char" alt="" width="224" height="224" decoding="async" hidden><span class="dhc-emoji" id="dhcEmoji">🏷️</span></span>
             <div class="dhc-id-t">
               <h2 class="dhc-name" id="dhcName"></h2>
               <p class="dhc-official" id="dhcOfficial"></p>
@@ -252,8 +296,9 @@
       </section>
 
       <section class="top6" id="top6Sec" aria-labelledby="top6Title">
-        <div class="top6-head">
-          <h2 id="top6Title" data-i18n="top6Title">🔥 인기 여행지 TOP 6</h2>
+        <div class="top6-head sec-head">
+          <p class="sec-kicker" id="top6Kicker">② <span data-i18n="secTop6">인기 여행지 TOP 6</span></p>
+          <h2 id="top6Title">🔥 인기 여행지 TOP 6</h2>
           <p class="muted small" id="top6Sub"></p>
         </div>
         <div class="top6-grid" id="top6Grid"></div>
@@ -262,6 +307,7 @@
       <div class="cat-tiles" id="catTiles" role="group" aria-label="카테고리 바로가기"></div>
 
       <div class="controls card">
+        <p class="sec-kicker" id="searchKicker">⑤ <span data-i18n="secSearch">장소 찾기 · 검색·필터</span></p>
         <div class="search-row">
           <label class="search-box">
             <span aria-hidden="true">🔍</span>
@@ -283,10 +329,12 @@
 
       <div class="map-layout">
         <div class="map-card card" id="mapCard">
+          <p class="sec-kicker map-step" id="mapStepKicker">③ <span data-i18n="secMap">지도 기반 여행 코스</span> <span class="muted" data-i18n="secMapSub">— 캐릭터 핀을 누르면 동네 장소가 열려요</span></p>
           <div class="map-toolbar">
             <div class="map-title" id="mapTitle">지도</div>
             <div class="map-btns">
-              <button id="mapHubToggle" class="map-btn hub-toggle" type="button" aria-label="거점 핀 보기/숨기기" aria-pressed="true" title="거점 핀">🚉</button>
+              <button id="mapLevelBack" class="map-btn level-back" type="button" aria-label="시·군·구 전체 지도로 돌아가기" title="전체 지도" hidden>←</button>
+              <button id="mapHubToggle" class="map-btn hub-toggle" type="button" aria-label="캐릭터 핀 보기/숨기기" aria-pressed="true" title="캐릭터 핀">🏷️</button>
               <button id="mapZoomIn" class="map-btn" type="button" aria-label="확대">＋</button>
               <button id="mapZoomOut" class="map-btn" type="button" aria-label="축소">－</button>
               <button id="mapReset" class="map-btn" type="button" aria-label="지도 초기화">⌂</button>
@@ -294,7 +342,16 @@
           </div>
           <div class="map-wrap" id="mapWrap">
             <svg id="mapSvg" role="img" aria-label="지역 지도"></svg>
-            <div class="map-caption" id="mapCaption" data-i18n="mapCaption">핀을 누르면 장소가 열려요 · 끌어서 이동 · ＋/－ 확대</div>
+            <div class="map-caption" id="mapCaption">캐릭터 핀을 누르면 그 동네 장소가 열려요 · 끌어서 이동 · ＋/－ 확대</div>
+          </div>
+          <div class="map-ctl" id="mapCtl">
+            <div class="map-ctl-row">
+              <button id="routeDrawBtn" class="route-draw-btn" type="button" aria-pressed="false"><span aria-hidden="true">👈</span> <span id="routeDrawBtnTx">눌러서 동선 그리기</span></button>
+              <button id="routeDrawReset" class="btn ghost sm route-reset" type="button" hidden>↺ <span data-i18n="routeReset">동선 초기화</span></button>
+            </div>
+            <p class="map-hint" id="routeDrawHint">핀을 순서대로 누르면 동선·시간·거리가 그려집니다</p>
+            <ol class="map-route-nav" id="mapRouteNav" hidden></ol>
+            <p class="map-route-sum" id="mapRouteSum" hidden></p>
           </div>
           <p class="map-eta" id="mapHubEta" hidden></p>
           <p class="map-eta-note" id="mapHubEtaNote" hidden></p>
@@ -313,6 +370,7 @@
           </div>
 
           <div class="card itin-card" id="itinCard">
+            <p class="sec-kicker" id="itinKicker">④ <span data-i18n="secItin">맞춤 일정 · 조건 추천</span></p>
             <h2 class="card-h"><span aria-hidden="true">✨</span> <span data-i18n="itinTitle">맞춤 일정</span></h2>
             <div class="itin-mode" id="itinMode" role="tablist" aria-label="일정 모드">
               <button type="button" role="tab" data-itinmode="simple" aria-pressed="true" data-i18n="itinSimple">간편</button>
@@ -405,6 +463,7 @@
       <div class="more-row"><button id="moreBtn" class="btn ghost" type="button" hidden></button></div>
 
       <div class="card calc-card" id="calcCard">
+        <p class="sec-kicker" id="calcKicker">⑥ <span data-i18n="secCalc">경비 계산기 · 엔빵</span></p>
         <h2 class="card-h"><span aria-hidden="true">🧮</span> <span data-i18n="calcTitle">여행 경비 계산기 · 엔빵</span></h2>
         <div class="calc-grid">
           <label><span data-i18n="calcPeople">인원</span><input id="calcPeople" type="number" min="1" max="20" step="1" value="2" inputmode="numeric"></label>
@@ -422,6 +481,7 @@
       </div>
 
       <div class="trust-box card">
+        <p class="sec-kicker" id="trustKicker">⑦ <span data-i18n="secTrust">정보 신뢰도 · 7대 검증</span></p>
         <h2 class="card-h"><span class="dots"><i class="g">●</i><i class="y">●</i><i class="w">●</i></span> <span data-i18n="trustTitle">정보 신뢰도 3단계</span></h2>
         <ul class="trust-list">
           <li><span class="tb green"><i class="g">●</i> <span data-i18n="trustGreen">공식·확인</span></span><span data-i18n="trustGreenD">공식 기관·지자체 안내나 현장 확인 기록이 있는 정보</span></li>
@@ -458,7 +518,7 @@
       <button id="partnerOpen" class="btn ghost sm" type="button"><span aria-hidden="true">🏢</span> <span data-i18n="partnerBtn">입점·제휴 신청</span></button>
     </div>
     <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다.</p>
-    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4d · 17개 시·도 182개 시·군·구 교통 거점(hub) · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
+    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4e · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
   </div>
 </footer>
 
@@ -584,8 +644,8 @@
         <div class="size-menu" role="group" aria-labelledby="menuSizeLbl">
           <span class="muted small" id="menuSizeLbl" data-i18n="largeToggle">글씨 크기</span>
           <div class="row">
-            <button type="button" class="btn ghost sm" data-menu="size:big" aria-pressed="true" aria-label="큰 글씨로 보기">🔍 큰 글씨</button>
-            <button type="button" class="btn ghost sm" data-menu="size:mid" aria-pressed="false" aria-label="중간 글씨로 보기">중간 글씨</button>
+            <button type="button" class="btn ghost sm" data-menu="size:big" aria-pressed="false" aria-label="큰 글씨로 보기">큰 글씨</button>
+            <button type="button" class="btn ghost sm" data-menu="size:mid" aria-pressed="true" aria-label="중간 글씨로 보기">중간 글씨</button>
             <button type="button" class="btn ghost sm" data-menu="size:small" aria-pressed="false" aria-label="작은 글씨로 보기">작은 글씨</button>
           </div>
         </div>
@@ -612,7 +672,7 @@
           <button type="button" class="btn ghost sm" data-menu="partner" data-i18n="tilePartner">🏢 업체 입점·제휴</button>
           <button type="button" class="btn ghost sm" data-menu="inquiry" data-i18n="cardEdit">✏️ 정보 수정·폐업 제보</button>
           <button type="button" class="btn ghost sm" data-menu="hub" data-i18n="backHub">17개 시·도 선택</button>
-          <button type="button" class="btn ghost sm" data-menu="admin" data-i18n="adminTitle">🔒 관리자 잠금</button>
+          <button type="button" class="btn ghost sm" data-menu="admin" id="adminBtn" data-i18n="adminTitle">🔒 관리자 잠금</button>
         </div>
       </div>
     </div>
@@ -622,6 +682,6 @@
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <button id="toTop" class="to-top" type="button" aria-label="맨 위로" hidden>↑</button>
 
-<script src="assets/app.js?v=4d"></script>
+<script src="assets/app.js?v=4e"></script>
 </body>
 </html>
