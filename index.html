@@ -12,6 +12,20 @@
   } catch (e) {}
 })();
 </script>
+<script id="jd-large-boot">
+/* v4c: 큰 글씨 모드가 기본 — 저장값이 명시적 작게(false/0)일 때만 작게. 첫 페인트 전에 클래스를 붙여 깜빡임을 막는다 */
+(function () {
+  var small = false;
+  try {
+    var raw = localStorage.getItem('jd.large.v1');
+    if (raw !== null) {
+      var v = JSON.parse(raw);
+      small = (v === false || v === 0 || v === '0' || v === 'false');
+    }
+  } catch (e) { small = false; }
+  if (!small) document.documentElement.classList.add('large-text');
+})();
+</script>
 <title>전국도착 — 대한민국 17개 시·도 여행 지도·맞춤 일정</title>
 <meta name="description" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서. 강원 892곳·제주 241곳·15개 시·도 950곳(전국 2,083곳, 182개 시·군·구 교통 거점)의 지도 핀, 시군구·카테고리 필터, OSRM 실제 도로 동선, 맞춤 일정, 경비 계산기, 한/영/일/중 언어 지원.">
 <meta name="keywords" content="전국도착, 전국 여행, 강원도착, 제주도착, 17개 시도, 대한민국 여행 지도, 맞춤 일정, 여행 경비 계산기">
@@ -27,7 +41,10 @@
 <meta name="twitter:description" content="17개 시·도 통합 여행 허브 — 지도·동선·맞춤 일정·경비 계산기.">
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="assets/app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
+<link rel="stylesheet" href="assets/app.css?v=4c">
 <script type="application/ld+json" id="jd-jsonld">{"@context":"https://schema.org","@type":"WebApplication","name":"전국도착","alternateName":"Jeonguk Dochak","url":"https://sasu52ssong.github.io/jeonguk-dochak/","description":"대한민국 17개 시·도 여행을 한곳에서 — 지도 핀, 시군구·카테고리 필터, OSRM 도로 동선, 맞춤 일정, 경비 계산기.","applicationCategory":"TravelApplication","operatingSystem":"Web","inLanguage":["ko","en","ja","zh"]}</script>
 </head>
 <body>
@@ -78,7 +95,7 @@
         </div>
       </div>
       <button id="themeBtn" class="top-btn icon-btn" aria-label="다크/라이트 전환" title="다크/라이트">🌙</button>
-      <button id="largeBtn" class="top-btn icon-btn" type="button" aria-label="큰 글씨 모드" title="큰 글씨 모드" aria-pressed="false">🔍</button>
+      <button id="largeBtn" class="top-btn icon-btn" type="button" aria-label="작은 글씨 모드로 변환" title="작은 글씨 모드로 변환" aria-pressed="true">🔍</button>
       <button id="adminBtn" class="top-btn icon-btn" aria-label="관리자 잠금" title="관리자">🔒</button>
     </div>
   </div>
@@ -100,8 +117,8 @@
     </div>
 
     <div class="easybar" role="group" aria-label="쉬운 화면 도구">
-      <button type="button" class="btn ghost sm" data-large-toggle aria-pressed="false">🔍 <span data-i18n="largeToggle">큰 글씨</span></button>
-      <span class="muted small" data-i18n="easybarHint">어린이·어르신도 편하게 — 글자를 크게</span>
+      <button type="button" class="btn ghost sm" data-large-toggle aria-pressed="true" aria-label="작은 글씨 모드로 변환">🔍 <span id="largeToggleTx">작은 글씨로 보기</span></button>
+      <span class="muted small" id="easybarHint">기본 큰 글씨 — 작게 보려면 버튼을 누르세요</span>
     </div>
     <div class="hub-head">
       <div class="group-tabs" id="groupTabs" role="tablist" aria-label="권역"></div>
@@ -424,7 +441,7 @@
       <button id="partnerOpen" class="btn ghost sm" type="button"><span aria-hidden="true">🏢</span> <span data-i18n="partnerBtn">입점·제휴 신청</span></button>
     </div>
     <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다.</p>
-    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v2 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 752곳 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
+    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4c · 17개 시·도 182개 시·군·구 교통 거점(hub) · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
   </div>
 </footer>
 
@@ -546,7 +563,7 @@
         <h3 data-i18n="menuDisplay">화면</h3>
         <div class="row">
           <button type="button" class="btn ghost sm" data-menu="theme" data-i18n="menuTheme">🌙 다크/라이트</button>
-          <button type="button" class="btn ghost sm" data-menu="large" data-i18n="menuBig">🔍 큰 글씨</button>
+          <button type="button" class="btn ghost sm" data-menu="large" aria-pressed="true">🔍 작은 글씨로 보기</button>
         </div>
         <h3 data-i18n="menuLang">언어</h3>
         <div class="row">
@@ -581,6 +598,6 @@
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <button id="toTop" class="to-top" type="button" aria-label="맨 위로" hidden>↑</button>
 
-<script src="assets/app.js"></script>
+<script src="assets/app.js?v=4c"></script>
 </body>
 </html>

@@ -250,8 +250,18 @@
     goHub: ['허브로', 'Hub', 'ハブへ', '返回首页'],
     all: ['전체', 'All', 'すべて', '全部'],
     searchPh: ['장소·주소·키워드 검색 (예: 해변, 시장, 궁)', 'Search places, addresses or keywords', '場所・住所・キーワード検索（例：海辺、市場、宮）', '搜索地点、地址或关键词（例：海滩、市场、宫）'],
-    largeToggle: ['큰 글씨', 'Large text', '大きい文字', '大字体'],
-    easybarHint: ['어린이·어르신도 편하게 — 글자를 크게', 'Easy reading for kids and seniors — bigger text', 'お子様・ご年配の方にも読みやすく — 文字を大きく', '孩子和长辈也能轻松阅读 — 字体放大'],
+    largeToggle: ['글씨 크기', 'Text size', '文字サイズ', '字体大小'],
+    largeToSmall: ['작은 글씨로 보기', 'View in small text', '小さい文字で見る', '以小字查看'],
+    largeToLarge: ['큰 글씨로 보기', 'View in large text', '大きい文字で見る', '以大字查看'],
+    largeToSmallAria: ['작은 글씨 모드로 변환', 'Switch to small text mode', '小さい文字モードに切り替え', '切换到小字模式'],
+    largeToLargeAria: ['큰 글씨 모드로 변환', 'Switch to large text mode', '大きい文字モードに切り替え', '切换到大字模式'],
+    menuBigToSmall: ['🔍 작은 글씨로 보기', '🔍 View in small text', '🔍 小さい文字で見る', '🔍 以小字查看'],
+    menuBigToLarge: ['🔍 큰 글씨로 보기', '🔍 View in large text', '🔍 大きい文字で見る', '🔍 以大字查看'],
+    easybarHint: ['기본 큰 글씨 — 작게 보려면 버튼을 누르세요', 'Large text by default — tap the button to view smaller', '基本は大きい文字 — 小さく見るにはボタンを押してください', '默认大字 — 点击按钮可切换为小字'],
+    easybarHintLarge: ['기본 큰 글씨 — 작게 보려면 버튼을 누르세요', 'Large text by default — tap the button to view smaller', '基本は大きい文字 — 小さく見るにはボタンを押してください', '默认大字 — 点击按钮可切换为小字'],
+    easybarHintSmall: ['작은 글씨 — 크게 보려면 버튼을 누르세요', 'Small text — tap the button to view larger', '小さい文字 — 大きく見るにはボタンを押してください', '小字 — 点击按钮可切换为大字'],
+    largeToastSmall: ['작은 글씨로 바꿨어요', 'Switched to small text', '小さい文字に変更しました', '已切换为小字'],
+    largeToastLarge: ['큰 글씨로 바꿨어요', 'Switched to large text', '大きい文字に変更しました', '已切换为大字'],
     top6Title: ['🔥 인기 여행지 TOP 6', '🔥 Top 6 popular spots', '🔥 人気スポットTOP 6', '🔥 热门景点 TOP 6'],
     top6Sub: ['{0} 기준 — 카드를 누르면 장소 상세가 열립니다.', 'Based on {0} — tap a card to open its details.', '{0}基準 — カードを押すと詳細が開きます。', '以{0}为基准 — 点击卡片打开详情。'],
     quickMap: ['지도에서 코스 그리기', 'Draw a route on the map', '地図でコースを描く', '在地图上规划路线'],
@@ -350,7 +360,7 @@
     menuTitle: ['메뉴', 'Menu', 'メニュー', '菜单'],
     menuDisplay: ['화면', 'Display', '画面', '显示'],
     menuTheme: ['🌙 다크/라이트', '🌙 Dark/Light', '🌙 ダーク/ライト', '🌙 深色/浅色'],
-    menuBig: ['🔍 큰 글씨', '🔍 Large text', '🔍 大きい文字', '🔍 大字体'],
+    menuBig: ['🔍 작은 글씨로 보기', '🔍 View in small text', '🔍 小さい文字で見る', '🔍 以小字查看'],
     menuLang: ['언어', 'Language', '言語', '语言'],
     menuGo: ['바로가기', 'Shortcuts', 'ショートカット', '快捷入口'],
     menuMore: ['더 보기', 'More', 'その他', '更多'],
@@ -390,7 +400,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v4b · 17개 시·도 182개 시·군·구 교통 거점(hub) · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4b · transport hubs for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · expanded across 15 regions · Coordinates OpenStreetMap · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4b・17市・道182市・郡・区の代表交通拠点・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道を拡充・座標OpenStreetMap・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4b · 17个市·道182个市·郡·区交通枢纽 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充 · 坐标OpenStreetMap · 照片Google地图·维基共享资源 · 2026.12']
+    footMeta: ['전국도착 v4c · 17개 시·도 182개 시·군·구 교통 거점(hub) · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4c · transport hubs for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · expanded across 15 regions · Coordinates OpenStreetMap · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4c・17市・道182市・郡・区の代表交通拠点・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道を拡充・座標OpenStreetMap・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4c · 17个市·道182个市·郡·区交通枢纽 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充 · 坐标OpenStreetMap · 照片Google地图·维基共享资源 · 2026.12']
   };
   function t(key) {
     var row = T[key];
@@ -444,7 +454,12 @@
     itinIds: [], itinData: null,
     map: { W: 0, H: 0, proj: null, s: 1, x: 0, y: 0, pins: 0 },
     detailId: null, adminOpen: false,
-    large: !!LS.get('jd.large.v1', false), activeTab: 'home',
+    // v4c: 큰 글씨가 기본 — 저장값이 없으면 켜짐, 명시적으로 작게(false/0)를 고른 경우에만 꺼짐
+    large: (function () {
+      var v = LS.get('jd.large.v1', null);
+      if (v === null) return true;
+      return !(v === false || v === 0 || v === '0' || v === 'false');
+    })(), activeTab: 'home',
     hubPins: true, dhc: { open: false, district: null, eta: null, seq: 0, tabs: null }
   };
   if (LANGS.indexOf(STATE.lang) < 0) STATE.lang = 'ko';
@@ -986,8 +1001,16 @@
     LS.set('jd.heroLast.v1.' + r.sido, pick.id);
     return pick;
   }
+  // v4c: 네이밍 칩 바 오른쪽 페이드(더 볼 칩이 있을 때만) — 스크롤 가능성 표현
+  function updateAreaFade() {
+    var chips = $('#areaChips'); if (!chips) return;
+    var canR = chips.scrollWidth - chips.clientWidth - chips.scrollLeft > 2;
+    var canL = chips.scrollLeft > 2;
+    chips.classList.toggle('fade-r', canR);
+    chips.classList.toggle('fade-l', canL);
+  }
   // 지역 첫 화면 시·군·구 네이밍 칩 바
-  function renderAreaBar(r) {
+  function renderAreaBar(r) { 
     var wrap = $('#areaNaming'), chips = $('#areaChips');
     if (!wrap || !chips) return;
     if (!r || !r.districts || !r.districts.length) { wrap.hidden = true; chips.innerHTML = ''; return; }
@@ -999,6 +1022,13 @@
       return '<button type="button" class="area-chip" data-area-district="' + esc(d.id) + '" aria-pressed="' + (STATE.filters.district === d.id) + '">' +
         '<span class="area-chip-t">' + esc(districtLabel(d)) + '</span><span class="area-chip-n">' + d.count + '</span></button>';
     }).join('');
+    if (!chips.__fadeBound) {
+      chips.__fadeBound = true;
+      chips.addEventListener('scroll', updateAreaFade, { passive: true });
+      window.addEventListener('resize', debounce(updateAreaFade, 120));
+    }
+    updateAreaFade();
+    setTimeout(updateAreaFade, 60);
   }
 
   /* ═══════════ v4: 도시 거점 상세 카드 (#districtHubCard) ═══════════ */
@@ -1191,8 +1221,10 @@
     ];
     wrap.innerHTML = tiles.map(function (x) {
       var pressed = x[0] === 'pet' ? !!STATE.filters.pet : ((x[0] !== 'calc' && x[0] !== 'partner') && STATE.filters.cat === x[0]);
+      // v4c: 반려견 타일은 이미 🐶 아이콘(.ci)을 따로 그리므로 라벨 앞의 중복 이모지를 뺀다
+      var tileLabel = x[0] === 'pet' ? x[2].replace(/^🐶\s*/, '') : x[2];
       return '<button type="button" class="ctile' + (x[0] === 'pet' ? ' pet' : '') + '" data-tile="' + x[4] + '" aria-pressed="' + pressed + '">' +
-        '<span class="ci" aria-hidden="true">' + x[1] + '</span><span class="ct">' + esc(x[2]) + '</span>' + (x[3] !== '' ? '<span class="cn">' + x[3] + '</span>' : '') + '</button>';
+        '<span class="ci" aria-hidden="true">' + x[1] + '</span><span class="ct">' + esc(tileLabel) + '</span>' + (x[3] !== '' ? '<span class="cn">' + x[3] + '</span>' : '') + '</button>';
     }).join('');
   }
   function renderDistChips() {
@@ -2047,6 +2079,7 @@
       document.title = TITLE[lang];
     }
     applyStaticI18n();
+    paintLargeLabels();
     // 언어를 바꾸면 이전 언어로 떠 있던 토스트를 즉시 숨긴다 (EN/日/中 화면에 한글 토스트 잔존 방지)
     var tEl = $('#toast'); if (tEl) { tEl.hidden = true; clearTimeout(toastTimer); }
     $('#langBtn').setAttribute('aria-label', lang === 'ko' ? '언어 바꾸기 (한국어/English/日本語/中文)' : 'Change language (한국어/English/日本語/中文)');
@@ -2408,14 +2441,30 @@
   }
 
   /* ═══════════ 18b. v2 기능 (큰 글씨·탭·반려견·거리·제보·내 여행·메뉴) ═══════════ */
+  function paintLargeLabels() {
+    var on = !!STATE.large;
+    var labelTx = on ? t('largeToSmall') : t('largeToLarge');
+    var ariaTx = on ? t('largeToSmallAria') : t('largeToLargeAria');
+    var menuTx = on ? t('menuBigToSmall') : t('menuBigToLarge');
+    var hintTx = on ? t('easybarHintLarge') : t('easybarHintSmall');
+    $$('[data-large-toggle]').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(on));
+      b.setAttribute('aria-label', ariaTx);
+      var tx = b.querySelector('#largeToggleTx'); if (tx) tx.textContent = labelTx;
+    });
+    var lb = $('#largeBtn');
+    if (lb) { lb.setAttribute('aria-pressed', String(on)); lb.setAttribute('aria-label', ariaTx); lb.setAttribute('title', ariaTx); }
+    var mb = $('#menuModal [data-menu="large"]');
+    if (mb) { mb.setAttribute('aria-pressed', String(on)); mb.textContent = menuTx; }
+    var eh = $('#easybarHint'); if (eh) eh.textContent = hintTx;
+  }
   function applyLarge(on, silent) {
     STATE.large = !!on;
     document.documentElement.classList.toggle('large-text', STATE.large);
     LS.set('jd.large.v1', STATE.large);
-    $$('#largeBtn, [data-large-toggle]').forEach(function (b) { b.setAttribute('aria-pressed', String(STATE.large)); });
-    var mb = $('#menuModal [data-menu="large"]'); if (mb) mb.setAttribute('aria-pressed', String(STATE.large));
+    paintLargeLabels();
     window.__JD_STATE.largeText = STATE.large;
-    if (!silent) toast(t('largeToggle') + (STATE.large ? ' ON' : ' OFF'));
+    if (!silent) toast(STATE.large ? t('largeToastLarge') : t('largeToastSmall'));
   }
   function toggleLarge() { applyLarge(!STATE.large); }
   function paintTabs(tab) {
@@ -2648,7 +2697,7 @@
     calcRoute: calcRoute, toast: toast, state: STATE,
     openInquiry: openInquiry, openMyTrip: openMyTrip, openMenu: openMenu, toggleLarge: toggleLarge, paintTabs: paintTabs,
     renderHubCard: renderHubCard, closeHubCard: closeHubCard, selectHubDistrict: selectHubDistrict, paintHubEta: paintHubEta, renderMap: renderMap,
-    fetchRegionJson: fetchRegionJson, prefetchRegion: prefetchRegion
+    fetchRegionJson: fetchRegionJson, prefetchRegion: prefetchRegion, paintLargeLabels: paintLargeLabels, updateAreaFade: updateAreaFade
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();

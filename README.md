@@ -1,4 +1,4 @@
-# 전국도착 (Jeonguk Dochak) — 대한민국 17개 시·도 통합 여행 허브 v4b
+# 전국도착 (Jeonguk Dochak) — 대한민국 17개 시·도 통합 여행 허브 v4c
 
 **대한민국 17개 시·도 여행을 한곳에서** — `강원도착` 수준으로 풀 상세화한 2.0 버전(v2)을 v3·v4로 다듬고, **v4b에서 전국 17개 시·도 데이터 로딩 안정성을 대수술**했습니다. 17개 시·도·**182개 시·군·구 전부에 '겉바속초' 감성 말장난 별칭**을 붙이고, 지역 첫 화면의 시·군 네이밍 칩 바 · 랜덤 히어로 실사진 · TOP 6 카드 레이아웃 수정 · 9개 시·도 Google Maps 실정보 보강을 반영했습니다. 17개 시·도 **2,088곳**을 시·도별 JSON으로 비동기 로딩합니다.
 
@@ -6,7 +6,19 @@
 - 미니앱: `57b770b2-177f-4897-addb-1844027e791f`
 - 브랜드: 전국도착 · Jeonguk Dochak · 全国到着 · 全国到达
 - 다국어: 한국어 / English / 日本語 / 中文 (EN·日·中 전환 시 한글 잔여 0건)
-- 디자인: 소나무·한지·금빛·청록(#00C4B4) 토큰, 다크/라이트, 모바일·PC 반응형
+- 디자인: 소나무·한지·금빛·청록(#00C4B4) 토큰, 다크/라이트, 모바일·PC 반응형 · **전체 타이포 주아체(Jua) 통일**(v4c)
+
+## v4c 주요 변경 — 큰 글씨 기본 모드 · 작은 글씨 변환 버튼 · Jua 타이포 통일
+
+- **큰 글씨 모드가 기본**: 저장값이 없으면(첫 방문·새 프로필) `html.large-text`로 시작합니다. `jd.large.v1`에 명시적으로 작게(`false`/`0`)를 저장한 경우에만 작게 유지합니다. `<head>`의 `#jd-large-boot`가 첫 페인트 전에 클래스를 붙여 깜빡임을 막습니다.
+- **버튼은 반대로 변환**: 큰 글씨일 때 easybar 버튼은 `🔍 작은 글씨로 보기`(aria-label `작은 글씨 모드로 변환`, `aria-pressed="true"`), 작을 때 `🔍 큰 글씨로 보기`(aria-label `큰 글씨 모드로 변환`). 헤더 `#largeBtn`(🔍)과 메뉴 `data-menu="large"` 항목, easybar 안내문(`기본 큰 글씨 — 작게 보려면 버튼을 누르세요` / `작은 글씨 — 크게 보려면 버튼을 누르세요`)도 같은 상태를 따릅니다. 토스트는 `작은 글씨로 바꿨어요` / `큰 글씨로 바꿨어요`. ko/en/ja/zh 4개 언어 모두 번역(EN/JA/ZH 한글 0).
+- **주아체(Jua) 하나로 타이포 통일**: `--display`·`--round`·`--serif`·`--body`·`--num` 모두 `"Jua"` 우선 스택. `index.html`에 Google Fonts Jua(preconnect + stylesheet) 로딩 추가, 다른 폰트 요청 없음. Jua는 400 단일 굵기라 `font-weight: 700`을 전부 400으로 정리하고 선택 상태는 배경·색·테두리로 구분합니다. 미니앱 빌드에서는 외부 웹폰트 링크를 빼고 Pickle 앱이 제공하는 Jua를 이름으로 사용합니다.
+- **버튼 라벨 줄바꿈 다듬기**: 빠른 시작 버튼(`.qs-btn`)에 `word-break: keep-all` + `text-wrap: balance`(+ 지원 브라우저는 `word-break: auto-phrase`), 두 버튼 높이·아이콘 정렬·굵기(400) 통일. 큰 글씨 390px에서 `지도에서 코스 그리기`가 한 줄, 360px에서는 `지도에서` / `코스 그리기`로 공백에서만 나뉩니다(`그리/기` 금지). EN·JA·ZH 라벨도 단어/구절 경계에서만 나뉘도록 조정(ja는 좁은 화면 13px).
+- **지역 네이밍 칩 바(#areaNaming/#areaChips)**: 청록 밑줄처럼 보이던 스크롤바를 중립 회색 5px로 바꾸고, 오른쪽(왼쪽)에 더 볼 칩이 있을 때만 부드러운 페이드 마스크(`fade-r`/`fade-l`, 스크롤·리사이즈 시 갱신)를 겁니다. 칩 폰트(13px Jua)·높이·선택 상태(청록 바탕 + 안쪽 링)를 통일하고, 가로 스크롤 컨테이너 밖으로 넘침이 없습니다.
+- **섹션 헤더 일관 기준**: `#top6Title`+`#top6Sub`, `#listTitle`+`#listMeta`를 같은 기준으로 — h2 22px(큰 글씨 25px)·`line-height 1.3`·`letter-spacing -0.01em`·`text-transform: none`, sub 12.5px(큰 글씨 14px)·`line-height 1.5`, h2↔sub 간격 3px. 이모지·번호와 텍스트 간격도 같은 자간·줄높이로 맞췄습니다.
+- **큰 글씨 모드 세부**: `body`에 `word-break: keep-all; overflow-wrap: break-word`로 단어 중간 줄바꿈 제거(허브 히어로 `한곳에서`도 `white-space: nowrap`), 빠른 시작 버튼 14.5~15px/56px, 카드 헤더 18px, 반려견 타일의 중복 🐶 이모지 제거.
+- **버전**: 서비스워커 캐시 `jeonguk-dochak-v4c`(CORE에 `assets/app.css?v=4c`·`assets/app.js?v=4c`), `index.html` 자산 링크 `?v=4c`, 푸터 `전국도착 v4c`.
+- **검증**: `work_jeonguk/verify_v4c.py` — 로컬/라이브 4뷰포트(390-dark, 360-dark, 390-light, 1440-dark). v4 471 + v4b 47~48 + v4c 42 체크, 로컬 4뷰포트 0 실패(560~561체크). 새 프로필 큰 글씨 기본·버튼 클릭 전환·새로고침 유지·저장값 `0` 유지·헤더/메뉴/토스트 라벨·강원/서울 화면·EN/JA/ZH 한글 0·줄바꿈 측정·Jua 로딩·콘솔 오류 0.
 
 ## v4b 주요 변경 — 데이터 로딩 안정성 대수술
 
@@ -62,13 +74,23 @@
 - **7대 검증 스트립**: 공식·공개 출처 / 실좌표 / 영업시간 / 주차 / 요금 / 실사진 / 한·영·일·중 번역
 - **하단 5탭 바**: 홈 · 지도 · 맞춤 일정 · 내 여행 · 메뉴 (모바일 고정, 데스크톱 중앙 플로팅)
 - **내 여행**: 저장된 동선(시도별) · 최근 일정 · 내가 남긴 제보
-- **메뉴 시트**: 다크/라이트 · 🔍 큰 글씨 모드 · 언어 · 바로가기 · 입점 · 제보 · 관리자 잠금
-- **큰 글씨 모드**: `#largeBtn`/`[data-large-toggle]` → `html.large-text`(키보드·시니어 접근성), `jd.large.v1` 저장
+- **메뉴 시트**: 다크/라이트 · 🔍 작은 글씨로 보기/큰 글씨로 보기(상태에 따라) · 언어 · 바로가기 · 입점 · 제보 · 관리자 잠금
+- **큰 글씨 모드(v4c: 기본 켜짐)**: `#largeBtn`/`[data-large-toggle]`/메뉴 `data-menu="large"` → `html.large-text`(키보드·시니어 접근성), `jd.large.v1` 저장. 저장값이 없으면 큰 글씨, 명시적으로 작게 저장한 경우에만 작게
 - **뒤로가기(popstate)**: 어떤 모달이든 열려 있으면 뒤로가기로 닫힘(페이지 이탈 아님)
 - **정보 수정·폐업 제보**: `#inquiryModal` · `jd.inquiry.v1` 저장 · 접수번호 `JK-I-YYYYMMDD-NNNN`
 - **운영**: 여행 경비 계산기·엔빵 · 신뢰도 3단계 범례 · 관리자 잠금(비번 828852) · 업체 입점·제휴 신청 · 서비스워커 `jeonguk-dochak-v3`
 
-## 검증
+## 검증 (v4c 기준)
+
+`work_jeonguk/verify_v4c.py` — 로컬/라이브 4뷰포트(`390-dark`, `360-dark`, `390-light`, `1440-dark`) 자동 검증. `verify_v4.py` 471 + `verify_v4b.py` 47~48 + v4c 42 체크.
+
+- 데이터(로컬): v4 26 + v4b 7 + v4c 16 체크 — sw 캐시 `jeonguk-dochak-v4c`·버전 쿼리, Jua 로딩 1개뿐, 폰트 변수 전부 Jua, faux bold 0, keep-all/auto-phrase/balance/페이드/중립 스크롤바, 기본 큰 글씨 로직·동적 라벨·토스트·새 번역 키 4개 언어
+- 화면(v4c): 새 프로필 큰 글씨 기본(`html.large-text`·`작은 글씨로 보기`) → 클릭 시 작게·`큰 글씨로 보기`·`jd.large.v1=false` 저장·토스트 → 새로고침 유지 → `#largeBtn`으로 다시 크게 → 저장값 `0`도 작게 유지, 강원·서울 화면 정상, EN/JA/ZH 한글 0·라벨 번역·토글 토스트 번역, 버튼 라벨 줄바꿈이 단어/구절 경계(ko/en은 공백, ja/zh는 고아 줄 없음), 섹션 헤더 수치 일관, Jua 로딩(`document.fonts.check('16px Jua')`), 콘솔 오류 0, 가로 넘침 0
+- HTTP(로컬·라이브): 17개 시·도 JSON 전수 HTTP 200 & JSON 파싱, SW `jeonguk-dochak-v4c` 캐시·8초 타임아웃→캐시→503
+- 스크린샷: `work_jeonguk/verify_v4c_shots/` (`v4c_hub_fresh_large_*`, `v4c_hub_small_*`, `v4c_gangwon_large_*`, `v4c_gangwon_top6_*`, `v4c_gangwon_small_*`, `v4c_gangwon_{en,ja,zh}_*`, `v4c_seoul_large_*`, `v4c_hub_en_*`)
+- 리포트: `work_jeonguk/v4c_report_local.json`, `v4c_report_live.json`
+
+## 검증 (v4b 기준)
 
 `work_jeonguk/verify_v4b.py` — 로컬/라이브 4뷰포트(`390-dark`, `360-dark`, `390-light`, `1440-dark`) 자동 검증. `verify_v4.py`의 471체크를 그대로 돌리고 v4b 체크를 더합니다.
 
