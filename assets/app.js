@@ -86,7 +86,7 @@
     heroKicker: ['전국 17개 시·도 통합 여행 허브', 'Nationwide travel hub for all 17 regions', '全国17市・道の統合旅行ハブ', '韩国17个市·道综合旅行枢纽'],
     heroT1: ['대한민국 17개 시·도 여행을', 'Travel all 17 regions of Korea', '大韓民国17市・道の旅を', '走遍韩国17个市·道'],
     heroT2: ['한곳에서', 'in one place', 'ひとつに', '尽在一处'],
-    heroSub: ['시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 {0}곳.', 'Pick a region and the map pins, districts, place list, itinerary and search switch instantly. Gangwon 892 · Jeju 238 · {0} places nationwide.', '市・道を選ぶと、地図ピン・市郡区・スポット一覧・日程・検索がすぐに切り替わります。江原892・済州238・全国{0}か所。', '选择市·道后，地图标记、市区、地点列表、定制行程与搜索立即切换。江原892处·济州241处·全国{0}处。'],
+    heroSub: ['시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 {0}곳.', 'Pick a region and the map pins, districts, place list, itinerary and search switch instantly. Gangwon 892 · Jeju 241 · {0} places nationwide.', '市・道を選ぶと、地図ピン・市郡区・スポット一覧・日程・検索がすぐに切り替わります。江原892・済州241・全国{0}か所。', '选择市·道后，地图标记、市区、地点列表、定制行程与搜索立即切换。江原892处·济州241处·全国{0}处。'],
     statSido: ['개 시·도', 'regions', '市・道', '个市·道'],
     statPlaces: ['곳 장소', 'places', 'か所', '处地点'],
     statLangs: ['개 언어', 'languages', '言語', '种语言'],
@@ -248,6 +248,34 @@
     areaBarTitle: ['{0}개 시·군 네이밍', '{0} district nicknames', '{0}市・郡ネーミング', '{0}个市·郡昵称'],
     areaBarHint: ['누르면 그 시·군으로 바로 이동', 'Tap to jump to that district', '押すとその市・郡へ移動', '点击即跳到该市·郡'],
     areaBarAria: ['시·군 네이밍 칩 — 누르면 해당 시·군으로 필터', 'District nickname chips — tap to filter', '市・郡ネーミングチップ — 押すと絞り込み', '市·郡昵称标签 — 点击筛选'],
+    hubCardAria: ['도시 거점 상세 카드', 'District transport hub card', '都市拠点の詳細カード', '城市枢纽详情卡片'],
+    hubKicker: ['대표 교통 거점', 'Main transport hub', '代表交通拠点', '主要交通枢纽'],
+    hubKind_ktx: ['KTX·고속철', 'KTX · high-speed rail', 'KTX・高速鉄道', 'KTX·高速铁路'],
+    hubKind_rail: ['기차·전철역', 'Rail · subway station', '鉄道・地下鉄駅', '火车·地铁站'],
+    hubKind_bus: ['버스터미널', 'Bus terminal', 'バスターミナル', '客运站'],
+    hubKind_air: ['공항', 'Airport', '空港', '机场'],
+    hubKind_ferry: ['여객선터미널', 'Ferry terminal', '旅客船ターミナル', '客运码头'],
+    hubSelfGeo: ['내 위치', 'My location', '現在地', '我的位置'],
+    hubSelfOrigin: ['{0} 출발', 'from {0}', '{0}出発', '从{0}出发'],
+    hubEtaDrive: ['🚗 약 {0}', '🚗 about {0}', '🚗 約{0}', '🚗 约{0}'],
+    hubEtaWalk: ['🚶 약 {0}', '🚶 about {0}', '🚶 約{0}', '🚶 约{0}'],
+    hubEtaEst: ['직선거리 추정', 'straight-line estimate', '直線距離の推定', '直线距离估算'],
+    hubEtaOsrm: ['실제 도로 기준', 'road route', '実際の道路ベース', '实际道路'],
+    hubEtaNeedGeo: ['📍 내 위치를 허용하면 거점까지 거리·예상 시간을 보여드려요', '📍 Allow location to see the distance and estimated time to this hub', '📍 位置情報を許可すると拠点までの距離・所要時間を表示します', '📍 允许定位后显示到该枢纽的距离与预计时间'],
+    hubEtaDenied: ['위치 권한이 거부되어 거리 계산을 할 수 없어요 — 브라우저에서 위치를 허용해 주세요.', 'Location permission was denied — allow location in your browser to calculate the distance.', '位置情報の許可が拒否されました — ブラウザで位置情報を許可してください。', '位置权限被拒绝 — 请在浏览器中允许定位。'],
+    hubEtaLoading: ['내 위치 확인 중…', 'Checking your location…', '現在地を確認中…', '正在确认位置…'],
+    hubLocBtn: ['📍 내 위치로 거리 보기', '📍 Use my location', '📍 現在地で距離を見る', '📍 用我的位置计算'],
+    hubAddRoute: ['＋ 거점 동선 담기', '＋ Add hub to route', '＋拠点をコースに追加', '＋把枢纽加入路线'],
+    hubInRoute: ['✓ 거점 동선 담김', '✓ Hub in route', '✓ 拠点は追加済み', '✓ 枢纽已加入'],
+    hubRouteAdded: ['대표 거점을 동선에 담았어요', 'Added the hub to your route', '代表拠点をコースに追加しました', '已将主要枢纽加入路线'],
+    hubTabAll: ['전체', 'All', 'すべて', '全部'],
+    hubTabSpot: ['명소', 'Attractions', '観光名所', '景点'],
+    hubTabEat: ['맛집·카페', 'Food & Café', 'グルメ・カフェ', '美食·咖啡'],
+    hubTabStay: ['숙소', 'Stays', '宿泊', '住宿'],
+    hubTabPet: ['반려견', 'Pets', 'ペット', '宠物'],
+    hubPinToggle: ['거점 핀 보기/숨기기', 'Show or hide hub pins', '拠点ピンの表示/非表示', '显示或隐藏枢纽标记'],
+    hubMapEta: ['📍 {0} → {1} · {2}', '📍 {0} → {1} · {2}', '📍 {0} → {1} · {2}', '📍 {0} → {1} · {2}'],
+    hubCountUnit: ['{0}곳', '{0}', '{0}', '{0}'],
     startMapToast: ['지도의 핀이나 카드의 ＋ 내 동선 담기를 누르면 순서대로 코스가 담깁니다.', 'Tap a map pin or “＋ Add to my route” on a card to build a route in order.', '地図のピンやカードの「＋コースに追加」を押すと順番にコースができます。', '点击地图标记或卡片上的“＋加入路线”即可按顺序规划路线。'],
     startItinToast: ['맞춤 일정에서 간편/상세 01~09 조건을 골라 일정을 만들어 보세요.', 'Choose quick or detailed 01–09 options to build your itinerary.', 'おまかせ日程で「かんたん／詳細01〜09」の条件を選んでみましょう。', '在定制行程中选择简单/详细01~09条件来生成行程吧。'],
     tileSpot: ['명소', 'Attractions', '観光名所', '景点'],
@@ -351,7 +379,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v3 · 17개 시·도 182개 시·군·구 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v3 · 182 district nicknames across 17 regions · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · expanded across 15 regions · Coordinates OpenStreetMap · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v3・17市・道182市・郡・区ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道を拡充・座標OpenStreetMap・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v3 · 17个市·道182个市·郡·区昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充 · 坐标OpenStreetMap · 照片Google地图·维基共享资源 · 2026.12']
+    footMeta: ['전국도착 v4 · 17개 시·도 182개 시·군·구 교통 거점(hub) · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4 · transport hubs for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · expanded across 15 regions · Coordinates OpenStreetMap · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4・17市・道182市・郡・区の代表交通拠点・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道を拡充・座標OpenStreetMap・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4 · 17个市·道182个市·郡·区交通枢纽 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充 · 坐标OpenStreetMap · 照片Google地图·维基共享资源 · 2026.12']
   };
   function t(key) {
     var row = T[key];
@@ -371,7 +399,8 @@
     festival: { ko: '축제', en: 'Festivals', ja: '祭り', zh: '节庆', color: '#D6457A', emoji: '🎉' },
     fuel: { ko: '주유·휴게', en: 'Fuel & Rest', ja: '給油・休憩', zh: '加油·休息', color: '#6C776E', emoji: '⛽' },
     mart: { ko: '마트', en: 'Marts', ja: 'マート', zh: '超市', color: '#2F5D8A', emoji: '🛒' },
-    rental: { ko: '렌터카', en: 'Car rental', ja: 'レンタカー', zh: '租车', color: '#2C6B8A', emoji: '🚗' }
+    rental: { ko: '렌터카', en: 'Car rental', ja: 'レンタカー', zh: '租车', color: '#2C6B8A', emoji: '🚗' },
+    hub: { ko: '대표 거점', en: 'Transport hub', ja: '代表拠点', zh: '交通枢纽', color: '#12362B', emoji: '🚉' }
   };
   var CAT_ORDER = ['spot', 'eat', 'stay', 'market', 'park', 'act', 'festival', 'fuel', 'mart', 'rental'];
   var TRUST = { green: { color: '#1E9E6A', emoji: '🟢' }, yellow: { color: '#D99A1E', emoji: '🟡' }, white: { color: '#8B968D', emoji: '⚪' } };
@@ -403,7 +432,8 @@
     itinIds: [], itinData: null,
     map: { W: 0, H: 0, proj: null, s: 1, x: 0, y: 0, pins: 0 },
     detailId: null, adminOpen: false,
-    large: !!LS.get('jd.large.v1', false), activeTab: 'home'
+    large: !!LS.get('jd.large.v1', false), activeTab: 'home',
+    hubPins: true, dhc: { open: false, district: null, eta: null, seq: 0, tabs: null }
   };
   if (LANGS.indexOf(STATE.lang) < 0) STATE.lang = 'ko';
   window.__JD_STATE = {
@@ -445,6 +475,28 @@
   function districtShort(d) {
     if (!d) return '';
     return STATE.lang === 'ko' ? d.ko : (d.en || d.ko);
+  }
+
+  /* ═══════════ v4: 도시 대표 교통 거점(hub) 헬퍼 ═══════════ */
+  var HUB_ICON = { ktx: '🚄', rail: '🚉', bus: '🚌', air: '✈️', ferry: '⛴️' };
+  function hubKindLabel(kind) { return t('hubKind_' + (kind || 'bus')); }
+  function hubNameOf(d, hub) {
+    var h = hub || (d && d.hub); if (!h) return '';
+    if (STATE.lang === 'ko') return h.name;
+    return (h.nameTr && (h.nameTr[STATE.lang] || h.nameTr.en)) || h.name;
+  }
+  function noteOfDistrict(d) {
+    if (!d) return '';
+    if (STATE.lang === 'ko') return d.note || '';
+    return (d.noteTr && (d.noteTr[STATE.lang] || d.noteTr.en)) || '';
+  }
+  function hubRouteId(d) { return 'hub:' + (STATE.regionId || '') + ':' + (d ? d.id : ''); }
+  function hubOfId(id) {
+    var s = String(id || '');
+    if (s.indexOf('hub:') !== 0) return null;
+    var rest = s.slice(4), ix = rest.indexOf(':');
+    var d = districtOf(rest.slice(ix + 1));
+    return d && d.hub ? { d: d, hub: d.hub } : null;
   }
   function kindOf(p) {
     if (STATE.lang === 'ko') return p.kind || '';
@@ -629,7 +681,10 @@
       STATE.heroId = null; // 지역을 열 때마다 히어로 실사진을 새로 랜덤 선택
       STATE.filters = { district: 'all', cat: 'all', q: '', sort: 'rec', distKm: 0, pet: false };
       STATE.limit = 24; STATE.selectedId = null; STATE.itinIds = []; STATE.itinData = null;
+      STATE.dhc = { open: false, district: null, eta: null, seq: 0, tabs: null };
+      var dhubCard = $('#districtHubCard'); if (dhubCard) dhubCard.hidden = true;
       var valid = {}; region.places.forEach(function (p) { valid[p.id] = 1; });
+      region.districts.forEach(function (d) { if (d.hub) valid['hub:' + id + ':' + d.id] = 1; });
       STATE.route = (LS.get('jd.route.v1.' + id, []) || []).filter(function (x) { return valid[x]; });
       STATE.routeData = null;
       var qs = new URLSearchParams(location.search).get('q');
@@ -653,6 +708,9 @@
   }
   function backToHub() {
     STATE.regionId = null; STATE.region = null; STATE.heroId = null;
+    STATE.dhc = { open: false, district: null, eta: null, seq: 0, tabs: null };
+    var dhubCard2 = $('#districtHubCard'); if (dhubCard2) dhubCard2.hidden = true;
+    paintMapHubEta();
     setUrl({});
     $('#region').hidden = true; $('#regionBody').hidden = true;
     $('#hub').hidden = false;
@@ -728,6 +786,7 @@
     paintDefaultCalc();
     renderRoute();
     applyFilters();
+    if (STATE.dhc && STATE.dhc.open) renderHubCard(STATE.dhc.district);
   }
   // 히어로 사진 랜덤 뽑기 — 사진 보유 장소 중 직전 사진(optional: skipId) 회피
   function pickHero(r, skipId) {
@@ -757,6 +816,146 @@
         '<span class="area-chip-t">' + esc(districtLabel(d)) + '</span><span class="area-chip-n">' + d.count + '</span></button>';
     }).join('');
   }
+
+  /* ═══════════ v4: 도시 거점 상세 카드 (#districtHubCard) ═══════════ */
+  function paintDhcTabs() {
+    var box = $('#dhcTabs'); if (!box || !STATE.dhc.open || !STATE.dhc.tabs) return;
+    var tb = STATE.dhc.tabs, f = STATE.filters;
+    var pet = !!f.pet, cat = f.cat;
+    var order = ['all', 'spot', 'eat', 'stay', 'pet'];
+    box.innerHTML = order.map(function (k) {
+      var pressed = k === 'all' ? (!pet && cat === 'all') : (k === 'pet' ? pet : (!pet && cat === k));
+      var ico = k === 'all' ? '🏷️' : (k === 'pet' ? '🐶' : CATS[k].emoji);
+      var lbl = t(k === 'all' ? 'hubTabAll' : k === 'pet' ? 'hubTabPet' : k === 'spot' ? 'hubTabSpot' : k === 'eat' ? 'hubTabEat' : 'hubTabStay');
+      return '<button type="button" class="dhc-tab" data-dhc-cat="' + k + '" aria-pressed="' + pressed + '">' +
+        '<span aria-hidden="true">' + ico + '</span> ' + esc(lbl) + ' <span class="n">' + (tb[k] || 0) + '</span></button>';
+    }).join('');
+  }
+  function closeHubCard() {
+    STATE.dhc.open = false; STATE.dhc.district = null; STATE.dhc.eta = null; STATE.dhc.tabs = null;
+    var card = $('#districtHubCard'); if (card) card.hidden = true;
+    paintMapHubEta();
+    updateState({});
+  }
+  function selectHubDistrict(did, noScroll) {
+    if (!STATE.region) return;
+    var d = districtOf(did); if (!d) return;
+    STATE.filters.district = did; STATE.limit = 24;
+    renderChips(); applyFilters(); renderAreaBar(STATE.region);
+    renderHubCard(did);
+    if (!noScroll) scrollToEl('#districtHubCard');
+  }
+  function hubSource() {
+    if (STATE.geo) return { lat: STATE.geo.lat, lng: STATE.geo.lng, name: t('hubSelfGeo'), key: 'geo', geo: true };
+    if (STATE.itinDetail && STATE.itinDetail.origin && STATE.itinDetail.origin !== 'all') {
+      var od = districtOf(STATE.itinDetail.origin);
+      if (od && od.center) return { lat: od.center[0], lng: od.center[1], name: t('hubSelfOrigin', districtLabel(od)), key: 'o:' + od.id };
+    }
+    return null;
+  }
+  function hubEtaParts() {
+    var snap = STATE.dhc.eta; if (!snap) return null;
+    var src = hubSource(); if (!src || snap.key !== src.key) return null;
+    var ride = snap.walk ? t('hubEtaWalk', durTxt(snap.min)) : t('hubEtaDrive', durTxt(snap.min));
+    var km = (snap.km >= 100 ? Math.round(snap.km) : Math.round(snap.km * 10) / 10) + 'km';
+    var note = snap.src === 'osrm' ? t('hubEtaOsrm') : t('hubEtaEst');
+    return { srcName: src.name, ride: ride, km: km, note: note };
+  }
+  function paintMapHubEta() {
+    var el = $('#mapHubEta'); if (!el) return;
+    var d = STATE.dhc.district ? districtOf(STATE.dhc.district) : null;
+    if (!d || !d.hub || !STATE.dhc.open) { el.hidden = true; el.textContent = ''; return; }
+    el.hidden = false;
+    var parts = hubEtaParts();
+    if (!parts) { el.textContent = t('hubEtaNeedGeo'); return; }
+    el.textContent = t('hubMapEta', parts.srcName, hubNameOf(d, d.hub), parts.ride + ' · ' + parts.km);
+  }
+  function paintHubEta(fetchToo) {
+    var d = STATE.dhc.district ? districtOf(STATE.dhc.district) : null;
+    if (!d || !d.hub) return;
+    var tx = $('#dhcEtaTx'), locBtn = $('#dhcLocBtn');
+    if (!tx) return;
+    var src = hubSource();
+    if (!src) {
+      STATE.dhc.eta = null;
+      tx.textContent = t('hubEtaNeedGeo');
+      if (locBtn) locBtn.hidden = false;
+      paintMapHubEta();
+      return;
+    }
+    if (locBtn) locBtn.hidden = true;
+    var hub = d.hub;
+    if (!(STATE.dhc.eta && STATE.dhc.eta.key === src.key && STATE.dhc.eta.district === d.id && STATE.dhc.eta.src === 'osrm')) {
+      var dist = haversine(src, hub);
+      if (dist < 2) {
+        STATE.dhc.eta = { district: d.id, key: src.key, src: 'est', km: dist, min: Math.max(1, Math.round(dist / 4.5 * 60)), walk: true };
+      } else {
+        var roadKm = dist * 1.3;
+        STATE.dhc.eta = { district: d.id, key: src.key, src: 'est', km: roadKm, min: roadKm / 55 * 60 + 4, walk: false };
+      }
+      if (fetchToo && src.geo && STATE.dhc.eta.src !== 'osrm' && !STATE.dhc.eta.walk) fetchHubOsrm(src, hub, d);
+    }
+    var parts = hubEtaParts();
+    if (parts) tx.textContent = '📍 ' + parts.srcName + ' → ' + hubNameOf(d, hub) + ' · ' + parts.ride + ' (' + parts.km + ', ' + parts.note + ')';
+    paintMapHubEta();
+  }
+  function fetchHubOsrm(src, hub, d) {
+    if (!/^https?:$/.test(location.protocol) || !window.fetch) return;
+    var seq = ++STATE.dhc.seq;
+    var u = 'https://router.project-osrm.org/route/v1/driving/' + src.lng.toFixed(5) + ',' + src.lat.toFixed(5) + ';' + hub.lng.toFixed(5) + ',' + hub.lat.toFixed(5) + '?overview=false';
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var to = setTimeout(function () { if (ctrl) try { ctrl.abort(); } catch (e) {} }, 5000);
+    fetch(u, ctrl ? { signal: ctrl.signal } : undefined)
+      .then(function (r) { if (!r.ok) throw new Error('osrm ' + r.status); return r.json(); })
+      .then(function (j) {
+        clearTimeout(to);
+        if (seq !== STATE.dhc.seq || STATE.dhc.district !== d.id) return;
+        if (!j || !j.routes || !j.routes[0]) throw new Error('no route');
+        var rt = j.routes[0];
+        STATE.dhc.eta = { district: d.id, key: src.key, src: 'osrm', km: rt.distance / 1000, min: rt.duration / 60, walk: false };
+        paintHubEta(false);
+      }).catch(function () { clearTimeout(to); /* 추정치 유지 */ });
+  }
+  function renderHubCard(did) {
+    var card = $('#districtHubCard'); if (!card) return;
+    var r = STATE.region;
+    if (!r || !did) { STATE.dhc.open = false; STATE.dhc.district = null; card.hidden = true; paintMapHubEta(); return; }
+    var d = districtOf(did);
+    if (!d || !d.hub) { STATE.dhc.open = false; STATE.dhc.district = null; card.hidden = true; paintMapHubEta(); return; }
+    STATE.dhc.open = true; STATE.dhc.district = did;
+    card.hidden = false;
+    card.setAttribute('data-district', did);
+    card.setAttribute('aria-label', t('hubCardAria'));
+    $('#dhcEmoji').textContent = d.emoji || '🏷️';
+    $('#dhcName').textContent = districtLabel(d);
+    $('#dhcOfficial').textContent = STATE.lang === 'ko' ? (d.full || d.ko) : (d.en || '');
+    $('#dhcNote').textContent = noteOfDistrict(d);
+    var hub = d.hub, kind = hub.kind || 'bus';
+    $('#dhcHubKicker').textContent = t('hubKicker');
+    $('#dhcHubKind').textContent = hubKindLabel(kind);
+    $('#dhcHubIco').textContent = HUB_ICON[kind] || '🚉';
+    $('#dhcHubName').textContent = hubNameOf(d, hub);
+    var meta = STATE.sidos.filter(function (s) { return s.id === STATE.regionId; })[0] || {};
+    var hv = hub.name + (meta.short ? ' ' + meta.short : '');
+    var nv = $('#dhcDirNv'), kk = $('#dhcDirKk'), gg = $('#dhcDirGg');
+    if (nv) { nv.href = 'https://map.naver.com/p/search/' + encodeURIComponent(hv); nv.textContent = t('dirNv'); nv.setAttribute('aria-label', t('dNaver')); }
+    if (kk) { kk.href = 'https://map.kakao.com/link/to/' + encodeURIComponent(hub.name) + ',' + hub.lat + ',' + hub.lng; kk.textContent = t('dirKk'); kk.setAttribute('aria-label', t('dKakao')); }
+    if (gg) { gg.href = 'https://www.google.com/maps/dir/?api=1&destination=' + hub.lat + ',' + hub.lng + '&travelmode=driving'; gg.textContent = t('dirGg'); gg.setAttribute('aria-label', t('dGoogle')); }
+    var lbEl = $('#dhcLocBtn'); if (lbEl) lbEl.textContent = t('hubLocBtn');
+    var clEl = $('#dhcClose'); if (clEl) clEl.setAttribute('aria-label', t('close'));
+    // 소속 카테고리 필터 탭 + 건수
+    var ps = r.places.filter(function (p) { return p.district === did; });
+    var tabs = { all: ps.length, spot: 0, eat: 0, stay: 0, pet: 0 };
+    ps.forEach(function (p) { if (tabs[p.cat] != null) tabs[p.cat] += 1; if (p.pet) tabs.pet += 1; });
+    STATE.dhc.tabs = tabs;
+    paintDhcTabs();
+    // 거점 동선 담기 상태
+    var rb = $('#dhcAddRoute'), hid = hubRouteId(d);
+    if (rb) rb.textContent = STATE.route.indexOf(hid) >= 0 ? t('hubInRoute') : t('hubAddRoute');
+    paintHubEta(true);
+    updateState({});
+  }
+
   function renderTop6() {
     var r = STATE.region, grid = $('#top6Grid'); if (!r || !grid) return;
     var list = r.places.filter(function (p) { return p.img && !p.pet; });
@@ -881,6 +1080,9 @@
     if (patch.routeLen !== undefined) window.__JD_STATE.routeLen = patch.routeLen;
     if (patch.itinLen !== undefined) window.__JD_STATE.itinLen = patch.itinLen;
     if (patch.mapPins !== undefined) window.__JD_STATE.mapPins = patch.mapPins;
+    window.__JD_STATE.hubDistrict = (STATE.dhc && STATE.dhc.open) ? STATE.dhc.district : null;
+    window.__JD_STATE.hubPins = STATE.hubPins !== false;
+    window.__JD_STATE.hubPinsShown = (STATE.map && STATE.map.hubPins) || 0;
     window.__JD_STATE.lang = STATE.lang;
     window.__JD_STATE.pet = !!STATE.filters.pet;
     window.__JD_STATE.distKm = Number(STATE.filters.distKm) || 0;
@@ -942,6 +1144,7 @@
     renderCards(list);
     updateState({ filtered: list.length, count: total, mapPins: STATE.map.pins });
     updateChipsPressed();
+    if (STATE.dhc && STATE.dhc.open) paintDhcTabs();
   }
   function updateChipsPressed() {
     $$('#districtChips .chip').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-district') === STATE.filters.district)); });
@@ -1027,6 +1230,22 @@
     window.__jdProj = proj;
     STATE.map.pins = list.length;
 
+    // v4: 시·군·구 대표 교통 거점(hub) 핀 — 전 지역 거점 핀 전환/표시
+    var hubHtml = '', hubN = 0;
+    if (STATE.hubPins !== false) {
+      r.districts.forEach(function (d) {
+        if (!d.hub) return;
+        var hq = proj(d.hub.lat, d.hub.lng);
+        var hsel = STATE.dhc && STATE.dhc.open && STATE.dhc.district === d.id ? ' sel' : '';
+        var ico = HUB_ICON[d.hub.kind] || '🚉';
+        hubN += 1;
+        hubHtml += '<g class="hub-pin' + hsel + '" data-hub-district="' + esc(d.id) + '" transform="translate(' + hq[0].toFixed(1) + ' ' + hq[1].toFixed(1) + ')" role="button" aria-label="' + esc(t('hubKicker') + ' · ' + hubNameOf(d, d.hub)) + '">' +
+          '<circle class="hub-hit" r="15"></circle><circle class="hub-dot" r="10"></circle>' +
+          '<text class="hub-ico" text-anchor="middle" y="3.4">' + ico + '</text></g>';
+      });
+    }
+    STATE.map.hubPins = hubN;
+
     // route (polyline + stops)
     var routeHtml = renderRouteSvg(proj, W, H);
     var itinHtml = renderItinSvg(proj, W, H);
@@ -1037,6 +1256,7 @@
       '<g id="mapHulls">' + hullHtml + '</g>' +
       '<g id="mapLabels">' + labelHtml + '</g>' +
       '<g id="mapPins">' + pins + '</g>' +
+      '<g id="mapHubs">' + hubHtml + '</g>' +
       '<g id="mapRoute">' + routeHtml + '</g>' +
       '<g id="mapItin">' + itinHtml + '</g>' +
       '</g>';
@@ -1088,6 +1308,13 @@
   }
   function SIDO_PLACE(id) {
     if (!STATE.region) return null;
+    var h = hubOfId(id);
+    if (h) {
+      var dd = h.d, hb = h.hub;
+      return { id: id, name: hb.name, nameTr: hb.nameTr, cat: 'hub', district: dd.id, lat: hb.lat, lng: hb.lng,
+               summary: noteOfDistrict(dd), kind: hubKindLabel(hb.kind), trust: 'green',
+               source: '대한민국 교통 거점 (2026.12)', verifiedAt: '2026.12', _hub: true };
+    }
     if (!STATE._pmap) {
       STATE._pmap = {};
       STATE.region.places.forEach(function (p) { STATE._pmap[p.id] = p; });
@@ -1206,6 +1433,11 @@
       var id = b.getAttribute('data-id');
       b.textContent = STATE.route.indexOf(id) >= 0 ? t('dInRoute') : t('dAddRoute');
     });
+    var hb = $('#dhcAddRoute');
+    if (hb && STATE.dhc && STATE.dhc.open) {
+      var d = districtOf(STATE.dhc.district);
+      if (d) hb.textContent = STATE.route.indexOf(hubRouteId(d)) >= 0 ? t('hubInRoute') : t('hubAddRoute');
+    }
   }
   function routeDistanceEst() {
     var km = 0;
@@ -1770,16 +2002,60 @@
       renderChips();
       applyFilters();
       renderAreaBar(STATE.region);
+      if (STATE.filters.district === 'all') closeHubCard(); else renderHubCard(STATE.filters.district);
       scrollToEl('#districtChips');
     });
     // 필터 칩
     $('#districtChips').addEventListener('click', function (e) {
       var b = e.target.closest('[data-district]'); if (!b) return;
       STATE.filters.district = b.getAttribute('data-district'); applyFilters();
-      if (STATE.filters.district !== 'all') {
+      if (STATE.filters.district === 'all') { closeHubCard(); }
+      else { renderHubCard(STATE.filters.district);
         var d = STATE.region.districts.filter(function (x) { return x.id === STATE.filters.district; })[0];
         if (d) { var card = $('#mapCard'); if (card && card.scrollIntoView) try { card.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (err) {} }
       }
+    });
+    // v4: 도시 거점 상세 카드 버튼들
+    var dhcTabsEl = $('#dhcTabs');
+    if (dhcTabsEl) dhcTabsEl.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-dhc-cat]'); if (!b) return;
+      var c = b.getAttribute('data-dhc-cat');
+      if (c === 'all') { STATE.filters.cat = 'all'; STATE.filters.pet = false; }
+      else if (c === 'pet') { STATE.filters.pet = true; STATE.filters.cat = 'all'; }
+      else { STATE.filters.cat = c; STATE.filters.pet = false; }
+      STATE.limit = 24;
+      renderChips(); applyFilters(); renderCatTiles(); renderPetChip(); paintDhcTabs();
+    });
+    var dhcCloseEl = $('#dhcClose');
+    if (dhcCloseEl) dhcCloseEl.addEventListener('click', closeHubCard);
+    var dhcLocEl = $('#dhcLocBtn');
+    if (dhcLocEl) dhcLocEl.addEventListener('click', function () {
+      if (!navigator.geolocation) { toast(t('hubEtaDenied')); return; }
+      var tx = $('#dhcEtaTx'); if (tx) tx.textContent = t('hubEtaLoading');
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        STATE.geo = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+        renderPetChip();
+        if (STATE.dhc.open) paintHubEta(true);
+        toast(t('geoOk'));
+      }, function () {
+        toast(t('hubEtaDenied'));
+        if (STATE.dhc.open) paintHubEta(false);
+      }, { timeout: 6000, maximumAge: 300000 });
+    });
+    var dhcRouteEl = $('#dhcAddRoute');
+    if (dhcRouteEl) dhcRouteEl.addEventListener('click', function () {
+      var did = STATE.dhc.district, d = districtOf(did); if (!d) return;
+      var hid = hubRouteId(d);
+      if (STATE.route.indexOf(hid) >= 0) routeRemove(hid);
+      else routeAdd(hid);
+      dhcRouteEl.textContent = STATE.route.indexOf(hid) >= 0 ? t('hubInRoute') : t('hubAddRoute');
+    });
+    var mapHubTog = $('#mapHubToggle');
+    if (mapHubTog) mapHubTog.addEventListener('click', function () {
+      STATE.hubPins = STATE.hubPins === false;
+      mapHubTog.setAttribute('aria-pressed', String(STATE.hubPins));
+      if (STATE.region) renderMap();
+      updateState({});
     });
     $('#catChips').addEventListener('click', function (e) {
       var b = e.target.closest('[data-cat]'); if (!b) return;
@@ -1792,6 +2068,8 @@
     var wrap = $('#mapWrap');
     wrap.addEventListener('click', function (e) {
       if (window.__jdDragged) { window.__jdDragged = false; return; }
+      var hgp = e.target.closest('.hub-pin');
+      if (hgp) { selectHubDistrict(hgp.getAttribute('data-hub-district')); return; }
       var g = e.target.closest('.pin-g,.route-stop,.itin-pin'); if (!g) return;
       var id = g.getAttribute('data-id');
       if (g.classList.contains('pin-g')) { selectPlace(id); openDetail(id); }
@@ -1800,7 +2078,7 @@
     });
     var drag = null;
     wrap.addEventListener('pointerdown', function (e) {
-      if (e.target.closest('.pin-g,.route-stop,.itin-pin,.map-btn')) return;
+      if (e.target.closest('.pin-g,.route-stop,.itin-pin,.map-btn,.hub-pin')) return;
       drag = { x: e.clientX, y: e.clientY, ox: STATE.map.x, oy: STATE.map.y, moved: false, id: e.pointerId };
       wrap.classList.add('dragging');
       try { wrap.setPointerCapture(e.pointerId); } catch (err) {}
@@ -2023,6 +2301,7 @@
         STATE.geo = { lat: pos.coords.latitude, lng: pos.coords.longitude };
         if (!STATE.filters.distKm) STATE.filters.distKm = 20;
         applyFilters(); renderDistChips(); renderPetChip(); renderCatTiles(); toast(t('geoOk'));
+        if (STATE.dhc && STATE.dhc.open) paintHubEta(true);
       }, function () { toast(t('geoDenied')); }, { timeout: 6000, maximumAge: 300000 });
     });
     var sm = $('#startMap'); if (sm) sm.addEventListener('click', function () { paintTabs('map'); scrollToEl('#mapCard'); toast(t('startMapToast')); });
@@ -2140,7 +2419,8 @@
     routeAdd: routeAdd, routeRemove: routeRemove, optimizeRoute: optimizeRoute, buildItinerary: buildItinerary,
     openDetail: openDetail, closeModal: closeModal, openAdmin: openAdmin, openPartner: openPartner,
     calcRoute: calcRoute, toast: toast, state: STATE,
-    openInquiry: openInquiry, openMyTrip: openMyTrip, openMenu: openMenu, toggleLarge: toggleLarge, paintTabs: paintTabs
+    openInquiry: openInquiry, openMyTrip: openMyTrip, openMenu: openMenu, toggleLarge: toggleLarge, paintTabs: paintTabs,
+    renderHubCard: renderHubCard, closeHubCard: closeHubCard, selectHubDistrict: selectHubDistrict, paintHubEta: paintHubEta, renderMap: renderMap
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();

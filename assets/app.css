@@ -748,3 +748,52 @@ html.large-text .area-chip { font-size: 14px; min-height: 46px; padding: 8px 13p
 /* ③ 지도 시·군 라벨 — 별칭(3~6자)이 좁은 화면에서도 겹치지 않게 살짝 조정 */
 .district-label { font-size: 10.5px; letter-spacing: -.01em; }
 @media (max-width: 430px) { .district-label { font-size: 9.5px; } }
+
+/* ── v4: 도시 거점 상세 카드 (#districtHubCard) ────────────────── */
+.dhc { margin-top: 10px; padding: 12px 13px 11px; display: grid; gap: 8px; border-left: 4px solid var(--teal); position: relative; }
+.dhc-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.dhc-id { display: flex; align-items: center; gap: 9px; min-width: 0; }
+.dhc-emoji { width: 38px; height: 38px; flex: 0 0 auto; display: grid; place-items: center; font-size: 21px; border-radius: 12px; background: color-mix(in srgb, var(--teal) 16%, var(--card)); }
+.dhc-id-t { min-width: 0; }
+.dhc-name { font-family: var(--round); font-weight: 400; font-size: 20px; line-height: 1.15; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.dhc-official { font-size: 12px; color: var(--muted); margin-top: 1px; }
+.dhc-close { flex: 0 0 auto; }
+.dhc-note { font-size: 13px; color: var(--ink-2); line-height: 1.45; }
+.dhc-hub { border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--sea) 26%, var(--card)); padding: 9px 11px; display: grid; gap: 3px; min-width: 0; }
+.dhc-hub-row { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 8px; }
+.dhc-kicker { font-size: 11.5px; color: var(--muted); }
+.dhc-kind { font-size: 11px; line-height: 1.2; padding: 2px 8px; border-radius: 999px; background: color-mix(in srgb, var(--teal) 20%, var(--card)); border: 1px solid color-mix(in srgb, var(--teal) 40%, var(--line)); color: var(--ink); }
+.dhc-hub-main { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.dhc-hub-ico { font-size: 19px; flex: 0 0 auto; }
+.dhc-hub-name { font-family: var(--round); font-weight: 400; font-size: 17px; line-height: 1.25; word-break: keep-all; overflow-wrap: anywhere; }
+.dhc-eta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 2px; min-width: 0; }
+.dhc-eta-tx { font-size: 12.5px; color: var(--ink-2); line-height: 1.4; overflow-wrap: anywhere; }
+.dhc-loc-btn { margin-left: auto; }
+.dhc-dirs { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.dhc-dirs .dir-link { min-height: 34px; font-size: 12px; padding: 4px 10px; }
+.dhc-route-btn { margin-left: auto; }
+.dhc-tabs { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 5px; padding: 1px 0 3px; scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--teal) 65%, transparent) transparent; }
+.dhc-tab { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 3px; min-height: 36px; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--card); color: var(--ink); font-family: var(--round); font-size: 12.5px; white-space: nowrap; }
+.dhc-tab[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--teal-ink); font-weight: 700; }
+.dhc-tab .n { font-family: var(--num); font-size: 12.5px; opacity: .68; }
+.dhc-tab[aria-pressed="true"] .n { opacity: .85; }
+html.large-text .dhc-name { font-size: 23px; }
+html.large-text .dhc-note, html.large-text .dhc-eta-tx { font-size: 14.5px; }
+html.large-text .dhc-tab { font-size: 14px; min-height: 42px; }
+@media (max-width: 420px) {
+  .dhc { padding: 10px 10px 9px; }
+  .dhc-name { font-size: 18px; }
+  .dhc-route-btn { margin-left: 0; }
+}
+
+/* 지도 거점(hub) 핀 + 거점 토글 + 도착시간 요약 */
+.hub-pin { cursor: pointer; }
+.hub-pin .hub-hit { fill: transparent; }
+.hub-pin .hub-dot { fill: var(--card); stroke: var(--pine); stroke-width: 1.8; }
+html[data-theme="dark"] .hub-pin .hub-dot { fill: #14211B; stroke: var(--gold); }
+.hub-pin .hub-ico { font-size: 10px; pointer-events: none; }
+.hub-pin:hover .hub-dot, .hub-pin.sel .hub-dot { stroke: var(--gold); stroke-width: 2.6; }
+.hub-pin.sel .hub-dot { fill: var(--gold); }
+.map-btn.hub-toggle[aria-pressed="false"] { opacity: .45; }
+.map-btn.hub-toggle[aria-pressed="true"] { border-color: var(--teal); }
+.map-eta { margin: 0; padding: 7px 12px 9px; font-size: 12.5px; color: var(--ink-2); border-top: 1px solid var(--line); background: color-mix(in srgb, var(--sea) 24%, var(--card)); line-height: 1.4; overflow-wrap: anywhere; }

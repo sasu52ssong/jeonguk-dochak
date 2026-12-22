@@ -1,5 +1,5 @@
-/* 전국도착 v3 서비스워커 */
-var CACHE='jeonguk-dochak-v3';
+/* 전국도착 v4 서비스워커 */
+var CACHE='jeonguk-dochak-v4';
 var CORE=['./','index.html','assets/app.css','assets/app.js','data/regions/index.json','icons/favicon.svg','manifest.webmanifest'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(CORE);}).then(function(){return self.skipWaiting();}));});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==CACHE;}).map(function(k){return caches.delete(k);}));}).then(function(){return self.clients.claim();}));});

@@ -13,13 +13,13 @@
 })();
 </script>
 <title>전국도착 — 대한민국 17개 시·도 여행 지도·맞춤 일정</title>
-<meta name="description" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서. 강원 892곳·제주 241곳·15개 시·도 752곳의 지도 핀, 시군구·카테고리 필터, OSRM 실제 도로 동선, 맞춤 일정, 경비 계산기, 한/영/일/중 언어 지원.">
+<meta name="description" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서. 강원 892곳·제주 241곳·15개 시·도 950곳(전국 2,083곳, 182개 시·군·구 교통 거점)의 지도 핀, 시군구·카테고리 필터, OSRM 실제 도로 동선, 맞춤 일정, 경비 계산기, 한/영/일/중 언어 지원.">
 <meta name="keywords" content="전국도착, 전국 여행, 강원도착, 제주도착, 17개 시도, 대한민국 여행 지도, 맞춤 일정, 여행 경비 계산기">
 <link rel="canonical" href="https://sasu52ssong.github.io/jeonguk-dochak/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="전국도착">
 <meta property="og:title" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서">
-<meta property="og:description" content="17개 시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 1,885곳.">
+<meta property="og:description" content="17개 시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 2,083곳 · 182개 도시 거점.">
 <meta property="og:url" content="https://sasu52ssong.github.io/jeonguk-dochak/">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
@@ -90,10 +90,10 @@
     <div class="hero">
       <div class="hero-kicker" data-i18n="heroKicker">전국 17개 시·도 통합 여행 허브</div>
       <h1 class="hero-title" id="heroTitle"><span data-i18n="heroT1">대한민국 17개 시·도 여행을</span> <em data-i18n="heroT2">한곳에서</em></h1>
-      <p class="hero-sub" id="heroSub" data-i18n="heroSub">시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 1,885곳.</p>
+      <p class="hero-sub" id="heroSub" data-i18n="heroSub">시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 2,083곳 · 182개 도시 거점.</p>
       <div class="hero-chips">
         <span class="hero-stat"><b>17</b><span data-i18n="statSido">개 시·도</span></span>
-        <span class="hero-stat"><b id="statPlaces">1,885</b><span data-i18n="statPlaces">곳 장소</span></span>
+        <span class="hero-stat"><b id="statPlaces">2,083</b><span data-i18n="statPlaces">곳 장소</span></span>
         <span class="hero-stat"><b>4</b><span data-i18n="statLangs">개 언어</span></span>
         <span class="hero-stat"><b class="dots"><i class="g">●</i><i class="y">●</i><i class="w">●</i></b><span data-i18n="statTrust">신뢰도 3단계</span></span>
       </div>
@@ -173,6 +173,33 @@
         <div class="area-nb" id="areaChips" role="group" aria-label="시·군 네이밍 칩"></div>
       </section>
 
+      <!-- v4: 도시 거점 상세 카드 (시·군 네이밍 칩 또는 지도 거점 핀을 누르면 펼쳐짐) -->
+      <section class="dhc card" id="districtHubCard" hidden aria-live="polite" aria-label="도시 거점 상세 카드">
+        <div class="dhc-top">
+          <div class="dhc-id">
+            <span class="dhc-emoji" id="dhcEmoji" aria-hidden="true">🏷️</span>
+            <div class="dhc-id-t">
+              <h2 class="dhc-name" id="dhcName"></h2>
+              <p class="dhc-official" id="dhcOfficial"></p>
+            </div>
+          </div>
+          <button class="x-btn dhc-close" id="dhcClose" type="button" aria-label="닫기">✕</button>
+        </div>
+        <p class="dhc-note" id="dhcNote"></p>
+        <div class="dhc-hub">
+          <div class="dhc-hub-row"><span class="dhc-kicker" id="dhcHubKicker">대표 교통 거점</span><span class="dhc-kind" id="dhcHubKind"></span></div>
+          <div class="dhc-hub-main"><span class="dhc-hub-ico" id="dhcHubIco" aria-hidden="true">🚉</span><b class="dhc-hub-name" id="dhcHubName"></b></div>
+          <div class="dhc-eta"><span class="dhc-eta-tx" id="dhcEtaTx"></span><button class="btn ghost sm dhc-loc-btn" id="dhcLocBtn" type="button" hidden>📍 내 위치로 거리 보기</button></div>
+        </div>
+        <div class="dhc-dirs">
+          <a class="dir-link nv" id="dhcDirNv" target="_blank" rel="noopener" aria-label="네이버 지도">네이버</a>
+          <a class="dir-link kk" id="dhcDirKk" target="_blank" rel="noopener" aria-label="카카오 길찾기">카카오</a>
+          <a class="dir-link gg" id="dhcDirGg" target="_blank" rel="noopener" aria-label="구글 지도">구글</a>
+          <button class="btn cta sm dhc-route-btn" id="dhcAddRoute" type="button">＋ 거점 동선 담기</button>
+        </div>
+        <div class="dhc-tabs" id="dhcTabs" role="group" aria-label="소속 카테고리 필터"></div>
+      </section>
+
       <section class="top6" id="top6Sec" aria-labelledby="top6Title">
         <div class="top6-head">
           <h2 id="top6Title" data-i18n="top6Title">🔥 인기 여행지 TOP 6</h2>
@@ -208,6 +235,7 @@
           <div class="map-toolbar">
             <div class="map-title" id="mapTitle">지도</div>
             <div class="map-btns">
+              <button id="mapHubToggle" class="map-btn hub-toggle" type="button" aria-label="거점 핀 보기/숨기기" aria-pressed="true" title="거점 핀">🚉</button>
               <button id="mapZoomIn" class="map-btn" type="button" aria-label="확대">＋</button>
               <button id="mapZoomOut" class="map-btn" type="button" aria-label="축소">－</button>
               <button id="mapReset" class="map-btn" type="button" aria-label="지도 초기화">⌂</button>
@@ -217,6 +245,7 @@
             <svg id="mapSvg" role="img" aria-label="지역 지도"></svg>
             <div class="map-caption" id="mapCaption" data-i18n="mapCaption">핀을 누르면 장소가 열려요 · 끌어서 이동 · ＋/－ 확대</div>
           </div>
+          <p class="map-eta" id="mapHubEta" hidden></p>
         </div>
 
         <aside class="side-col">
