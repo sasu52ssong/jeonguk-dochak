@@ -935,7 +935,7 @@
             STATE.heroId = altP.id; heroP = altP;
             var hd2 = districtOf(altP.district);
             heroAlias = hd2 ? districtLabel(hd2) : (r.brand[l] || r.brand.ko);
-            hi.src = altP.img; hi.alt = nameOf(altP);
+            hi.src = altP.img; hi.alt = nameOf(altP) + ' · ' + heroAlias;
             if (hc) hc.textContent = '📸 ' + nameOf(altP) + ' · ' + heroAlias;
           } else { hi.hidden = true; hi.removeAttribute('src'); hd.classList.remove('has-hero'); if (hc) hc.hidden = true; }
         };
