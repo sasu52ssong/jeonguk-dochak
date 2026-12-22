@@ -86,7 +86,7 @@
     heroKicker: ['전국 17개 시·도 통합 여행 허브', 'Nationwide travel hub for all 17 regions', '全国17市・道の統合旅行ハブ', '韩国17个市·道综合旅行枢纽'],
     heroT1: ['대한민국 17개 시·도 여행을', 'Travel all 17 regions of Korea', '大韓民国17市・道の旅を', '走遍韩国17个市·道'],
     heroT2: ['한곳에서', 'in one place', 'ひとつに', '尽在一处'],
-    heroSub: ['시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 238곳 · 전국 {0}곳.', 'Pick a region and the map pins, districts, place list, itinerary and search switch instantly. Gangwon 892 · Jeju 238 · {0} places nationwide.', '市・道を選ぶと、地図ピン・市郡区・スポット一覧・日程・検索がすぐに切り替わります。江原892・済州238・全国{0}か所。', '选择市·道后，地图标记、市区、地点列表、定制行程与搜索立即切换。江原892处·济州238处·全国{0}处。'],
+    heroSub: ['시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 {0}곳.', 'Pick a region and the map pins, districts, place list, itinerary and search switch instantly. Gangwon 892 · Jeju 238 · {0} places nationwide.', '市・道を選ぶと、地図ピン・市郡区・スポット一覧・日程・検索がすぐに切り替わります。江原892・済州238・全国{0}か所。', '选择市·道后，地图标记、市区、地点列表、定制行程与搜索立即切换。江原892处·济州241处·全国{0}处。'],
     statSido: ['개 시·도', 'regions', '市・道', '个市·道'],
     statPlaces: ['곳 장소', 'places', 'か所', '处地点'],
     statLangs: ['개 언어', 'languages', '言語', '种语言'],
@@ -245,6 +245,9 @@
     top6Sub: ['{0} 기준 — 카드를 누르면 장소 상세가 열립니다.', 'Based on {0} — tap a card to open its details.', '{0}基準 — カードを押すと詳細が開きます。', '以{0}为基准 — 点击卡片打开详情。'],
     quickMap: ['지도에서 코스 그리기', 'Draw a route on the map', '地図でコースを描く', '在地图上规划路线'],
     quickItin: ['맞춤 일정 만들기', 'Build a custom itinerary', 'おまかせ日程を作る', '定制行程'],
+    areaBarTitle: ['{0}개 시·군 네이밍', '{0} district nicknames', '{0}市・郡ネーミング', '{0}个市·郡昵称'],
+    areaBarHint: ['누르면 그 시·군으로 바로 이동', 'Tap to jump to that district', '押すとその市・郡へ移動', '点击即跳到该市·郡'],
+    areaBarAria: ['시·군 네이밍 칩 — 누르면 해당 시·군으로 필터', 'District nickname chips — tap to filter', '市・郡ネーミングチップ — 押すと絞り込み', '市·郡昵称标签 — 点击筛选'],
     startMapToast: ['지도의 핀이나 카드의 ＋ 내 동선 담기를 누르면 순서대로 코스가 담깁니다.', 'Tap a map pin or “＋ Add to my route” on a card to build a route in order.', '地図のピンやカードの「＋コースに追加」を押すと順番にコースができます。', '点击地图标记或卡片上的“＋加入路线”即可按顺序规划路线。'],
     startItinToast: ['맞춤 일정에서 간편/상세 01~09 조건을 골라 일정을 만들어 보세요.', 'Choose quick or detailed 01–09 options to build your itinerary.', 'おまかせ日程で「かんたん／詳細01〜09」の条件を選んでみましょう。', '在定制行程中选择简单/详细01~09条件来生成行程吧。'],
     tileSpot: ['명소', 'Attractions', '観光名所', '景点'],
@@ -348,7 +351,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v2 · 강원 892곳(강원도착) · 제주 238곳(제주도착) · 15개 시·도 665곳 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v2 · Gangwon 892 (Gangwon Dochak) · Jeju 238 (Jeju Dochak) · 665 places added across 15 regions · Coordinates OpenStreetMap · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v2・江原892（江原到着）・済州238（済州到着）・15市・道665か所を拡充・座標OpenStreetMap・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v2 · 江原892处(江原到达) · 济州238处(济州到达) · 15个市·道扩充665处 · 坐标OpenStreetMap · 照片Google地图·维基共享资源 · 2026.12']
+    footMeta: ['전국도착 v3 · 17개 시·도 182개 시·군·구 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v3 · 182 district nicknames across 17 regions · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · expanded across 15 regions · Coordinates OpenStreetMap · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v3・17市・道182市・郡・区ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道を拡充・座標OpenStreetMap・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v3 · 17个市·道182个市·郡·区昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充 · 坐标OpenStreetMap · 照片Google地图·维基共享资源 · 2026.12']
   };
   function t(key) {
     var row = T[key];
@@ -434,9 +437,10 @@
   function districtLabel(d) {
     if (!d) return '';
     var l = STATE.lang;
-    var base = l === 'ko' ? d.ko : (d.en || d.ko);
+    // v3: 시·군 이름을 두 번 반복하지 않고 별칭 단독으로 표시 (겉바속초 · 강릉해 · 해운대박 등)
     var brand = l === 'ko' ? (d.brand || '') : ((d.brandTr && (d.brandTr[l] || d.brandTr.en)) || '');
-    return brand ? (base + ' · ' + brand) : base;
+    if (brand) return brand;
+    return l === 'ko' ? d.ko : (d.en || d.ko);
   }
   function districtShort(d) {
     if (!d) return '';
@@ -622,6 +626,7 @@
       STATE.loading = false;
       STATE.region = region;
       STATE._pmap = null;
+      STATE.heroId = null; // 지역을 열 때마다 히어로 실사진을 새로 랜덤 선택
       STATE.filters = { district: 'all', cat: 'all', q: '', sort: 'rec', distKm: 0, pet: false };
       STATE.limit = 24; STATE.selectedId = null; STATE.itinIds = []; STATE.itinData = null;
       var valid = {}; region.places.forEach(function (p) { valid[p.id] = 1; });
@@ -647,7 +652,7 @@
     });
   }
   function backToHub() {
-    STATE.regionId = null; STATE.region = null;
+    STATE.regionId = null; STATE.region = null; STATE.heroId = null;
     setUrl({});
     $('#region').hidden = true; $('#regionBody').hidden = true;
     $('#hub').hidden = false;
@@ -671,14 +676,33 @@
     else dunit = l === 'en' ? ' districts' : (l === 'ja' ? '市・郡' : (l === 'zh' ? '个市·郡' : '개 시·군'));
     $('#regionDistricts').textContent = r.districts.length + dunit;
     $('#regionHead').style.setProperty('--ac', meta.color || '#00C4B4');
-    // 대표 히어로 사진 (사진이 있는 곳 중 추천 점수 1위)
-    var heroP = null, hsc = -1e9;
-    r.places.forEach(function (p) { if (p.img) { var sc = score(p) + (p.cat === 'spot' ? 12 : 0); if (sc > hsc) { hsc = sc; heroP = p; } } });
-    var hi = $('#regionHeroImg'), hd = $('#regionHead');
-    if (hi && hd) {
-      if (heroP) { hi.src = heroP.img; hi.alt = nameOf(heroP); hi.hidden = false; hd.classList.add('has-hero'); }
-      else { hi.hidden = true; hi.removeAttribute('src'); hd.classList.remove('has-hero'); }
+    // 대표 히어로 사진 — 해당 시·도의 실사진 보유 장소 중 랜덤 (직전 사진 회피 · 새로고침/열기마다 변경)
+    var heroP = STATE.heroId ? (r.places.filter(function (p) { return p.id === STATE.heroId; })[0] || null) : null;
+    if (!heroP) { heroP = pickHero(r); STATE.heroId = heroP ? heroP.id : null; }
+    var hi = $('#regionHeroImg'), hd = $('#regionHead'), hc = $('#regionHeroCap');
+    var heroAlias = '';
+    if (heroP) {
+      var heroD = districtOf(heroP.district);
+      heroAlias = heroD ? districtLabel(heroD) : (r.brand[l] || r.brand.ko);
     }
+    if (hi && hd) {
+      if (heroP) {
+        hi.onerror = function () { // 깨진 사진이면 다음 후보로 자동 교체
+          var altP = pickHero(r, heroP.id);
+          if (altP && altP.id !== heroP.id) {
+            STATE.heroId = altP.id; heroP = altP;
+            var hd2 = districtOf(altP.district);
+            heroAlias = hd2 ? districtLabel(hd2) : (r.brand[l] || r.brand.ko);
+            hi.src = altP.img; hi.alt = nameOf(altP);
+            if (hc) hc.textContent = '📸 ' + nameOf(altP) + ' · ' + heroAlias;
+          } else { hi.hidden = true; hi.removeAttribute('src'); hd.classList.remove('has-hero'); if (hc) hc.hidden = true; }
+        };
+        hi.src = heroP.img; hi.alt = nameOf(heroP) + ' · ' + heroAlias; hi.hidden = false; hd.classList.add('has-hero');
+        if (hc) { hc.textContent = '📸 ' + nameOf(heroP) + ' · ' + heroAlias; hc.hidden = false; }
+      }
+      else { hi.hidden = true; hi.removeAttribute('src'); hd.classList.remove('has-hero'); if (hc) { hc.hidden = true; hc.textContent = ''; } }
+    }
+    renderAreaBar(r);
     // 시·도 바로가기 칩
     var quick = $('#sidoQuick');
     quick.innerHTML = STATE.sidos.map(function (s) {
@@ -705,6 +729,34 @@
     renderRoute();
     applyFilters();
   }
+  // 히어로 사진 랜덤 뽑기 — 사진 보유 장소 중 직전 사진(optional: skipId) 회피
+  function pickHero(r, skipId) {
+    if (!r || !r.places) return null;
+    var cands = r.places.filter(function (p) { return p.img && p.cat !== 'park' && p.cat !== 'fuel' && p.cat !== 'mart'; });
+    if (!cands.length) cands = r.places.filter(function (p) { return p.img; });
+    if (!cands.length) return null;
+    var last = LS.get('jd.heroLast.v1.' + r.sido, null);
+    var pool = cands.filter(function (p) { return p.id !== last && p.id !== skipId; });
+    if (!pool.length) pool = cands.filter(function (p) { return p.id !== skipId; });
+    if (!pool.length) pool = cands;
+    var pick = pool[Math.floor(Math.random() * pool.length)];
+    LS.set('jd.heroLast.v1.' + r.sido, pick.id);
+    return pick;
+  }
+  // 지역 첫 화면 시·군·구 네이밍 칩 바
+  function renderAreaBar(r) {
+    var wrap = $('#areaNaming'), chips = $('#areaChips');
+    if (!wrap || !chips) return;
+    if (!r || !r.districts || !r.districts.length) { wrap.hidden = true; chips.innerHTML = ''; return; }
+    wrap.hidden = false;
+    var tt = $('#areaNamingTitleTx'); if (tt) tt.textContent = t('areaBarTitle', r.districts.length);
+    var th = $('#areaNamingHint'); if (th) th.textContent = t('areaBarHint');
+    chips.setAttribute('aria-label', t('areaBarAria'));
+    chips.innerHTML = r.districts.map(function (d) {
+      return '<button type="button" class="area-chip" data-area-district="' + esc(d.id) + '" aria-pressed="' + (STATE.filters.district === d.id) + '">' +
+        '<span class="area-chip-t">' + esc(districtLabel(d)) + '</span><span class="area-chip-n">' + d.count + '</span></button>';
+    }).join('');
+  }
   function renderTop6() {
     var r = STATE.region, grid = $('#top6Grid'); if (!r || !grid) return;
     var list = r.places.filter(function (p) { return p.img && !p.pet; });
@@ -721,7 +773,7 @@
       var d = districtOf(p.district), m = catOf(p);
       var media = p.img ? '<img src="' + esc(p.img) + '" alt="' + esc(nameOf(p)) + '" loading="lazy" decoding="async" onerror="this.style.display=\'none\'"><span class="shade"></span>'
         : '<span class="ph" aria-hidden="true">' + m.emoji + '</span><span class="shade"></span>';
-      var meta = m.emoji + ' ' + (kindOf(p) || (m[STATE.lang] || m.ko)) + (d ? ' · ' + districtShort(d) : '');
+      var meta = m.emoji + ' ' + (kindOf(p) || (m[STATE.lang] || m.ko)) + (d ? ' · ' + districtLabel(d) : '');
       return '<button type="button" class="top6-card js-detail" data-id="' + esc(p.id) + '" aria-label="' + esc(nameOf(p)) + '">' + media +
         '<span class="rk">' + (i + 1) + '</span>' +
         '<span class="tx"><span class="nm">' + esc(nameOf(p)) + '</span><span class="mt">' + esc(meta) + '</span></span></button>';
@@ -893,6 +945,7 @@
   }
   function updateChipsPressed() {
     $$('#districtChips .chip').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-district') === STATE.filters.district)); });
+    $$('#areaChips .area-chip').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-area-district') === STATE.filters.district)); });
     $$('#catChips .chip').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-cat') === STATE.filters.cat)); });
   }
 
@@ -951,7 +1004,7 @@
       var cx = pts.reduce(function (a, q) { return a + q[0]; }, 0) / pts.length;
       var cy = pts.reduce(function (a, q) { return a + q[1]; }, 0) / pts.length;
       if (W >= 300 && (r.districts.length <= 20 || d.count > 8)) {
-        labelHtml += '<text class="district-label" x="' + cx.toFixed(1) + '" y="' + (cy - 12).toFixed(1) + '">' + esc(districtShort(d)) + '</text>';
+        labelHtml += '<text class="district-label" x="' + cx.toFixed(1) + '" y="' + (cy - 12).toFixed(1) + '">' + esc(districtLabel(d)) + '</text>';
       }
     });
 
@@ -1559,6 +1612,8 @@
       document.title = TITLE[lang];
     }
     applyStaticI18n();
+    // 언어를 바꾸면 이전 언어로 떠 있던 토스트를 즉시 숨긴다 (EN/日/中 화면에 한글 토스트 잔존 방지)
+    var tEl = $('#toast'); if (tEl) { tEl.hidden = true; clearTimeout(toastTimer); }
     $('#langBtn').setAttribute('aria-label', lang === 'ko' ? '언어 바꾸기 (한국어/English/日本語/中文)' : 'Change language (한국어/English/日本語/中文)');
     window.__JD_STATE.lang = lang;
     // 동적 부분
@@ -1705,6 +1760,18 @@
     si.addEventListener('input', onSearch);
     $('#searchClear').addEventListener('click', function () { si.value = ''; STATE.filters.q = ''; $('#searchClear').hidden = true; applyFilters(); si.focus(); });
     $('#sortSel').addEventListener('change', function (e) { STATE.filters.sort = e.target.value; applyFilters(); });
+    // 첫 화면 시·군 네이밍 칩 바 — 누르면 해당 시·군으로 즉시 필터 + 결과 위치로 스크롤
+    var areaChipsEl = $('#areaChips');
+    if (areaChipsEl) areaChipsEl.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-area-district]'); if (!b) return;
+      var did = b.getAttribute('data-area-district');
+      STATE.filters.district = (STATE.filters.district === did) ? 'all' : did;
+      STATE.limit = 24;
+      renderChips();
+      applyFilters();
+      renderAreaBar(STATE.region);
+      scrollToEl('#districtChips');
+    });
     // 필터 칩
     $('#districtChips').addEventListener('click', function (e) {
       var b = e.target.closest('[data-district]'); if (!b) return;

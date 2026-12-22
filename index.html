@@ -13,13 +13,13 @@
 })();
 </script>
 <title>전국도착 — 대한민국 17개 시·도 여행 지도·맞춤 일정</title>
-<meta name="description" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서. 강원 892곳·제주 238곳·15개 시·도 665곳의 지도 핀, 시군구·카테고리 필터, OSRM 실제 도로 동선, 맞춤 일정, 경비 계산기, 한/영/일/중 언어 지원.">
+<meta name="description" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서. 강원 892곳·제주 241곳·15개 시·도 752곳의 지도 핀, 시군구·카테고리 필터, OSRM 실제 도로 동선, 맞춤 일정, 경비 계산기, 한/영/일/중 언어 지원.">
 <meta name="keywords" content="전국도착, 전국 여행, 강원도착, 제주도착, 17개 시도, 대한민국 여행 지도, 맞춤 일정, 여행 경비 계산기">
 <link rel="canonical" href="https://sasu52ssong.github.io/jeonguk-dochak/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="전국도착">
 <meta property="og:title" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서">
-<meta property="og:description" content="17개 시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 238곳 · 전국 1,823곳.">
+<meta property="og:description" content="17개 시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 1,885곳.">
 <meta property="og:url" content="https://sasu52ssong.github.io/jeonguk-dochak/">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
@@ -90,10 +90,10 @@
     <div class="hero">
       <div class="hero-kicker" data-i18n="heroKicker">전국 17개 시·도 통합 여행 허브</div>
       <h1 class="hero-title" id="heroTitle"><span data-i18n="heroT1">대한민국 17개 시·도 여행을</span> <em data-i18n="heroT2">한곳에서</em></h1>
-      <p class="hero-sub" id="heroSub" data-i18n="heroSub">시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 238곳 · 전국 1,823곳.</p>
+      <p class="hero-sub" id="heroSub" data-i18n="heroSub">시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 1,885곳.</p>
       <div class="hero-chips">
         <span class="hero-stat"><b>17</b><span data-i18n="statSido">개 시·도</span></span>
-        <span class="hero-stat"><b id="statPlaces">1,823</b><span data-i18n="statPlaces">곳 장소</span></span>
+        <span class="hero-stat"><b id="statPlaces">1,885</b><span data-i18n="statPlaces">곳 장소</span></span>
         <span class="hero-stat"><b>4</b><span data-i18n="statLangs">개 언어</span></span>
         <span class="hero-stat"><b class="dots"><i class="g">●</i><i class="y">●</i><i class="w">●</i></b><span data-i18n="statTrust">신뢰도 3단계</span></span>
       </div>
@@ -148,6 +148,7 @@
         <span class="pill strong" id="regionCount">0</span>
         <span class="pill" id="regionDistricts">0</span>
         <span class="pill trust-legend"><i class="g">●</i><span data-i18n="trustGreen">공식·확인</span> <i class="y">●</i><span data-i18n="trustYellow">공개자료</span> <i class="w">●</i><span data-i18n="trustWhite">참고</span></span>
+        <span class="pill hero-cap" id="regionHeroCap" hidden></span>
       </div>
     </div>
 
@@ -162,6 +163,15 @@
         <button id="startMap" class="qs-btn" type="button"><span aria-hidden="true">🗺️</span> <b data-i18n="quickMap">지도에서 코스 그리기</b></button>
         <button id="startItin" class="qs-btn" type="button"><span aria-hidden="true">✨</span> <b data-i18n="quickItin">맞춤 일정 만들기</b></button>
       </div>
+
+      <!-- 시·군·구 네이밍 칩 바 (첫 화면 가로 스크롤 · 누르면 해당 시·군으로 필터/스크롤) -->
+      <section class="area-naming" id="areaNaming" aria-labelledby="areaNamingTitle">
+        <div class="area-nh">
+          <p class="area-nh-t" id="areaNamingTitle"><span aria-hidden="true">🏷️</span> <span id="areaNamingTitleTx">시·군 네이밍</span></p>
+          <span class="area-nh-s" id="areaNamingHint">누르면 그 시·군으로 바로 이동</span>
+        </div>
+        <div class="area-nb" id="areaChips" role="group" aria-label="시·군 네이밍 칩"></div>
+      </section>
 
       <section class="top6" id="top6Sec" aria-labelledby="top6Title">
         <div class="top6-head">
@@ -367,7 +377,7 @@
       <button id="partnerOpen" class="btn ghost sm" type="button"><span aria-hidden="true">🏢</span> <span data-i18n="partnerBtn">입점·제휴 신청</span></button>
     </div>
     <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다.</p>
-    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v2 · 강원 892곳(강원도착) · 제주 238곳(제주도착) · 15개 시·도 665곳 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
+    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v2 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 752곳 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
   </div>
 </footer>
 
