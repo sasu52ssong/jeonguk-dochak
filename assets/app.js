@@ -107,8 +107,19 @@
     trustWhiteD: ['운영시간·요금 확인이 부족한 참고 정보 — 전화·공식 채널 확인을 권장합니다', 'Reference info with limited hours/fee confirmation — check by phone or official channel', '営業時間・料金の確認が不足した参考情報 — 電話・公式窓口での確認をおすすめします', '营业时间与费用确认不足的参考信息 — 建议电话或官方渠道确认'],
     trustTitle: ['정보 신뢰도 3단계', 'Three trust levels', '情報信頼度の3段階', '信息可信度3级'],
     loading: ['불러오는 중…', 'Loading…', '読み込み中…', '加载中…'],
+    loadingRetry: ['불러오는 중… (재시도 {0}/{1})', 'Loading… (retry {0}/{1})', '読み込み中…（再試行 {0}/{1}）', '加载中…（重试 {0}/{1}）'],
+    loadingHint: ['지역 데이터를 불러오고 있어요. 느려도 자동으로 다시 시도합니다.', 'Loading region data. It retries automatically if the connection is slow.', '地域データを読み込んでいます。遅くても自動で再試行します。', '正在加载地区数据，连接较慢时会自动重试。'],
     loadError: ['지역 데이터를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.', 'Could not load the region data. Please try again.', '地域データを読み込めませんでした。もう一度お試しください。', '未能加载地区数据，请稍后重试。'],
-    retry: ['다시 시도', 'Retry', '再試行', '重试'],
+    loadErrorDetail: ['자동 재시도 {0}회 후에도 연결하지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요. 다른 시·도는 정상적으로 볼 수 있어요.', 'Still no connection after {0} automatic retries. Check your connection and try again. Other regions are unaffected.', '自動再試行{0}回後も接続できませんでした。通信環境を確認して再試行してください。他の市・道は正常に閲覧できます。', '自动重试{0}次后仍未能连接。请检查网络后重试。其他市·道仍可正常浏览。'],
+    retry: ['↻ 다시 시도', '↻ Retry', '↻ 再試行', '↻ 重试'],
+    otherSido: ['← 다른 시·도 보기', '← View other regions', '← 他の市・道を見る', '← 查看其他市·道'],
+    gwStandalone: ['강원도착 단독 사이트로 보기', 'Open Gangwon Dochak standalone site', '江原到着 単独サイトを開く', '打开江原到达独立网站'],
+    hubEtaDriveNote: ['🚗 자동차 기준 · OSRM 실제 도로 추정(실시간 교통 미반영). 🚌 대중교통·🚶 도보 시간은 네이버·카카오·구글 길찾기 앱에서 실시간 확인을 권장해요.', '🚗 By car · OSRM road estimate (live traffic not included). 🚌 For public transit or 🚶 walking, check live times in Naver, Kakao or Google Maps.', '🚗 車基準・OSRM実道路推定（リアルタイム交通未反映）。🚌 公共交通・🚶 徒歩はNaver・Kakao・Googleマップで最新の時間をご確認ください。', '🚗 自驾基准 · OSRM真实道路估算（不含实时路况）。🚌 公共交通·🚶 步行请在Naver·Kakao·Google地图中实时确认。'],
+    hubEtaWalkNote: ['🚶 도보 거리 추정 · 실제 도보·대중교통 시간은 길찾기 앱에서 실시간 확인을 권장해요.', '🚶 Walking distance estimate · check live walking and transit times in a maps app.', '🚶 徒歩距離の推定・実際の徒歩・公共交通の時間は地図アプリで最新情報をご確認ください。', '🚶 步行距离估算 · 实际步行·公共交通时间请在地图应用中实时确认。'],
+    hubEtaModesNote: ['🚗 자동차는 OSRM 실제 도로 기준 추정 · 🚌 대중교통·🚶 도보는 길찾기 앱에서 실시간 확인을 권장해요.', '🚗 Car times use an OSRM road estimate · 🚌 for public transit or 🚶 walking, check live times in a maps app.', '🚗 車はOSRM実道路基準の推定・🚌 公共交通・🚶 徒歩は地図アプリで最新情報をご確認ください。', '🚗 自驾按OSRM真实道路估算 · 🚌 公共交通·🚶 步行请在地图应用中实时确认。'],
+    itinNoteCar: ['🚗 자동차 기준 · OSRM 실제 도로 추정(실시간 교통 미반영) — 대중교통·도보는 길찾기 앱에서 실시간 확인을 권장해요.', '🚗 By car · OSRM road estimate (live traffic not included) — for public transit or walking, check live times in a maps app.', '🚗 車基準・OSRM実道路推定（リアルタイム交通未反映）— 公共交通・徒歩は地図アプリで最新情報をご確認ください。', '🚗 自驾基准 · OSRM真实道路估算（不含实时路况）— 公共交通·步行请在地图应用中实时确认。'],
+    itinNoteBus: ['🚌 대중교통 기준 추정(배차·환승 미반영) — 실제 시간은 네이버·카카오·구글 길찾기에서 실시간 확인을 권장해요.', '🚌 Public transit estimate (timetables and transfers not included) — check live times in Naver, Kakao or Google Maps.', '🚌 公共交通基準の推定（時刻表・乗り換え未反映）— 実際の時間はNaver・Kakao・Googleマップで最新情報をご確認ください。', '🚌 公共交通估算（不含班次与换乘）— 实际时间请在Naver·Kakao·Google地图中实时确认。'],
+    itinNoteWalk: ['🚶 도보 기준 추정 — 실제 경로·시간은 길찾기 앱에서 실시간 확인을 권장해요.', '🚶 Walking estimate — check the actual route and time in a maps app.', '🚶 徒歩基準の推定 — 実際の経路・時間は地図アプリで最新情報をご確認ください。', '🚶 步行估算 — 实际路线与时间请在地图应用中实时确认。'],
     resultUnit: ['곳', 'places', 'か所', '处'],
     listTitle: ['장소 목록', 'Places', 'スポット一覧', '地点列表'],
     mapCaption: ['핀을 누르면 장소가 열려요 · 끌어서 이동 · ＋/－ 확대', 'Tap a pin to open a place · drag to pan · +/− to zoom', 'ピンを押すと場所が開きます・ドラッグで移動・＋/－で拡大', '点击标记打开地点 · 拖动平移 · ＋/－缩放'],
@@ -119,8 +130,8 @@
     routeClear: ['비우기', 'Clear', 'クリア', '清空'],
     routeNeed2: ['2곳 이상 담으면 실제 도로 경로를 계산합니다.', 'Add 2 or more places to calculate the road route.', '2か所以上で実道路ルートを計算します。', '加入2处以上即计算真实道路路线。'],
     routeSummary: ['총 {0}km · 약 {1} · {2}곳', '{0} km total · about {1} · {2} places', '合計{0}km・約{1}・{2}か所', '共{0}公里 · 约{1} · {2}处'],
-    routeSourceOSRM: ['출처: OSRM 실제 도로망 (실시간 교통 미반영)', 'Source: OSRM road network (real-time traffic not included)', '出典：OSRM実道路網（リアルタイム交通未反映）', '来源：OSRM真实道路网（不含实时路况）'],
-    routeSourceEst: ['출처: 직선거리×1.3 추정 (도로 경로 응답 없음)', 'Source: straight-line ×1.3 estimate (no road response)', '出典：直線距離×1.3推定（道路応答なし）', '来源：直线距离×1.3估算（无道路响应）'],
+    routeSourceOSRM: ['출처: 자동차 기준 OSRM 실제 도로망 추정 (실시간 교통 미반영) · 대중교통·도보는 길찾기 앱에서 실시간 확인 권장', 'Source: OSRM road network estimate for cars (live traffic not included) · for transit or walking, check live times in a maps app', '出典：車基準のOSRM実道路網推定（リアルタイム交通未反映）・公共交通・徒歩は地図アプリで最新情報をご確認ください', '来源：自驾基准OSRM真实道路网估算（不含实时路况）· 公共交通·步行请在地图应用中实时确认'],
+    routeSourceEst: ['출처: 자동차 기준 직선거리×1.3 추정 (도로 경로 응답 없음) · 대중교통·도보는 길찾기 앱에서 실시간 확인 권장', 'Source: straight-line ×1.3 estimate for cars (no road response) · for transit or walking, check live times in a maps app', '出典：車基準の直線距離×1.3推定（道路応答なし）・公共交通・徒歩は地図アプリで最新情報をご確認ください', '来源：自驾基准直线距离×1.3估算（无道路响应）· 公共交通·步行请在地图应用中实时确认'],
     routeLeg: ['{0} → {1} · {2}km · {3}', '{0} → {1} · {2} km · {3}', '{0} → {1}・{2}km・{3}', '{0} → {1} · {2}公里 · {3}'],
     routeMax: ['동선은 최대 {0}곳까지 담을 수 있어요.', 'A route can hold up to {0} places.', 'コースは最大{0}か所までです。', '路线最多可加入{0}处。'],
     routeAdded: ['동선에 담았어요', 'Added to route', 'コースに追加しました', '已加入路线'],
@@ -379,7 +390,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v4 · 17개 시·도 182개 시·군·구 교통 거점(hub) · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4 · transport hubs for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · expanded across 15 regions · Coordinates OpenStreetMap · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4・17市・道182市・郡・区の代表交通拠点・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道を拡充・座標OpenStreetMap・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4 · 17个市·道182个市·郡·区交通枢纽 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充 · 坐标OpenStreetMap · 照片Google地图·维基共享资源 · 2026.12']
+    footMeta: ['전국도착 v4b · 17개 시·도 182개 시·군·구 교통 거점(hub) · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 확충 · 좌표 OpenStreetMap · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4b · transport hubs for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · expanded across 15 regions · Coordinates OpenStreetMap · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4b・17市・道182市・郡・区の代表交通拠点・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道を拡充・座標OpenStreetMap・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4b · 17个市·道182个市·郡·区交通枢纽 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充 · 坐标OpenStreetMap · 照片Google地图·维基共享资源 · 2026.12']
   };
   function t(key) {
     var row = T[key];
@@ -422,7 +433,8 @@
     index: null, sidos: [], groups: [],
     group: 'all',
     regionId: null, region: null,
-    loading: false,
+    loading: false, loadingRetry: 0, regionSeq: 0,
+    regionCache: {}, regionInflight: {}, prefetchStarted: {},
     filters: { district: 'all', cat: 'all', q: '', sort: 'rec', distKm: 0, pet: false },
     geo: null,
     limit: 24, selectedId: null,
@@ -439,7 +451,8 @@
   window.__JD_STATE = {
     ready: false, lang: STATE.lang, regionId: null, count: 0, filtered: 0,
     routeLen: 0, itinLen: 0, mapPins: 0, initialBytes: 0, errors: [],
-    largeText: STATE.large, itinMode: STATE.itinMode, pet: false, distKm: 0, tab: 'home', modal: null
+    largeText: STATE.large, itinMode: STATE.itinMode, pet: false, distKm: 0, tab: 'home', modal: null,
+    retries: 0, loadError: null, regionCacheIds: [], prefetched: []
   };
   window.__JD_T = T;
 
@@ -598,10 +611,143 @@
   }
 
   /* ═══════════ 6. 허브 ═══════════ */
+  var REGION_TIMEOUT_MS = 12000;
+  var REGION_MAX_RETRIES = 3;
+  var REGION_RETRY_DELAYS = [400, 1000, 2000];
+  var POPULAR_PREFETCH = ['gangwon', 'seoul', 'busan', 'jeju'];
+  function sleep(ms) { return new Promise(function (res) { setTimeout(res, ms); }); }
+  function syncCacheState() {
+    try {
+      window.__JD_STATE.regionCacheIds = Object.keys(STATE.regionCache);
+      window.__JD_STATE.prefetched = Object.keys(STATE.prefetchStarted);
+    } catch (e) {}
+  }
+  function cacheMatchUrl(url) {
+    if (!('caches' in window)) return Promise.resolve(null);
+    var abs = url;
+    try { abs = new URL(url, location.href).href; } catch (e) {}
+    return caches.match(url).then(function (hit) { return hit || caches.match(abs); }).catch(function () { return null; });
+  }
+  function cacheMatchRegion(id) {
+    return cacheMatchUrl('data/regions/' + id + '.json').then(function (hit) {
+      if (!hit) return null;
+      return hit.json().catch(function () { return null; });
+    }).then(function (j) {
+      return (j && j.places && j.districts && j.sido) ? j : null;
+    }).catch(function () { return null; });
+  }
+  function regionFetchOnce(id, timeoutMs) {
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var timedOut = false;
+    var timer = setTimeout(function () { timedOut = true; try { if (ctrl) ctrl.abort(); } catch (e) {} }, timeoutMs || REGION_TIMEOUT_MS);
+    var opts = { cache: 'no-store' };
+    if (ctrl) opts.signal = ctrl.signal;
+    return fetch('data/regions/' + id + '.json', opts).then(function (r) {
+      clearTimeout(timer);
+      if (!r.ok) { var he = new Error('HTTP ' + r.status); he.status = r.status; throw he; }
+      return r.json().catch(function () { var pe = new Error('JSON parse error'); pe.parseErr = true; throw pe; });
+    }).catch(function (err) {
+      clearTimeout(timer);
+      if (timedOut) { var te = new Error('timeout'); te.timeout = true; throw te; }
+      throw err;
+    });
+  }
+  /* fetchRegionJson(id, opts) — 메모리 캐시 우선 → 타임아웃(12초) → 최대 3회 자동 재시도(400/1000/2000ms)
+     → 모두 실패하면 Cache API(caches.match) 폴백 확인 */
+  function fetchRegionJson(id, opts) {
+    opts = opts || {};
+    var force = !!opts.force;
+    var maxRetries = (opts.maxRetries != null) ? opts.maxRetries : REGION_MAX_RETRIES;
+    var onStatus = typeof opts.onStatus === 'function' ? opts.onStatus : null;
+    var inline = window.__JD_REGIONS && window.__JD_REGIONS[id];
+    if (inline) { STATE.regionCache[id] = inline; syncCacheState(); return Promise.resolve(inline); }
+    if (!force && STATE.regionCache[id]) return Promise.resolve(STATE.regionCache[id]);
+    if (!force && STATE.regionInflight[id]) return STATE.regionInflight[id];
+    var attempt = 0;
+    function run() {
+      attempt += 1;
+      if (attempt > 1 && onStatus) onStatus(attempt - 1, maxRetries);
+      if (attempt > 1) window.__JD_STATE.retries = attempt - 1;
+      return regionFetchOnce(id, opts.timeoutMs).then(function (region) {
+        if (!region || !region.places || !region.districts) throw new Error('invalid region data');
+        STATE.regionCache[id] = region;
+        syncCacheState();
+        return region;
+      }).catch(function (err) {
+        // Service Worker / Cache API 폴백 — 정상본이 캐시에 있으면 그걸로 살린다
+        return cacheMatchRegion(id).then(function (cached) {
+          if (cached) { STATE.regionCache[id] = cached; syncCacheState(); return cached; }
+          if (attempt <= maxRetries) {
+            if (onStatus) onStatus(attempt, maxRetries);
+            window.__JD_STATE.retries = attempt;
+            var delay = REGION_RETRY_DELAYS[Math.min(attempt - 1, REGION_RETRY_DELAYS.length - 1)];
+            return sleep(delay).then(run);
+          }
+          throw err;
+        });
+      });
+    }
+    if (onStatus) onStatus(0, maxRetries);
+    var p = run();
+    if (!force) {
+      STATE.regionInflight[id] = p;
+      var clear = function () { if (STATE.regionInflight[id] === p) delete STATE.regionInflight[id]; };
+      p.then(clear, clear);
+    }
+    return p;
+  }
+  /* 배경 프리페치 — 실패해도 에러를 노출하지 않는다 */
+  function prefetchRegion(id) {
+    if (!id) return Promise.resolve(null);
+    if (STATE.regionCache[id]) return Promise.resolve(STATE.regionCache[id]);
+    if (STATE.prefetchStarted[id]) return STATE.prefetchStarted[id];
+    STATE.prefetchStarted[id] = true;
+    syncCacheState();
+    var p = fetchRegionJson(id, { maxRetries: 1, timeoutMs: 8000 })
+      .catch(function () { return null; });
+    STATE.prefetchStarted[id] = p;
+    syncCacheState();
+    return p;
+  }
+  function scheduleIdlePrefetch() {
+    if (STATE._idlePrefetchScheduled) return;
+    STATE._idlePrefetchScheduled = true;
+    var start = function () {
+      var i = 0;
+      var next = function () {
+        if (i >= POPULAR_PREFETCH.length) return;
+        var sid = POPULAR_PREFETCH[i++];
+        if (!STATE.regionId && !STATE.loading) prefetchRegion(sid);
+        setTimeout(next, 800);
+      };
+      next();
+    };
+    if (window.requestIdleCallback) window.requestIdleCallback(function () { setTimeout(start, 1500); }, { timeout: 5000 });
+    else setTimeout(start, 2200);
+  }
   function loadIndex() {
     if (window.__JD_INDEX) return Promise.resolve(window.__JD_INDEX);
-    return fetch('data/regions/index.json', { cache: 'force-cache' })
-      .then(function (r) { if (!r.ok) throw new Error('index ' + r.status); return r.json(); });
+    if (STATE._indexPromise) return STATE._indexPromise;
+    var attempts = 0;
+    function attempt() {
+      attempts += 1;
+      var ctrl = window.AbortController ? new AbortController() : null;
+      var to = setTimeout(function () { try { if (ctrl) ctrl.abort(); } catch (e) {} }, REGION_TIMEOUT_MS);
+      return fetch('data/regions/index.json', { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
+        .then(function (r) { clearTimeout(to); if (!r.ok) throw new Error('index ' + r.status); return r.json(); })
+        .catch(function (err) {
+          clearTimeout(to);
+          return cacheMatchUrl('data/regions/index.json').then(function (hit) {
+            if (!hit) throw err;
+            return hit.json();
+          }).catch(function () {
+            if (attempts <= 2) return sleep(REGION_RETRY_DELAYS[attempts - 1] || 1000).then(attempt);
+            throw err;
+          });
+        });
+    }
+    STATE._indexPromise = attempt().then(function (d) { STATE._indexPromise = null; return d; }, function (e) { STATE._indexPromise = null; throw e; });
+    return STATE._indexPromise;
   }
   function totalPlaces() { return STATE.sidos.reduce(function (a, s) { return a + (s.count || 0); }, 0); }
   function renderGroupTabs() {
@@ -646,23 +792,32 @@
       history.replaceState(null, '', u.pathname + (u.search || '') + u.hash);
     } catch (e) {}
   }
-  function regionFetch(id) {
-    if (window.__JD_REGIONS && window.__JD_REGIONS[id]) return Promise.resolve(window.__JD_REGIONS[id]);
-    return fetch('data/regions/' + id + '.json', { cache: 'force-cache' }).then(function (r) {
-      if (!r.ok) throw new Error('region ' + r.status);
-      return r.json();
-    });
+  function paintRegionLoading() {
+    var tx = $('#regionLoadingText');
+    if (tx) tx.textContent = STATE.loadingRetry > 0 ? t('loadingRetry', STATE.loadingRetry, REGION_MAX_RETRIES) : t('loading');
+    var hint = $('#regionLoadingHint');
+    if (hint) hint.textContent = t('loadingHint');
   }
-  function openSido(id, placeId) {
+  function paintStandaloneLink() {
+    var row = $('#gwStandaloneRow');
+    if (row) row.hidden = (STATE.regionId !== 'gangwon');
+  }
+  function openSido(id, placeId, opts) {
+    opts = opts || {};
     var meta = STATE.sidos.filter(function (s) { return s.id === id; })[0];
     if (!meta) return;
-    if (STATE.loading) return;
+    var seq = ++STATE.regionSeq;
     STATE.loading = true;
+    STATE.loadingRetry = 0;
     STATE.regionId = id;
+    STATE.region = null;
+    window.__JD_STATE.retries = 0;
+    window.__JD_STATE.loadError = null;
     setUrl({ sido: id, place: placeId || null });
     $('#hub').hidden = true;
     $('#region').hidden = false;
     $('#regionError').hidden = true;
+    var ed0 = $('#regionErrorDetail'); if (ed0) ed0.textContent = '';
     $('#regionBody').hidden = true;
     $('#regionLoading').hidden = false;
     // 헤더 먼저 채워 깜빡임 최소화
@@ -672,10 +827,24 @@
     $('#regionEmoji').textContent = meta.emoji || '📍';
     $('#regionEmoji').style.setProperty('--ac', meta.color || '#00C4B4');
     $('#regionHead').style.setProperty('--ac', meta.color || '#00C4B4');
+    // 로딩·오류 중에는 ’0곳’이 아니라 개수 알약을 숨긴다
+    var rc0 = $('#regionCount'), rd0 = $('#regionDistricts');
+    if (rc0) rc0.hidden = true;
+    if (rd0) rd0.hidden = true;
+    paintStandaloneLink();
+    paintRegionLoading();
     window.scrollTo({ top: 0, behavior: 'auto' });
-    regionFetch(id).then(function (region) {
-      if (STATE.regionId !== id) { STATE.loading = false; return; }
+    fetchRegionJson(id, {
+      force: !!opts.force,
+      onStatus: function (retry, max) {
+        if (seq !== STATE.regionSeq || STATE.regionId !== id) return;
+        STATE.loadingRetry = retry;
+        paintRegionLoading();
+      }
+    }).then(function (region) {
+      if (seq !== STATE.regionSeq || STATE.regionId !== id) return;
       STATE.loading = false;
+      STATE.loadingRetry = 0;
       STATE.region = region;
       STATE._pmap = null;
       STATE.heroId = null; // 지역을 열 때마다 히어로 실사진을 새로 랜덤 선택
@@ -698,41 +867,56 @@
         setTimeout(function () { openDetail(placeId); }, 120);
       }
     }).catch(function (err) {
+      if (seq !== STATE.regionSeq || STATE.regionId !== id) return;
+      // 특정 시·도 실패는 이 지역 화면에만 격리 — 다른 시·도·허브 데이터는 그대로 둔다
       STATE.loading = false;
+      STATE.loadingRetry = 0;
+      STATE.region = null;
       $('#regionLoading').hidden = true;
+      $('#regionBody').hidden = true;
       $('#regionError').hidden = false;
       updateState({ regionId: id, count: 0, filtered: 0 });
       var em = $('#regionErrorMsg');
-      if (em) em.textContent = t('loadError') + (err && err.message ? ' (' + err.message + ')' : '');
+      if (em) em.textContent = t('loadError');
+      var ed = $('#regionErrorDetail');
+      if (ed) ed.textContent = t('loadErrorDetail', REGION_MAX_RETRIES);
+      window.__JD_STATE.loadError = { id: id, message: String(err && err.message || err) };
     });
   }
   function backToHub() {
+    STATE.regionSeq++;
+    STATE.loading = false; STATE.loadingRetry = 0;
     STATE.regionId = null; STATE.region = null; STATE.heroId = null;
     STATE.dhc = { open: false, district: null, eta: null, seq: 0, tabs: null };
     var dhubCard2 = $('#districtHubCard'); if (dhubCard2) dhubCard2.hidden = true;
     paintMapHubEta();
+    paintStandaloneLink();
     setUrl({});
     $('#region').hidden = true; $('#regionBody').hidden = true;
+    $('#regionLoading').hidden = true; $('#regionError').hidden = true;
     $('#hub').hidden = false;
     document.title = TITLE[STATE.lang];
     window.scrollTo({ top: 0, behavior: 'auto' });
     updateState({ regionId: null, count: 0, filtered: 0, routeLen: 0, itinLen: 0, mapPins: 0 });
+    scheduleIdlePrefetch();
   }
 
   /* ═══════════ 8. 지역 렌더 ═══════════ */
   function renderRegion() {
     var r = STATE.region, meta = STATE.sidos.filter(function (s) { return s.id === STATE.regionId; })[0] || {};
     var l = STATE.lang;
+    paintStandaloneLink();
     $('#regionEmoji').textContent = meta.emoji || '📍';
     $('#regionKicker').textContent = r.name[l] || r.name.ko;
     $('#regionTitle').textContent = r.brand[l] || r.brand.ko;
     $('#regionTag').textContent = r.tag[l] || r.tag.ko;
     var unit = l === 'ko' ? '곳' : (l === 'en' ? ' places' : (l === 'ja' ? 'か所' : '处'));
-    $('#regionCount').textContent = fmtNum(r.count) + unit;
+    var rcEl = $('#regionCount'), rdEl = $('#regionDistricts');
+    if (rcEl) { rcEl.hidden = false; rcEl.textContent = fmtNum(r.count) + unit; }
     var dunit;
     if (r.sido === 'jeju') dunit = l === 'ko' ? '개 권역' : (l === 'en' ? ' areas' : (l === 'ja' ? '権域' : '个区域'));
     else dunit = l === 'en' ? ' districts' : (l === 'ja' ? '市・郡' : (l === 'zh' ? '个市·郡' : '개 시·군'));
-    $('#regionDistricts').textContent = r.districts.length + dunit;
+    if (rdEl) { rdEl.hidden = false; rdEl.textContent = r.districts.length + dunit; }
     $('#regionHead').style.setProperty('--ac', meta.color || '#00C4B4');
     // 대표 히어로 사진 — 해당 시·도의 실사진 보유 장소 중 랜덤 (직전 사진 회피 · 새로고침/열기마다 변경)
     var heroP = STATE.heroId ? (r.places.filter(function (p) { return p.id === STATE.heroId; })[0] || null) : null;
@@ -861,24 +1045,37 @@
     var note = snap.src === 'osrm' ? t('hubEtaOsrm') : t('hubEtaEst');
     return { srcName: src.name, ride: ride, km: km, note: note };
   }
+  function etaNoteText() {
+    var snap = STATE.dhc.eta;
+    if (!snap) return t('hubEtaModesNote');
+    return snap.walk ? t('hubEtaWalkNote') : t('hubEtaDriveNote');
+  }
   function paintMapHubEta() {
     var el = $('#mapHubEta'); if (!el) return;
+    var noteEl = $('#mapHubEtaNote');
     var d = STATE.dhc.district ? districtOf(STATE.dhc.district) : null;
-    if (!d || !d.hub || !STATE.dhc.open) { el.hidden = true; el.textContent = ''; return; }
+    if (!d || !d.hub || !STATE.dhc.open) { el.hidden = true; el.textContent = ''; if (noteEl) { noteEl.hidden = true; noteEl.textContent = ''; } return; }
     el.hidden = false;
     var parts = hubEtaParts();
-    if (!parts) { el.textContent = t('hubEtaNeedGeo'); return; }
+    if (!parts) {
+      el.textContent = t('hubEtaNeedGeo');
+      if (noteEl) { noteEl.textContent = t('hubEtaModesNote'); noteEl.hidden = false; }
+      return;
+    }
     el.textContent = t('hubMapEta', parts.srcName, hubNameOf(d, d.hub), parts.ride + ' · ' + parts.km);
+    if (noteEl) { noteEl.textContent = etaNoteText(); noteEl.hidden = false; }
   }
   function paintHubEta(fetchToo) {
     var d = STATE.dhc.district ? districtOf(STATE.dhc.district) : null;
     if (!d || !d.hub) return;
     var tx = $('#dhcEtaTx'), locBtn = $('#dhcLocBtn');
+    var noteEl = $('#dhcEtaNote');
     if (!tx) return;
     var src = hubSource();
     if (!src) {
       STATE.dhc.eta = null;
       tx.textContent = t('hubEtaNeedGeo');
+      if (noteEl) noteEl.textContent = t('hubEtaModesNote');
       if (locBtn) locBtn.hidden = false;
       paintMapHubEta();
       return;
@@ -897,6 +1094,7 @@
     }
     var parts = hubEtaParts();
     if (parts) tx.textContent = '📍 ' + parts.srcName + ' → ' + hubNameOf(d, hub) + ' · ' + parts.ride + ' (' + parts.km + ', ' + parts.note + ')';
+    if (noteEl) noteEl.textContent = etaNoteText();
     paintMapHubEta();
   }
   function fetchHubOsrm(src, hub, d) {
@@ -1080,6 +1278,9 @@
     if (patch.routeLen !== undefined) window.__JD_STATE.routeLen = patch.routeLen;
     if (patch.itinLen !== undefined) window.__JD_STATE.itinLen = patch.itinLen;
     if (patch.mapPins !== undefined) window.__JD_STATE.mapPins = patch.mapPins;
+    window.__JD_STATE.regionCacheIds = Object.keys(STATE.regionCache);
+    window.__JD_STATE.prefetched = Object.keys(STATE.prefetchStarted);
+    window.__JD_STATE.retries = window.__JD_STATE.retries || 0;
     window.__JD_STATE.hubDistrict = (STATE.dhc && STATE.dhc.open) ? STATE.dhc.district : null;
     window.__JD_STATE.hubPins = STATE.hubPins !== false;
     window.__JD_STATE.hubPinsShown = (STATE.map && STATE.map.hubPins) || 0;
@@ -1661,6 +1862,8 @@
     try { if (STATE.regionId) LS.set('jd.itin.v1.' + STATE.regionId, { ids: flat.slice(), at: new Date().toISOString().slice(0, 16).replace('T', ' '), mode: STATE.itinMode, days: days }); } catch (e) {}
     var spanTxt = days === 0 ? t('itinDayTrip') : (days === 1 ? (l === 'ko' ? '1박 2일' : l === 'en' ? '1 night 2 days' : l === 'ja' ? '1泊2日' : '1晚2天') : (l === 'ko' ? '2박 3일' : l === 'en' ? '2 nights 3 days' : l === 'ja' ? '2泊3日' : '2晚3天'));
     var html = '<div class="itin-total">' + esc(t('itinSummary', spanTxt, flat.length, totalKm.toFixed(1), durTxt(totalMin))) + '</div>';
+    var trMode = det ? det.transport : 'car';
+    html += '<div class="itin-note" id="itinNote">' + esc(t(trMode === 'bus' ? 'itinNoteBus' : trMode === 'walk' ? 'itinNoteWalk' : 'itinNoteCar')) + '</div>';
     dayArr.forEach(function (day, di) {
       html += '<div class="itin-day"><div class="itin-day-h"><span>' + esc(t('itinDay', di + 1)) + '</span><span>' + (STATE.lang === 'ko' ? '이동 ' + day.km.toFixed(1) + 'km' : '↔ ' + day.km.toFixed(1) + ' km') + '</span></div>';
       day.stops.forEach(function (s) {
@@ -1848,6 +2051,12 @@
     var tEl = $('#toast'); if (tEl) { tEl.hidden = true; clearTimeout(toastTimer); }
     $('#langBtn').setAttribute('aria-label', lang === 'ko' ? '언어 바꾸기 (한국어/English/日本語/中文)' : 'Change language (한국어/English/日本語/中文)');
     window.__JD_STATE.lang = lang;
+    // 로딩 중·오류 상태 문구도 언어에 맞춰 즉시 갱신
+    if (STATE.loading) paintRegionLoading();
+    paintStandaloneLink();
+    if (!$('#regionError').hidden) {
+      var ed2 = $('#regionErrorDetail'); if (ed2) ed2.textContent = t('loadErrorDetail', REGION_MAX_RETRIES);
+    }
     // 동적 부분
     if (STATE.region) {
       renderRegion();
@@ -1960,6 +2169,13 @@
       var b = e.target.closest('[data-sido]'); if (!b) return;
       openSido(b.getAttribute('data-sido'));
     });
+    // v4b: 시·도 카드 hover / 터치 / 포커스 시 조용히 프리페치(실패해도 에러 없음)
+    ['pointerover', 'touchstart', 'focusin'].forEach(function (ev) {
+      $('#sidoGrid').addEventListener(ev, function (e) {
+        var b = e.target.closest ? e.target.closest('[data-sido]') : null; if (!b) return;
+        prefetchRegion(b.getAttribute('data-sido'));
+      }, ev === 'touchstart' ? { passive: true } : false);
+    });
     $('#sidoQuick').addEventListener('click', function (e) {
       var b = e.target.closest('[data-sido]'); if (!b) return;
       var id = b.getAttribute('data-sido'); if (id === STATE.regionId) return;
@@ -1967,7 +2183,8 @@
     });
     $('#backHub').addEventListener('click', backToHub);
     $('#brandHome').addEventListener('click', function (e) { e.preventDefault(); if (STATE.regionId) backToHub(); else window.scrollTo({ top: 0, behavior: 'smooth' }); });
-    $('#regionRetry').addEventListener('click', function () { if (STATE.regionId) openSido(STATE.regionId); });
+    $('#regionRetry').addEventListener('click', function () { if (STATE.regionId) openSido(STATE.regionId, null, { force: true }); });
+    var regOther = $('#regionOther'); if (regOther) regOther.addEventListener('click', backToHub);
     // 테마·언어
     $('#themeBtn').addEventListener('click', toggleTheme);
     $('#langBtn').addEventListener('click', function (e) {
@@ -2392,22 +2609,32 @@
     applyLarge(STATE.large, true);
     paintTabs('home');
     var ito = $('#itinOut'); if (ito) ito.hidden = true;
-    loadIndex().then(function (data) {
-      STATE.index = data; STATE.sidos = data.sidos || []; STATE.groups = data.groups || [];
-      renderHub();
-      paintPartnerSelect();
-      var params = new URLSearchParams(location.search);
-      var sid = params.get('sido');
-      if (sid && STATE.sidos.some(function (s) { return s.id === sid; })) {
-        openSido(sid, params.get('place'));
-      }
-      window.__JD_STATE.ready = true;
-      window.dispatchEvent(new CustomEvent('jd-ready'));
-    }).catch(function (err) {
-      var grid = $('#sidoGrid');
-      if (grid) grid.innerHTML = '<div class="card" style="padding:18px;grid-column:1/-1">' + esc(t('loadError') + ' ' + (err && err.message || '')) + '</div>';
-      window.__JD_STATE.errors.push(String(err));
-    });
+    function loadHub() {
+      loadIndex().then(function (data) {
+        STATE.index = data; STATE.sidos = data.sidos || []; STATE.groups = data.groups || [];
+        renderHub();
+        paintPartnerSelect();
+        var params = new URLSearchParams(location.search);
+        var sid = params.get('sido');
+        if (sid && STATE.sidos.some(function (s) { return s.id === sid; })) {
+          openSido(sid, params.get('place'));
+        } else {
+          scheduleIdlePrefetch();
+        }
+        window.__JD_STATE.ready = true;
+        window.dispatchEvent(new CustomEvent('jd-ready'));
+      }).catch(function (err) {
+        var grid = $('#sidoGrid');
+        if (grid) {
+          grid.innerHTML = '<div class="card" style="padding:18px;grid-column:1/-1;text-align:center"><p>' + esc(t('loadError')) + '</p>' +
+            '<button class="btn cta sm" type="button" id="hubIndexRetry">' + esc(t('retry')) + '</button></div>';
+          var rb = $('#hubIndexRetry');
+          if (rb) rb.addEventListener('click', function () { grid.innerHTML = ''; loadHub(); });
+        }
+        window.__JD_STATE.errors.push(String(err));
+      });
+    }
+    loadHub();
     // 서비스워커 (GitHub Pages https 에서만)
     if ('serviceWorker' in navigator && location.hostname === 'sasu52ssong.github.io') {
       window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
@@ -2420,7 +2647,8 @@
     openDetail: openDetail, closeModal: closeModal, openAdmin: openAdmin, openPartner: openPartner,
     calcRoute: calcRoute, toast: toast, state: STATE,
     openInquiry: openInquiry, openMyTrip: openMyTrip, openMenu: openMenu, toggleLarge: toggleLarge, paintTabs: paintTabs,
-    renderHubCard: renderHubCard, closeHubCard: closeHubCard, selectHubDistrict: selectHubDistrict, paintHubEta: paintHubEta, renderMap: renderMap
+    renderHubCard: renderHubCard, closeHubCard: closeHubCard, selectHubDistrict: selectHubDistrict, paintHubEta: paintHubEta, renderMap: renderMap,
+    fetchRegionJson: fetchRegionJson, prefetchRegion: prefetchRegion
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();

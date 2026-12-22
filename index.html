@@ -152,10 +152,26 @@
       </div>
     </div>
 
-    <div id="regionLoading" class="loading" hidden><span class="spinner" aria-hidden="true"></span><span data-i18n="loading">불러오는 중…</span></div>
-    <div id="regionError" class="card error-card" hidden>
-      <p id="regionErrorMsg" data-i18n="loadError">지역 데이터를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.</p>
-      <button id="regionRetry" class="btn cta sm" data-i18n="retry">다시 시도</button>
+    <div class="gw-standalone-row" id="gwStandaloneRow" hidden>
+      <a id="gwStandalone" class="btn ghost sm gw-standalone" href="https://sasu52ssong.github.io/gangwon-dochak/" target="_blank" rel="noopener"><span aria-hidden="true">↗</span> <span data-i18n="gwStandalone">강원도착 단독 사이트로 보기</span></a>
+    </div>
+
+    <div id="regionLoading" class="loading loading-box" hidden>
+      <div class="loading-head" role="status" aria-live="polite"><span class="spinner" aria-hidden="true"></span><span id="regionLoadingText">불러오는 중…</span></div>
+      <div class="skeleton" aria-hidden="true">
+        <div class="skel-chips"><span></span><span></span><span></span><span></span></div>
+        <div class="skel-cards"><div class="skel-card"></div><div class="skel-card"></div><div class="skel-card"></div><div class="skel-card"></div></div>
+      </div>
+      <p class="loading-hint" id="regionLoadingHint"></p>
+    </div>
+    <div id="regionError" class="card error-card" hidden role="alert">
+      <div class="error-ico" aria-hidden="true">📡</div>
+      <p id="regionErrorMsg" class="error-title" data-i18n="loadError">지역 데이터를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.</p>
+      <p id="regionErrorDetail" class="muted small"></p>
+      <div class="error-actions">
+        <button id="regionRetry" class="btn cta sm" type="button" data-i18n="retry">↻ 다시 시도</button>
+        <button id="regionOther" class="btn ghost sm" type="button" data-i18n="otherSido">← 다른 시·도 보기</button>
+      </div>
     </div>
 
     <div id="regionBody" hidden>
@@ -190,6 +206,7 @@
           <div class="dhc-hub-row"><span class="dhc-kicker" id="dhcHubKicker">대표 교통 거점</span><span class="dhc-kind" id="dhcHubKind"></span></div>
           <div class="dhc-hub-main"><span class="dhc-hub-ico" id="dhcHubIco" aria-hidden="true">🚉</span><b class="dhc-hub-name" id="dhcHubName"></b></div>
           <div class="dhc-eta"><span class="dhc-eta-tx" id="dhcEtaTx"></span><button class="btn ghost sm dhc-loc-btn" id="dhcLocBtn" type="button" hidden>📍 내 위치로 거리 보기</button></div>
+          <p class="dhc-eta-note" id="dhcEtaNote"></p>
         </div>
         <div class="dhc-dirs">
           <a class="dir-link nv" id="dhcDirNv" target="_blank" rel="noopener" aria-label="네이버 지도">네이버</a>
@@ -246,6 +263,7 @@
             <div class="map-caption" id="mapCaption" data-i18n="mapCaption">핀을 누르면 장소가 열려요 · 끌어서 이동 · ＋/－ 확대</div>
           </div>
           <p class="map-eta" id="mapHubEta" hidden></p>
+          <p class="map-eta-note" id="mapHubEtaNote" hidden></p>
         </div>
 
         <aside class="side-col">

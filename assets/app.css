@@ -797,3 +797,36 @@ html[data-theme="dark"] .hub-pin .hub-dot { fill: #14211B; stroke: var(--gold); 
 .map-btn.hub-toggle[aria-pressed="false"] { opacity: .45; }
 .map-btn.hub-toggle[aria-pressed="true"] { border-color: var(--teal); }
 .map-eta { margin: 0; padding: 7px 12px 9px; font-size: 12.5px; color: var(--ink-2); border-top: 1px solid var(--line); background: color-mix(in srgb, var(--sea) 24%, var(--card)); line-height: 1.4; overflow-wrap: anywhere; }
+
+/* ── v4b: 로딩 스켈레톤 · 오류 카드 · 강원 단독 링크 · 교통수단 안내 ── */
+.gw-standalone-row { margin-top: 8px; display: flex; justify-content: flex-end; }
+.gw-standalone-row[hidden] { display: none !important; }
+.gw-standalone {
+  min-height: 36px; padding: 5px 12px; border-radius: 999px; font-size: 12.5px;
+  border: 1px solid color-mix(in srgb, var(--teal) 55%, var(--line)); color: var(--ink);
+  text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+}
+.gw-standalone:hover { border-color: var(--teal); background: color-mix(in srgb, var(--teal) 12%, var(--card)); }
+.gw-standalone span[aria-hidden="true"] { color: var(--teal); font-weight: 700; }
+
+.loading-box { display: flex; flex-direction: column; gap: 14px; padding: 30px 0 22px; }
+.loading-head { display: flex; align-items: center; justify-content: center; gap: 10px; font-family: var(--round); color: var(--ink-2); font-size: 14px; }
+.loading-hint { text-align: center; color: var(--muted); font-size: 12px; margin: 0; }
+.skeleton { display: grid; gap: 10px; }
+.skel-chips { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.skel-chips span { width: 72px; height: 30px; border-radius: 999px; background: var(--line); opacity: .55; animation: jd-pulse 1.4s ease-in-out infinite; }
+.skel-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (min-width: 720px) { .skel-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.skel-card { height: 86px; border-radius: 16px; background: var(--line); opacity: .45; animation: jd-pulse 1.4s ease-in-out infinite; }
+.skel-chips span:nth-child(2n), .skel-card:nth-child(2n) { animation-delay: .2s; }
+@keyframes jd-pulse { 0%, 100% { opacity: .35; } 50% { opacity: .65; } }
+@media (prefers-reduced-motion: reduce) { .skel-chips span, .skel-card { animation: none; } }
+
+.error-card .error-ico { font-size: 30px; line-height: 1; }
+.error-card .error-title { font-family: var(--round); font-size: 15px; color: var(--ink); margin: 0; }
+.error-card .error-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+
+.dhc-eta-note { margin: 3px 0 0; font-size: 11.5px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
+.map-eta-note { margin: 0; padding: 0 12px 9px; font-size: 11.5px; line-height: 1.45; color: var(--muted); background: color-mix(in srgb, var(--sea) 24%, var(--card)); overflow-wrap: anywhere; }
+.itin-note { margin: 6px 0 2px; font-size: 11.5px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
+html.large-text .dhc-eta-note, html.large-text .itin-note, html.large-text .map-eta-note { font-size: 13.5px; }
