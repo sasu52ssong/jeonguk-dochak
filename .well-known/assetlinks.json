@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.sasu52ssong.jeongukdochak",
+      "sha256_cert_fingerprints": [
+        "37:63:D5:DE:95:F2:77:F5:34:EC:B5:1E:3E:B8:AA:57:68:92:CE:4C:6C:61:C8:4E:7A:ED:A9:30:BA:5C:BA:C4"
+      ]
+    }
+  }
+]
