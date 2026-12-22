@@ -502,9 +502,25 @@ html[data-theme="dark"] .toast { background: var(--teal); color: var(--teal-ink)
 body { padding-bottom: calc(86px + env(safe-area-inset-bottom)); }
 
 .easybar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
-.easybar .btn[aria-pressed="true"], [data-large-toggle][aria-pressed="true"] {
+.easybar .btn[aria-pressed="true"], .size-menu .btn[aria-pressed="true"], [data-large-toggle][aria-pressed="true"] {
   background: var(--teal); border-color: var(--teal); color: var(--teal-ink); font-weight: 400;
 }
+/* v4d: 글씨 크기 3단계 세그먼트 (큰 글씨 · 중간 글씨 · 작은 글씨) — 선택 항목은 청록 강조 */
+.size-seg {
+  display: inline-flex; align-items: stretch; gap: 2px; padding: 3px; max-width: 100%;
+  border-radius: 999px; border: 1px solid var(--line-2);
+  background: color-mix(in srgb, var(--paper-2) 55%, var(--card));
+}
+.size-seg .size-btn {
+  min-height: 36px; padding: 5px 12px; border-radius: 999px; border-color: transparent;
+  background: transparent; color: var(--ink-2); font-size: 12.5px; white-space: nowrap; line-height: 1.2;
+}
+.size-seg .size-btn[aria-pressed="true"] {
+  background: var(--teal); border-color: var(--teal); color: var(--teal-ink);
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--teal-ink) 22%, transparent);
+}
+.size-seg .size-btn:hover { border-color: var(--teal); }
+.size-menu { display: grid; gap: 4px; }
 
 /* 지역 대표 히어로 사진 */
 .region-head { position: relative; overflow: hidden; }
@@ -665,24 +681,24 @@ html[data-theme="dark"] .gwp-lbl b { background: var(--teal); color: var(--teal-
 .trust-emoji { font-size: 12px; line-height: 1; }
 
 /* 큰 글씨 모드 */
-html.large-text body { font-size: 17.5px; line-height: 1.7; }
-html.large-text .brand-name { font-size: 24px; }
-html.large-text .top-btn { font-size: 15px; }
-html.large-text .region-title { font-size: clamp(29px, 4.2vw, 40px); }
-html.large-text .region-kicker, html.large-text .region-tag { font-size: 15px; }
-html.large-text .pcard-name { font-size: 19.5px; }
-html.large-text .pcard-sum { font-size: 14.5px; -webkit-line-clamp: 4; min-height: 0; }
-html.large-text .pcard-meta, html.large-text .pcard-facts, html.large-text .pcard-parking { font-size: 13.5px; }
-html.large-text .pcard-actions .btn { font-size: 13.5px; min-height: 42px; }
-html.large-text .chip, html.large-text .gwp-chip, html.large-text .opt-chip { font-size: 14px; min-height: 42px; padding: 7px 13px; }
-html.large-text .btn.sm { font-size: 13.5px; min-height: 42px; }
-html.large-text .badge { font-size: 12.5px; }
-html.large-text .dir-link { font-size: 12.5px; min-height: 38px; }
-html.large-text .tabbar button { font-size: 12px; }
-html.large-text .ctile { font-size: 13px; min-height: 86px; }
-html.large-text .top6-card .nm { font-size: 15px; }
-html.large-text .gwp-lbl, html.large-text .gwp-sel, html.large-text .gwp-time, html.large-text .itin-mode button { font-size: 14px; }
-html.large-text .verify-list li, html.large-text .muted.small { font-size: 13px; }
+html[data-text-size="big"] body { font-size: 17.5px; line-height: 1.7; }
+html[data-text-size="big"] .brand-name { font-size: 24px; }
+html[data-text-size="big"] .top-btn { font-size: 15px; }
+html[data-text-size="big"] .region-title { font-size: clamp(29px, 4.2vw, 40px); }
+html[data-text-size="big"] .region-kicker, html[data-text-size="big"] .region-tag { font-size: 15px; }
+html[data-text-size="big"] .pcard-name { font-size: 19.5px; }
+html[data-text-size="big"] .pcard-sum { font-size: 14.5px; -webkit-line-clamp: 4; min-height: 0; }
+html[data-text-size="big"] .pcard-meta, html[data-text-size="big"] .pcard-facts, html[data-text-size="big"] .pcard-parking { font-size: 13.5px; }
+html[data-text-size="big"] .pcard-actions .btn { font-size: 13.5px; min-height: 42px; }
+html[data-text-size="big"] .chip, html[data-text-size="big"] .gwp-chip, html[data-text-size="big"] .opt-chip { font-size: 14px; min-height: 42px; padding: 7px 13px; }
+html[data-text-size="big"] .btn.sm { font-size: 13.5px; min-height: 42px; }
+html[data-text-size="big"] .badge { font-size: 12.5px; }
+html[data-text-size="big"] .dir-link { font-size: 12.5px; min-height: 38px; }
+html[data-text-size="big"] .tabbar button { font-size: 12px; }
+html[data-text-size="big"] .ctile { font-size: 13px; min-height: 86px; }
+html[data-text-size="big"] .top6-card .nm { font-size: 15px; }
+html[data-text-size="big"] .gwp-lbl, html[data-text-size="big"] .gwp-sel, html[data-text-size="big"] .gwp-time, html[data-text-size="big"] .itin-mode button { font-size: 14px; }
+html[data-text-size="big"] .verify-list li, html[data-text-size="big"] .muted.small { font-size: 13px; }
 
 @media (max-width: 380px) {
   .brand-name { font-size: 19px; }
@@ -742,14 +758,14 @@ html[data-theme="dark"] .area-nh-t { color: #F7E7BF; }
 .area-chip .area-chip-t { display: inline-flex; align-items: center; pointer-events: none; line-height: 1.2; }
 .area-chip .area-chip-n { font-family: var(--num); font-size: 12.5px; line-height: 1; opacity: .62; pointer-events: none; }
 .area-chip[aria-pressed="true"] .area-chip-n { opacity: .85; }
-html.large-text .area-chip { font-size: 14.5px; min-height: 46px; padding: 8px 14px; }
-html.large-text .area-chip .area-chip-n { font-size: 13.5px; }
+html[data-text-size="big"] .area-chip { font-size: 14.5px; min-height: 46px; padding: 8px 14px; }
+html[data-text-size="big"] .area-chip .area-chip-n { font-size: 13.5px; }
 @media (max-width: 420px) {
   .area-naming { margin-top: 8px; padding: 6px 8px 3px; border-radius: 14px; }
   .area-nh { display: none; }
   .area-nb { padding: 2px 2px 4px; }
   .area-chip { padding: 7px 11px; font-size: 12.5px; }
-  html.large-text .area-chip { font-size: 13.5px; padding: 7px 12px; }
+  html[data-text-size="big"] .area-chip { font-size: 13.5px; padding: 7px 12px; }
 }
 
 /* ② 히어로 사진 캡션 (장소명 · 별칭) */
@@ -791,9 +807,9 @@ html.large-text .area-chip .area-chip-n { font-size: 13.5px; }
 .dhc-tab[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--teal-ink); font-weight: 400; }
 .dhc-tab .n { font-family: var(--num); font-size: 12.5px; opacity: .68; }
 .dhc-tab[aria-pressed="true"] .n { opacity: .85; }
-html.large-text .dhc-name { font-size: 23px; }
-html.large-text .dhc-note, html.large-text .dhc-eta-tx { font-size: 14.5px; }
-html.large-text .dhc-tab { font-size: 14px; min-height: 42px; }
+html[data-text-size="big"] .dhc-name { font-size: 23px; }
+html[data-text-size="big"] .dhc-note, html[data-text-size="big"] .dhc-eta-tx { font-size: 14.5px; }
+html[data-text-size="big"] .dhc-tab { font-size: 14px; min-height: 42px; }
 @media (max-width: 420px) {
   .dhc { padding: 10px 10px 9px; }
   .dhc-name { font-size: 18px; }
@@ -843,7 +859,7 @@ html[data-theme="dark"] .hub-pin .hub-dot { fill: #14211B; stroke: var(--gold); 
 .dhc-eta-note { margin: 3px 0 0; font-size: 11.5px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
 .map-eta-note { margin: 0; padding: 0 12px 9px; font-size: 11.5px; line-height: 1.45; color: var(--muted); background: color-mix(in srgb, var(--sea) 24%, var(--card)); overflow-wrap: anywhere; }
 .itin-note { margin: 6px 0 2px; font-size: 11.5px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
-html.large-text .dhc-eta-note, html.large-text .itin-note, html.large-text .map-eta-note { font-size: 13.5px; }
+html[data-text-size="big"] .dhc-eta-note, html[data-text-size="big"] .itin-note, html[data-text-size="big"] .map-eta-note { font-size: 13.5px; }
 
 
 /* ═══════════════════════════════════════════════════════════
@@ -851,22 +867,23 @@ html.large-text .dhc-eta-note, html.large-text .itin-note, html.large-text .map-
    ═══════════════════════════════════════════════════════════ */
 /* 큰 글씨 버튼: 큰 글씨(기본)일 때 눌러서 작게, 작을 때 눌러서 크게 — 상태는 aria-pressed로 */
 #easybarHint { line-height: 1.45; }
-html.large-text #easybarHint { font-size: 13px; }
-html:not(.large-text) #easybarHint { font-size: 12.5px; }
+html[data-text-size="big"] #easybarHint { font-size: 13px; }
+html[data-text-size="mid"] #easybarHint { font-size: 12.75px; }
+html[data-text-size="small"] #easybarHint { font-size: 12.5px; }
 
 /* v4c 큰 글씨 모드에서 빠른 시작 버튼·섹션 헤더·탭바 크기 */
-html.large-text .qs-btn { font-size: 15px; min-height: 56px; padding: 10px 10px; gap: 6px; }
-html.large-text .qs-btn span { font-size: 19px; }
-html.large-text .top6-head h2, html.large-text .list-head h2 { font-size: 25px; }
-html.large-text .top6-head .muted.small, html.large-text .list-head .muted.small { font-size: 14px; }
-html.large-text .hero-title { line-height: 1.28; }
-html.large-text .scard-name { font-size: 20px; }
-html.large-text .card-h { font-size: 18px; }
+html[data-text-size="big"] .qs-btn { font-size: 15px; min-height: 56px; padding: 10px 10px; gap: 6px; }
+html[data-text-size="big"] .qs-btn span { font-size: 19px; }
+html[data-text-size="big"] .top6-head h2, html[data-text-size="big"] .list-head h2 { font-size: 25px; }
+html[data-text-size="big"] .top6-head .muted.small, html[data-text-size="big"] .list-head .muted.small { font-size: 14px; }
+html[data-text-size="big"] .hero-title { line-height: 1.28; }
+html[data-text-size="big"] .scard-name { font-size: 20px; }
+html[data-text-size="big"] .card-h { font-size: 18px; }
 @media (max-width: 420px) {
-  html.large-text .qs-btn { font-size: 14.5px; padding: 9px 8px; gap: 5px; }
-  html.large-text .qs-btn span { font-size: 18px; }
+  html[data-text-size="big"] .qs-btn { font-size: 14.5px; padding: 9px 8px; gap: 5px; }
+  html[data-text-size="big"] .qs-btn span { font-size: 18px; }
   /* 360px에서 일본어 라벨이 단어 중간(おまか/せ…)에서 끊기지 않도록 한 단계 작게 */
-  html[lang="ja"] .qs-btn, html.large-text[lang="ja"] .qs-btn { font-size: 13px; }
+  html[lang="ja"] .qs-btn, html[data-text-size="big"][lang="ja"] .qs-btn { font-size: 13px; }
   /* Jua가 없는 JA/ZH 브랜드명은 좁은 화면에서 살짝 줄여 잘림 없이 */
   html:not([lang="ko"]) .brand-name { font-size: 19px; }
 }
@@ -879,3 +896,59 @@ html.large-text .card-h { font-size: 18px; }
 
 /* Jua가 없는 글자(한자·가나·특수문자)는 폴백이 자연스럽게 이어받도록 */
 body, button, input, select, textarea { font-synthesis-weight: none; }
+
+/* ═══════════════════════════════════════════════════════════
+   전국도착 v4d — 글씨 크기 3단계 (큰 글씨 = 위 big 값 유지 · 중간 글씨 = big과 기본의 중간값 · 작은 글씨 = 기본)
+   ═══════════════════════════════════════════════════════════ */
+html[data-text-size="mid"] body { font-size: 16.25px; line-height: 1.65; }
+html[data-text-size="mid"] .brand-name { font-size: 23px; }
+html[data-text-size="mid"] .top-btn { font-size: 14px; }
+html[data-text-size="mid"] .region-title { font-size: clamp(27px, 3.9vw, 37px); }
+html[data-text-size="mid"] .region-kicker, html[data-text-size="mid"] .region-tag { font-size: 14px; }
+html[data-text-size="mid"] .pcard-name { font-size: 17.75px; }
+html[data-text-size="mid"] .pcard-sum { font-size: 13.5px; -webkit-line-clamp: 4; min-height: 0; }
+html[data-text-size="mid"] .pcard-meta, html[data-text-size="mid"] .pcard-facts, html[data-text-size="mid"] .pcard-parking { font-size: 12.5px; }
+html[data-text-size="mid"] .pcard-actions .btn { font-size: 12.75px; min-height: 39px; }
+html[data-text-size="mid"] .chip, html[data-text-size="mid"] .gwp-chip, html[data-text-size="mid"] .opt-chip { font-size: 13px; min-height: 38px; padding: 6.5px 12px; }
+html[data-text-size="mid"] .btn.sm { font-size: 13px; min-height: 39px; }
+html[data-text-size="mid"] .badge { font-size: 11.75px; }
+html[data-text-size="mid"] .dir-link { font-size: 11.75px; min-height: 35px; }
+html[data-text-size="mid"] .tabbar button { font-size: 11.5px; }
+html[data-text-size="mid"] .ctile { font-size: 12.25px; min-height: 81px; }
+html[data-text-size="mid"] .top6-card .nm { font-size: 14.25px; }
+html[data-text-size="mid"] .gwp-lbl, html[data-text-size="mid"] .gwp-sel, html[data-text-size="mid"] .gwp-time, html[data-text-size="mid"] .itin-mode button { font-size: 13.25px; }
+html[data-text-size="mid"] .verify-list li, html[data-text-size="mid"] .muted.small { font-size: 12.25px; }
+html[data-text-size="mid"] .area-chip { font-size: 13.75px; min-height: 44px; padding: 7.5px 13px; }
+html[data-text-size="mid"] .area-chip .area-chip-n { font-size: 13px; }
+html[data-text-size="mid"] .dhc-name { font-size: 21.5px; }
+@media (max-width: 420px) {
+  html[data-text-size="mid"] .area-chip { font-size: 13px; padding: 7px 11.5px; }
+}
+html[data-text-size="mid"] .dhc-note, html[data-text-size="mid"] .dhc-eta-tx { font-size: 13.75px; }
+html[data-text-size="mid"] .dhc-tab { font-size: 13.25px; min-height: 39px; }
+html[data-text-size="mid"] .dhc-eta-note, html[data-text-size="mid"] .itin-note, html[data-text-size="mid"] .map-eta-note { font-size: 12.5px; }
+html[data-text-size="mid"] .qs-btn { font-size: 14.25px; min-height: 54px; padding: 9.5px 9px; gap: 5.5px; }
+html[data-text-size="mid"] .qs-btn span { font-size: 18.5px; }
+html[data-text-size="mid"] .top6-head h2, html[data-text-size="mid"] .list-head h2 { font-size: 23.5px; }
+html[data-text-size="mid"] .top6-head .muted.small, html[data-text-size="mid"] .list-head .muted.small { font-size: 13.25px; }
+html[data-text-size="mid"] .hero-title { line-height: 1.26; }
+html[data-text-size="mid"] .scard-name { font-size: 19px; }
+html[data-text-size="mid"] .card-h { font-size: 17px; }
+@media (max-width: 420px) {
+  html[data-text-size="mid"] .qs-btn { font-size: 14px; padding: 9px 8px; gap: 5px; }
+  html[data-text-size="mid"] .qs-btn span { font-size: 18.25px; }
+  html[data-text-size="mid"][lang="ja"] .qs-btn { font-size: 13.25px; }
+  /* Jua가 없는 JA/ZH 브랜드명은 좁은 화면에서 살짝 줄여 잘림 없이 (big과 같은 기준) */
+  html:not([lang="ko"])[data-text-size="mid"] .brand-name { font-size: 19px; }
+}
+
+/* v4d: 글씨 크기 세그먼트 버튼 — 각 단계에서 한 줄 유지(360px 포함), 크기는 그 단계의 .btn.sm 기준과 동일 */
+html[data-text-size="big"] .size-seg .size-btn { font-size: 13.5px; min-height: 42px; padding: 6px 12px; }
+html[data-text-size="mid"] .size-seg .size-btn { font-size: 13px; min-height: 39px; padding: 5px 12px; }
+html[data-text-size="small"] .size-seg .size-btn { font-size: 12.5px; min-height: 36px; padding: 5px 12px; }
+@media (max-width: 380px) {
+  .size-seg { gap: 1px; padding: 2px; }
+  html[data-text-size="big"] .size-seg .size-btn { font-size: 13px; padding: 6px 9px; }
+  html[data-text-size="mid"] .size-seg .size-btn { font-size: 12.5px; padding: 5px 9px; }
+  html[data-text-size="small"] .size-seg .size-btn { font-size: 12px; padding: 5px 9px; }
+}

@@ -1,4 +1,4 @@
-# 전국도착 (Jeonguk Dochak) — 대한민국 17개 시·도 통합 여행 허브 v4c
+# 전국도착 (Jeonguk Dochak) — 대한민국 17개 시·도 통합 여행 허브 v4d
 
 **대한민국 17개 시·도 여행을 한곳에서** — `강원도착` 수준으로 풀 상세화한 2.0 버전(v2)을 v3·v4로 다듬고, **v4b에서 전국 17개 시·도 데이터 로딩 안정성을 대수술**했습니다. 17개 시·도·**182개 시·군·구 전부에 '겉바속초' 감성 말장난 별칭**을 붙이고, 지역 첫 화면의 시·군 네이밍 칩 바 · 랜덤 히어로 실사진 · TOP 6 카드 레이아웃 수정 · 9개 시·도 Google Maps 실정보 보강을 반영했습니다. 17개 시·도 **2,088곳**을 시·도별 JSON으로 비동기 로딩합니다.
 
@@ -7,6 +7,18 @@
 - 브랜드: 전국도착 · Jeonguk Dochak · 全国到着 · 全国到达
 - 다국어: 한국어 / English / 日本語 / 中文 (EN·日·中 전환 시 한글 잔여 0건)
 - 디자인: 소나무·한지·금빛·청록(#00C4B4) 토큰, 다크/라이트, 모바일·PC 반응형 · **전체 타이포 주아체(Jua) 통일**(v4c)
+
+## v4d 주요 변경 — 글씨 크기 3단계 (큰 글씨 · 중간 글씨 · 작은 글씨)
+
+- **3단계 크기**: `html[data-text-size="big"|"mid"|"small"]`(+ 클래스 `large-text` / `text-mid` / `text-small`). **큰 글씨(기본)**는 v4c의 큰 글씨 수치 그대로(본문 17.5px·카드명 19.5px·TOP6 h2 25px·빠른 시작 버튼 15px/56px), **중간 글씨**는 큰 글씨와 기본의 중간값(본문 16.25px·카드명 17.75px·TOP6 h2 23.5px·빠른 시작 버튼 14.25px/54px), **작은 글씨**는 원래 기본 크기(본문 15px·카드명 16px·TOP6 h2 22px)입니다. v4c의 큰 글씨 규칙은 `html[data-text-size="big"]`로 유지하고 중간 글씨 규칙을 따로 추가했습니다.
+- **easybar 세그먼트**: 단일 토글 버튼을 `큰 글씨` · `중간 글씨` · `작은 글씨` 3버튼 세그먼트(`#textSizeSeg` / `.size-btn[data-size-pick]`)로 바꾸고 현재 선택은 `aria-pressed="true"` + 청록 `#00C4B4` 강조로 표시합니다. 360px에서도 한 줄에 유지되도록 단계별 폰트(13.5/13/12.5px)와 좁은 화면 패딩을 조정했고, 안내문은 `지금은 큰/중간/작은 글씨 — 🔍 를 누르면 …`입니다.
+- **헤더 🔍(`#largeBtn`)**: 누를 때마다 큰 → 중간 → 작은 → 큰 순환. `aria-label`/`title`은 현재 상태와 다음 단계를 표시(`글씨 크기: 중간 글씨 — 누르면 작은 글씨`)하고 `aria-pressed`는 큰·중간일 때 true입니다.
+- **☰ 메뉴**: `🔍 큰 글씨` · `중간 글씨` · `작은 글씨` 3개 항목(`data-menu="size:big|mid|small"`)으로 현재 단계를 `aria-pressed`+청록으로 표시합니다.
+- **저장·호환**: 새 키 `jd.textSize.v1` = `"big"` | `"mid"` | `"small"`, 저장값이 없으면 기본 `big`. 기존 `jd.large.v1`(true→big, false/0→small)에서 자동으로 이전되고, 호환을 위해 `jd.large.v1`도 함께 동기화합니다. `#jd-large-boot` 인라인 스크립트가 첫 페인트 전에 `data-text-size`와 클래스를 붙여 깜빡임이 없습니다.
+- **토스트**: `큰 글씨로 바꿨어요` / `중간 글씨로 바꿨어요` / `작은 글씨로 바꿨어요`. i18n 18개 키(`sizeBig/Mid/Small`·`size* Aria`·`menuSize*`·`easybarHint*`·`sizeToast*`·`headerSize*`)를 ko/en/ja/zh 4개 언어로 추가(EN/JA/ZH 한글 0).
+- **타이포**: Jua 유지. 세 단계 모두 버튼·칩·제목의 줄바꿈과 넘침 0을 검증했습니다.
+- **버전**: 서비스워커 캐시 `jeonguk-dochak-v4d`(CORE `assets/app.css?v=4d`·`assets/app.js?v=4d`), `index.html` 자산 링크 `?v=4d`, 푸터·메타 `전국도착 v4d`.
+- **검증**: `work_jeonguk/verify_v4d.py` — 로컬·라이브 4뷰포트(`390-dark`, `360-dark`, `390-light`, `1440-dark`), v4 471 + v4b 47~48 + v4d 57 체크, 0 실패.
 
 ## v4c 주요 변경 — 큰 글씨 기본 모드 · 작은 글씨 변환 버튼 · Jua 타이포 통일
 
@@ -74,21 +86,21 @@
 - **7대 검증 스트립**: 공식·공개 출처 / 실좌표 / 영업시간 / 주차 / 요금 / 실사진 / 한·영·일·중 번역
 - **하단 5탭 바**: 홈 · 지도 · 맞춤 일정 · 내 여행 · 메뉴 (모바일 고정, 데스크톱 중앙 플로팅)
 - **내 여행**: 저장된 동선(시도별) · 최근 일정 · 내가 남긴 제보
-- **메뉴 시트**: 다크/라이트 · 🔍 작은 글씨로 보기/큰 글씨로 보기(상태에 따라) · 언어 · 바로가기 · 입점 · 제보 · 관리자 잠금
-- **큰 글씨 모드(v4c: 기본 켜짐)**: `#largeBtn`/`[data-large-toggle]`/메뉴 `data-menu="large"` → `html.large-text`(키보드·시니어 접근성), `jd.large.v1` 저장. 저장값이 없으면 큰 글씨, 명시적으로 작게 저장한 경우에만 작게
+- **메뉴 시트**: 다크/라이트 · 글씨 크기 3단계(큰 글씨 · 중간 글씨 · 작은 글씨) · 언어 · 바로가기 · 입점 · 제보 · 관리자 잠금
+- **글씨 크기 3단계(v4d: 기본 큰 글씨)**: easybar 세그먼트 `[data-size-pick="big|mid|small"]` · 헤더 `#largeBtn`(누를 때마다 큰→중간→작은→큰 순환) · 메뉴 `data-menu="size:big|mid|small"` → `html[data-text-size="big|mid|small"]`(+`large-text`/`text-mid`/`text-small`), `jd.textSize.v1` 저장(기존 `jd.large.v1` 호환). 저장값이 없으면 큰 글씨
 - **뒤로가기(popstate)**: 어떤 모달이든 열려 있으면 뒤로가기로 닫힘(페이지 이탈 아님)
 - **정보 수정·폐업 제보**: `#inquiryModal` · `jd.inquiry.v1` 저장 · 접수번호 `JK-I-YYYYMMDD-NNNN`
 - **운영**: 여행 경비 계산기·엔빵 · 신뢰도 3단계 범례 · 관리자 잠금(비번 828852) · 업체 입점·제휴 신청 · 서비스워커 `jeonguk-dochak-v3`
 
-## 검증 (v4c 기준)
+## 검증 (v4d 기준)
 
-`work_jeonguk/verify_v4c.py` — 로컬/라이브 4뷰포트(`390-dark`, `360-dark`, `390-light`, `1440-dark`) 자동 검증. `verify_v4.py` 471 + `verify_v4b.py` 47~48 + v4c 42 체크.
+`work_jeonguk/verify_v4d.py` — 로컬/라이브 4뷰포트(`390-dark`, `360-dark`, `390-light`, `1440-dark`) 자동 검증. `verify_v4.py` 471 + `verify_v4b.py` 47~48 + v4d 57 체크.
 
-- 데이터(로컬): v4 26 + v4b 7 + v4c 16 체크 — sw 캐시 `jeonguk-dochak-v4c`·버전 쿼리, Jua 로딩 1개뿐, 폰트 변수 전부 Jua, faux bold 0, keep-all/auto-phrase/balance/페이드/중립 스크롤바, 기본 큰 글씨 로직·동적 라벨·토스트·새 번역 키 4개 언어
-- 화면(v4c): 새 프로필 큰 글씨 기본(`html.large-text`·`작은 글씨로 보기`) → 클릭 시 작게·`큰 글씨로 보기`·`jd.large.v1=false` 저장·토스트 → 새로고침 유지 → `#largeBtn`으로 다시 크게 → 저장값 `0`도 작게 유지, 강원·서울 화면 정상, EN/JA/ZH 한글 0·라벨 번역·토글 토스트 번역, 버튼 라벨 줄바꿈이 단어/구절 경계(ko/en은 공백, ja/zh는 고아 줄 없음), 섹션 헤더 수치 일관, Jua 로딩(`document.fonts.check('16px Jua')`), 콘솔 오류 0, 가로 넘침 0
-- HTTP(로컬·라이브): 17개 시·도 JSON 전수 HTTP 200 & JSON 파싱, SW `jeonguk-dochak-v4c` 캐시·8초 타임아웃→캐시→503
-- 스크린샷: `work_jeonguk/verify_v4c_shots/` (`v4c_hub_fresh_large_*`, `v4c_hub_small_*`, `v4c_gangwon_large_*`, `v4c_gangwon_top6_*`, `v4c_gangwon_small_*`, `v4c_gangwon_{en,ja,zh}_*`, `v4c_seoul_large_*`, `v4c_hub_en_*`)
-- 리포트: `work_jeonguk/v4c_report_local.json`, `v4c_report_live.json`
+- 데이터(로컬): v4 26 + v4b 7 + v4d 22 체크 — sw 캐시 `jeonguk-dochak-v4d`·`?v=4d`·부팅 인라인 스크립트(`jd.textSize.v1`·`jd.large.v1` 호환·`data-text-size`·클래스), easybar 3버튼 세그먼트·헤더 `#largeBtn` 순환 라벨·메뉴 3단계, big 값 유지·mid 중간값 규칙·small 기본, 세그먼트 CSS, `STATE.textSize` 마이그레이션·`applyTextSize`·`toggleLarge` 순환, 새 번역 키 18개 4개 언어, footMeta v4d
+- 화면(v4d): 새 프로필 큰 글씨 기본(`data-text-size="big"`·`html.large-text`, '큰 글씨' aria-pressed·청록) → '중간 글씨' 클릭(본문 16.25px·`text-mid`·`jd.textSize.v1="mid"`·토스트) → 새로고침 유지 → '작은 글씨' 클릭(본문 15px·`text-small`·토스트) → 새로고침 유지 → 헤더 🔍 3연타 순환(작은→큰→중간→작은) → 메뉴 3단계 선택·청록 강조 → 기존 `jd.large.v1` true/false/0 마이그레이션·새 키 우선 → app.js 없이 부팅 스크립트만으로 첫 페인트 전 3단계 반영 → 강원·서울 화면에서 세 단계 크기 순서(본문 17.5/16.25/15px, 카드명 19.5/17.75/16px, TOP6 h2 25/23.5/22px)·버튼 라벨 줄바꿈(단어/구절 경계)·섹션 헤더 수치 일관·칩 바 페이드·넘침 0 → EN/JA/ZH 중간 글씨 기준 한글 0·라벨·토스트 번역 → 허브 EN/JA/ZH 세그먼트·힌트·헤더 라벨 한글 0, 콘솔 오류 0, 가로 넘침 0
+- HTTP(로컬·라이브): 17개 시·도 JSON 전수 HTTP 200 & JSON 파싱, SW `jeonguk-dochak-v4d` 캐시·8초 타임아웃→캐시→503
+- 스크린샷: `work_jeonguk/verify_v4d_shots/` (`v4d_hub_big_*`, `v4d_hub_mid_*`, `v4d_hub_small_*`, `v4d_menu_small_*`, `v4d_gangwon_{big,mid,small}_*`, `v4d_gangwon_top6_mid_*`, `v4d_gangwon_{en,ja,zh}_mid_*`, `v4d_seoul_mid_*`, `v4d_hub_{en,ja,zh}_big_*`)
+- 리포트: `work_jeonguk/v4d_report_local.json`, `v4d_report_live.json`
 
 ## 검증 (v4b 기준)
 
