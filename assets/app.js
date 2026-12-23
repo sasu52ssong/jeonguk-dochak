@@ -124,8 +124,13 @@
     itinNoteWalk: ['🚶 도보 기준 추정 — 실제 경로·시간은 길찾기 앱에서 실시간 확인을 권장해요.', '🚶 Walking estimate — check the actual route and time in a maps app.', '🚶 徒歩基準の推定 — 実際の経路・時間は地図アプリで最新情報をご確認ください。', '🚶 步行估算 — 实际路线与时间请在地图应用中实时确认。'],
     resultUnit: ['곳', 'places', 'か所', '处'],
     listTitle: ['장소 목록', 'Places', 'スポット一覧', '地点列表'],
-    mapCaption: ['캐릭터 핀을 누르면 그 동네 장소가 열려요 · 끌어서 이동 · ＋/－ 확대', 'Tap a character pin to open its places · drag to pan · +/− to zoom', 'キャラクターピンを押すとその地域の場所が開きます・ドラッグで移動・＋/－で拡大', '点击角色标记打开该地区地点 · 拖动平移 · ＋/－缩放'],
-    mapCaptionPlaces: ['장소 핀을 누르면 상세가 열려요 · 끌어서 이동 · ＋/－ 확대', 'Tap a place pin to open details · drag to pan · +/− to zoom', '場所ピンを押すと詳細が開きます・ドラッグで移動・＋/－で拡大', '点击地点标记打开详情 · 拖动平移 · ＋/－缩放'],
+    mapCaption: ['핀을 누르면 동네 장소 열림 · 스크롤은 그대로 · 확대·이동 버튼으로 지도 조절', 'Tap a pin to open its places · scrolling stays on the page · use zoom and pan buttons to move the map', 'ピンを押すと地域の場所が開きます・スクロールはそのまま・拡大・移動ボタンで地図を操作', '点击标记打开该地区地点 · 滚动不受影响 · 用放大与移动按钮调整地图'],
+    mapCaptionPlaces: ['장소 핀을 누르면 상세가 열려요 · 스크롤은 그대로 · 확대·이동 버튼으로 지도 조절', 'Tap a place pin to open details · scrolling stays on the page · use zoom and pan buttons to move the map', '場所ピンを押すと詳細が開きます・スクロールはそのまま・拡大・移動ボタンで地図を操作', '点击地点标记打开详情 · 滚动不受影响 · 用放大与移动按钮调整地图'],
+    mapPanBtn: ['이동', 'Pan', '移動', '移动'],
+    mapPanAriaOff: ['지도 끌기 잠김 — 눌러서 한 손가락 이동 켜기', 'Map drag locked — tap to pan with one finger', '地図ドラッグ ロック中 — 押すと指1本の移動をオン', '地图拖动已锁定 — 点击开启单指移动'],
+    mapPanAriaOn: ['지도 끌기 켜짐 — 눌러서 스크롤 우선으로 되돌리기', 'Map drag on — tap to return to scroll-first', '地図ドラッグ オン — 押すとスクロール優先に戻す', '地图拖动已开启 — 点击恢复滚动优先'],
+    mapPanToastOn: ['✋ 지도 이동 켜짐 — 한 손가락으로 지도를 끌어요', '✋ Map drag on — drag the map with one finger', '✋ 地図ドラッグ オン — 指1本で地図を動かせます', '✋ 地图拖动已开启 — 单指拖动地图'],
+    mapPanToastOff: ['🔒 지도 이동 잠김 — 화면 스크롤이 그대로 돼요', '🔒 Map drag locked — page scrolling works as usual', '🔒 地図ドラッグ ロック — 画面スクロールはそのまま', '🔒 地图拖动已锁定 — 页面滚动不受影响'],
     mapCaptionRoute: ['핀을 순서대로 누르면 동선이 그려집니다 · 마지막 핀을 다시 누르면 빠져요', 'Tap pins in order to draw the route · tap the last pin again to remove', 'ピンを順番に押すとルートが描かれます・最後のピンをもう一度押すと外れます', '依次点击标记即可绘制路线 · 再点最后一个标记可移除'],
     mapAria: ['지역 지도', 'Region map', '地域地図', '地区地图'],
     routeTitle: ['내 동선', 'My route', 'マイコース', '我的路线'],
@@ -423,7 +428,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v4f · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4f · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4f・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4f · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 2026.12'],
+    footMeta: ['전국도착 v4g · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4g · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4g・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4g · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 2026.12'],
     /* ── v4e: 강원도착 v47처럼 맞춘 첫 화면·지도·동선·상태 스트립·글씨 크기 ── */
     stepSearch: ['통합 검색 & 여행 시작', 'Integrated search & trip start', '統合検索＆旅のスタート', '综合搜索 & 开始旅行'],
     hubSearchPh: ['시·도·지역·별칭 검색', 'Search regions · cities · nicknames', '市・道・地域・ニックネーム検索', '搜索市·道·地区·昵称'],
@@ -532,7 +537,7 @@
     itin: { days: 1, theme: 'all', who: 'any' }, itinMode: 'simple',
     itinDetail: { origin: 'all', weather: 'clear', span: '1', themes: ['any'], transport: 'car', people: '2', budget: 'normal', startTime: '09:00', ages: ['kid'] },
     itinIds: [], itinData: null,
-    map: { W: 0, H: 0, proj: null, s: 1, x: 0, y: 0, pins: 0, fitKey: null, hubPins: 0 },
+    map: { W: 0, H: 0, proj: null, s: 1, x: 0, y: 0, pins: 0, fitKey: null, hubPins: 0, panUnlocked: false },
     routeDraw: false, hub: { q: '' },
     detailId: null, adminOpen: false,
     // v4e: 글씨 크기 3단계 — 기본 'mid'(1.07배) · 'big'(1.15배) · 'small'(1.0배). 강원도착 v47과 같은 기본값·배율.
@@ -553,7 +558,8 @@
     routeLen: 0, itinLen: 0, mapPins: 0, initialBytes: 0, errors: [],
     largeText: STATE.large, textSize: STATE.textSize, textScale: 1, itinMode: STATE.itinMode, pet: false, distKm: 0, tab: 'home', modal: null,
     retries: 0, loadError: null, regionCacheIds: [], prefetched: [],
-    routeDraw: false, mapMode: 'overview', mapPinLayout: [], mapLabelsShown: 0, mapPinOverlaps: 0, charCount: 0
+    routeDraw: false, mapMode: 'overview', mapPinLayout: [], mapLabelsShown: 0, mapPinOverlaps: 0, charCount: 0,
+    mapScale: 1, mapPanUnlocked: false, mapFreePan: false
   };
   window.__JD_T = T;
 
@@ -940,6 +946,7 @@
     STATE.region = null;
     STATE.routeDraw = false;
     STATE.map.fitKey = null;
+    STATE.map.panUnlocked = false;
     window.__JD_STATE.retries = 0;
     window.__JD_STATE.loadError = null;
     setUrl({ sido: id, place: placeId || null });
@@ -987,7 +994,7 @@
       STATE.routeData = null;
       var qs = new URLSearchParams(location.search).get('q');
       if (!qs) { var qi = $('#searchInput'); if (qi) qi.value = ''; }
-      STATE.map.fitKey = null; STATE.map.s = 1; STATE.map.x = 0; STATE.map.y = 0;
+      STATE.map.fitKey = null; STATE.map.s = 1; STATE.map.x = 0; STATE.map.y = 0; STATE.map.panUnlocked = false;
       $('#regionLoading').hidden = true;
       $('#regionBody').hidden = false;
       renderRegion();
@@ -1018,7 +1025,7 @@
     STATE.regionSeq++;
     STATE.loading = false; STATE.loadingRetry = 0;
     STATE.regionId = null; STATE.region = null; STATE.heroId = null;
-    STATE.routeDraw = false; STATE.map.fitKey = null; STATE.map.s = 1; STATE.map.x = 0; STATE.map.y = 0;
+    STATE.routeDraw = false; STATE.map.fitKey = null; STATE.map.s = 1; STATE.map.x = 0; STATE.map.y = 0; STATE.map.panUnlocked = false;
     STATE.hub.q = ''; var _hs = $('#hubSearchInput'); if (_hs) _hs.value = ''; var _hc = $('#hubSearchClear'); if (_hc) _hc.hidden = true;
     STATE.dhc = { open: false, district: null, eta: null, seq: 0, tabs: null };
     var dhubCard2 = $('#districtHubCard'); if (dhubCard2) dhubCard2.hidden = true;
@@ -1851,6 +1858,7 @@
     window.__JD_STATE.mapLabelsShown = $$('#mapLabels .pin-label').length;
     window.__JD_STATE.hubPinsShown = (mode === 'overview' && STATE.hubPins !== false) ? hubN : 0;
     window.__JD_MAP = { mode: mode, layout: layoutInfo, overlaps: overlapN, labelCount: window.__JD_STATE.mapLabelsShown };
+    paintMapPanUI();
   }
   function updatePinLayer() {
     var m = STATE.map, x = m.x, y = m.y, s = m.s;
@@ -1869,6 +1877,33 @@
     var g2 = $('#mapTop'); if (g2) g2.setAttribute('transform', tr);
     updatePinLayer();
   }
+  // v4g: 모바일 스크롤 우선 지도 — 기본(1배율·잠금)은 touch-action: pan-y 로 페이지 스크롤이 그대로 동작하고,
+  //      ✋ 이동 토글 또는 확대(scale>1.01) 시에만 touch-action: none 으로 한 손가락 이동을 허용한다.
+  function mapFreePan() {
+    return STATE.map.panUnlocked === true || STATE.map.s > 1.01;
+  }
+  function paintMapPanUI() {
+    var wrapEl = $('#mapWrap');
+    var free = mapFreePan();
+    if (wrapEl) {
+      wrapEl.classList.toggle('can-pan', free);
+      wrapEl.classList.toggle('pan-locked', !free);
+    }
+    var unlock = STATE.map.panUnlocked === true;
+    var btn = $('#mapPanToggle');
+    if (btn) {
+      btn.setAttribute('aria-pressed', String(unlock));
+      var lab = t(unlock ? 'mapPanAriaOn' : 'mapPanAriaOff');
+      btn.setAttribute('aria-label', lab); btn.title = lab;
+      var ic = $('#mapPanIcon'); if (ic) ic.textContent = unlock ? '✋' : '🔒';
+      var tx = $('#mapPanTx'); if (tx) tx.textContent = t('mapPanBtn');
+    }
+    if (window.__JD_STATE) {
+      window.__JD_STATE.mapScale = STATE.map.s;
+      window.__JD_STATE.mapPanUnlocked = unlock;
+      window.__JD_STATE.mapFreePan = free;
+    }
+  }
   function zoomMap(factor) {
     var m = STATE.map;
     var ns = Math.max(1, Math.min(8, m.s * factor));
@@ -1879,8 +1914,10 @@
     if (ns === 1) { m.x = 0; m.y = 0; }
     m.fitKey = m.fitKey; // 확대 상태 유지(리사이즈 전까지 자동 맞춤 반복 안 함)
     mapTransform();
+    paintMapPanUI();
   }
   function resetMapView() {
+    STATE.map.panUnlocked = false;
     var r = STATE.region, mode = mapMode();
     if (r && mode !== 'overview') {
       var proj = STATE.map.proj, W = STATE.map.W, H = STATE.map.H, fp = [];
@@ -1892,6 +1929,7 @@
       applyFit(fp, W, H);
     } else { STATE.map.s = 1; STATE.map.x = 0; STATE.map.y = 0; }
     mapTransform();
+    paintMapPanUI();
   }
   function renderRouteSvg(proj, W, H) {
     var route = STATE.route; if (!route || !route.length) return '';
@@ -2480,6 +2518,7 @@
     paintLargeLabels();
     paintStatus();
     paintRouteDrawUI();
+    paintMapPanUI();
     // 언어를 바꾸면 이전 언어로 떠 있던 토스트를 즉시 숨긴다 (EN/日/中 화면에 한글 토스트 잔존 방지)
     var tEl = $('#toast'); if (tEl) { tEl.hidden = true; clearTimeout(toastTimer); }
     $('#langBtn').setAttribute('aria-label', lang === 'ko' ? '언어 바꾸기 (한국어/English/日本語/中文)' : 'Change language (한국어/English/日本語/中文)');
@@ -2789,34 +2828,104 @@
       } else if (g.classList.contains('route-stop')) { selectPlace(id); }
       else if (g.classList.contains('itin-pin')) { openDetail(id); }
     });
+    // ── v4g: 모바일 스크롤 우선 지도 인터랙션 ──────────────────────────────
+    // 기본(1배율·잠금)은 한 손가락 세로 드래그가 페이지 스크롤 그대로 통과한다.
+    // ✋ 이동 토글 ON 또는 확대(scale>1.01)면 한 손가락 끌기로 지도를 움직이고, 두 손가락 핀치/이동은 항상 된다.
+    // PC 마우스 드래그는 기존처럼 언제나 동작하고, 휠은 Ctrl/Cmd 또는 이동 잠금 해제일 때만 확대한다.
     var drag = null;
+    var touchPts = {};
+    var pinch = null;
+    function touchIds() { var a = []; for (var k in touchPts) if (touchPts.hasOwnProperty(k)) a.push(k); return a; }
+    function touchList() { return touchIds().map(function (k) { return touchPts[k]; }); }
+    function beginPinch() {
+      var a = touchList(); if (a.length < 2) return;
+      var r = wrap.getBoundingClientRect();
+      var dx = a[1].x - a[0].x, dy = a[1].y - a[0].y;
+      pinch = { dist: Math.max(1, Math.sqrt(dx * dx + dy * dy)), mx: (a[0].x + a[1].x) / 2 - r.left, my: (a[0].y + a[1].y) / 2 - r.top, s: STATE.map.s, x: STATE.map.x, y: STATE.map.y };
+      drag = null; wrap.classList.remove('dragging');
+    }
+    function movePinch() {
+      if (!pinch) return;
+      var a = touchList(); if (a.length < 2) return;
+      var r = wrap.getBoundingClientRect();
+      var dx = a[1].x - a[0].x, dy = a[1].y - a[0].y;
+      var dist = Math.max(1, Math.sqrt(dx * dx + dy * dy));
+      var mx = (a[0].x + a[1].x) / 2 - r.left, my = (a[0].y + a[1].y) / 2 - r.top;
+      var m = STATE.map;
+      var ns = Math.max(1, Math.min(8, pinch.s * dist / pinch.dist));
+      var f = ns / pinch.s;
+      m.s = ns;
+      m.x = mx - (pinch.mx - pinch.x) * f;
+      m.y = my - (pinch.my - pinch.y) * f;
+      if (ns <= 1.001) { m.s = 1; m.x = 0; m.y = 0; }
+      mapTransform(); paintMapPanUI();
+    }
     wrap.addEventListener('pointerdown', function (e) {
+      var isTouch = e.pointerType === 'touch';
+      if (isTouch) {
+        touchPts[e.pointerId] = { x: e.clientX, y: e.clientY };
+        if (touchIds().length >= 2) { beginPinch(); return; }
+        if (!mapFreePan()) return; // 잠금(스크롤 우선): 한 손가락으로 지도를 끌지 않는다
+      }
       if (e.target.closest('.pin-g,.route-stop,.itin-pin,.map-btn,.hub-pin,.district-label-g,.place-label-g')) return;
       drag = { x: e.clientX, y: e.clientY, ox: STATE.map.x, oy: STATE.map.y, moved: false, id: e.pointerId };
       wrap.classList.add('dragging');
       try { wrap.setPointerCapture(e.pointerId); } catch (err) {}
     });
     wrap.addEventListener('pointermove', function (e) {
-      if (!drag) return;
+      if (e.pointerType === 'touch' && touchPts[e.pointerId]) {
+        touchPts[e.pointerId].x = e.clientX; touchPts[e.pointerId].y = e.clientY;
+        if (pinch) { movePinch(); return; }
+      }
+      if (!drag || e.pointerId !== drag.id) return;
+      if (e.pointerType === 'touch' && !mapFreePan()) return;
       var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
       if (Math.abs(dx) + Math.abs(dy) > 5) drag.moved = true;
       STATE.map.x = drag.ox + dx; STATE.map.y = drag.oy + dy; mapTransform();
     });
-    function endDrag() {
+    function endDrag(e) {
+      if (e && e.pointerType === 'touch' && touchPts[e.pointerId]) {
+        delete touchPts[e.pointerId];
+        if (pinch) {
+          var ids = touchIds();
+          if (ids.length >= 2) { beginPinch(); return; }
+          pinch = null;
+          if (ids.length === 1 && mapFreePan()) {
+            var rem = touchPts[ids[0]];
+            drag = { x: rem.x, y: rem.y, ox: STATE.map.x, oy: STATE.map.y, moved: false, id: Number(ids[0]) };
+            wrap.classList.add('dragging');
+            try { wrap.setPointerCapture(Number(ids[0])); } catch (err) {}
+          }
+          return;
+        }
+      }
       if (!drag) return;
+      if (e && e.pointerId !== undefined && e.pointerId !== drag.id) return;
       window.__jdDragged = drag.moved;
       drag = null; wrap.classList.remove('dragging');
       setTimeout(function () { window.__jdDragged = false; }, 60);
     }
     wrap.addEventListener('pointerup', endDrag);
     wrap.addEventListener('pointercancel', endDrag);
+    // 두 손가락 핀치 중에는 브라우저 스크롤이 끼어들지 않게 (잠금 상태에서도 핀치는 허용)
+    wrap.addEventListener('touchmove', function (e) {
+      if (e.touches && e.touches.length >= 2 && e.cancelable) e.preventDefault();
+    }, { passive: false });
     wrap.addEventListener('wheel', function (e) {
-      if (!e.ctrlKey && Math.abs(e.deltaY) < 4) return;
+      var zoomKey = e.ctrlKey || e.metaKey;
+      if (!zoomKey && !STATE.map.panUnlocked) return; // 기본: 휠은 페이지 스크롤 그대로
+      if (Math.abs(e.deltaY) < 4) return;
       e.preventDefault(); zoomMap(e.deltaY < 0 ? 1.18 : 0.85);
     }, { passive: false });
     $('#mapZoomIn').addEventListener('click', function () { zoomMap(1.35); });
     $('#mapZoomOut').addEventListener('click', function () { zoomMap(0.74); });
     $('#mapReset').addEventListener('click', resetMapView);
+    var panBtn = $('#mapPanToggle');
+    if (panBtn) panBtn.addEventListener('click', function () {
+      STATE.map.panUnlocked = !STATE.map.panUnlocked;
+      paintMapPanUI();
+      toast(t(STATE.map.panUnlocked ? 'mapPanToastOn' : 'mapPanToastOff'));
+    });
     window.addEventListener('resize', debounce(function () { if (STATE.region && $('#regionBody').hidden === false) renderMap(); }, 160));
     // 카드·모달 위임 클릭
     document.addEventListener('click', function (e) {
@@ -2909,6 +3018,7 @@
     var toTop = $('#toTop');
     window.addEventListener('scroll', function () { toTop.hidden = window.scrollY < 600; }, { passive: true });
     toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    paintMapPanUI();
     bindV2();
   }
 

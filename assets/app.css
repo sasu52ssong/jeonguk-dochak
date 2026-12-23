@@ -282,7 +282,7 @@ html[data-theme="dark"] .qbtn[aria-current="true"] { background: var(--teal); co
 .map-btn { width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--card); font-size: 16px; line-height: 1; display: grid; place-items: center; }
 .map-btn:hover { border-color: var(--teal); }
 .map-wrap {
-  position: relative; height: 440px; overflow: hidden; cursor: grab; touch-action: none;
+  position: relative; height: 440px; overflow: hidden; cursor: grab; touch-action: pan-y;
   background:
     radial-gradient(80% 80% at 20% 10%, rgba(0,196,180,.10) 0%, transparent 60%),
     linear-gradient(165deg, #E6EFE8 0%, #D6E7E2 55%, #CFE2DC 100%);
@@ -1022,6 +1022,12 @@ body.jd-lg-touch .area-chip { min-height: 46px; }
 @media (max-width: 620px) { .map-wrap { height: 384px; } }
 .map-btn.level-back { width: auto; min-width: 34px; padding: 0 10px; border-radius: 999px; font-size: 13px; }
 .map-btn.hub-toggle[aria-pressed="true"] { border-color: var(--teal); }
+/* v4g: 모바일 스크롤 우선 지도 — 기본(1배율·잠금)은 pan-y, ✋ 이동 또는 확대 시 can-pan(none) */
+.map-title { flex: 1 1 auto; min-width: 0; }
+.map-btns { flex: 0 0 auto; align-items: center; }
+.map-btn.pan-toggle { width: auto; min-width: 44px; padding: 0 7px; display: inline-flex; align-items: center; justify-content: center; gap: 3px; font-family: var(--round); font-size: 11.5px; line-height: 1; white-space: nowrap; }
+.map-btn.pan-toggle[aria-pressed="true"] { border-color: var(--teal); background: color-mix(in srgb, var(--teal) 14%, var(--card)); }
+.map-wrap.can-pan { touch-action: none; }
 .map-land { fill: #C9DCC6; fill-opacity: .62; stroke: #7FA087; stroke-width: 1.6; stroke-linejoin: round; }
 html[data-theme="dark"] .map-land { fill: #233A2D; fill-opacity: .82; stroke: #4E6B58; }
 @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .map-land { fill: #233A2D; fill-opacity: .82; stroke: #4E6B58; } }

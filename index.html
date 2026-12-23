@@ -13,7 +13,7 @@
 })();
 </script>
 <script id="jd-large-boot">
-/* v4f: 15개 시·도 장소 대량 확충 · 글씨 크기 3단계 — 기본 중간 글씨(mid, 1.07배) · 큰 글씨(big, 1.15배) · 작은 글씨(small, 1.0배).
+/* v4g: 모바일 지도 스크롤 우선(기본 pan-y·✋ 이동 토글·핀치) + 글씨 크기 3단계 — 기본 중간 글씨(mid, 1.07배) · 큰 글씨(big, 1.15배) · 작은 글씨(small, 1.0배).
    강원도착 v47과 같은 배율·같은 기본값. 새 키 jd.textSize.v1('big'|'mid'|'small'),
    기존 jd.large.v1(true→big, false/0→small) 호환, 저장값 없음→mid.
    실제 배율(px 스케일)은 app.js applyTextSize 가 HTML 전체 글자 크기에 곱해 적용한다. */
@@ -58,7 +58,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
-<link rel="stylesheet" href="assets/app.css?v=4f">
+<link rel="stylesheet" href="assets/app.css?v=4g">
 <script type="application/ld+json" id="jd-jsonld">{"@context":"https://schema.org","@type":"WebApplication","name":"전국도착","alternateName":"Jeonguk Dochak","url":"https://sasu52ssong.github.io/jeonguk-dochak/","description":"대한민국 17개 시·도 여행을 한곳에서 — 지도 핀, 시군구·카테고리 필터, OSRM 도로 동선, 맞춤 일정, 경비 계산기.","applicationCategory":"TravelApplication","operatingSystem":"Web","inLanguage":["ko","en","ja","zh"]}</script>
 </head>
 <body>
@@ -214,15 +214,15 @@
     <div class="region-head" id="regionHead">
       <img id="regionHeroImg" class="region-hero-img" alt="" hidden>
       <div class="region-hero-shade" aria-hidden="true"></div>
-      <div class="region-emoji" id="regionEmoji" aria-hidden="true">🏔️</div>
+      <div class="region-emoji" id="regionEmoji" aria-hidden="true">📍</div>
       <div class="region-titles">
-        <div class="region-kicker" id="regionKicker">강원특별자치도</div>
-        <h1 class="region-title" id="regionTitle">강원도착</h1>
+        <div class="region-kicker" id="regionKicker"></div>
+        <h1 class="region-title" id="regionTitle"></h1>
         <p class="region-tag" id="regionTag"></p>
       </div>
       <div class="region-meta">
-        <span class="pill strong" id="regionCount">0</span>
-        <span class="pill" id="regionDistricts">0</span>
+        <span class="pill strong" id="regionCount" hidden></span>
+        <span class="pill" id="regionDistricts" hidden></span>
         <span class="pill trust-legend"><i class="g">●</i><span data-i18n="trustGreen">공식·확인</span> <i class="y">●</i><span data-i18n="trustYellow">공개자료</span> <i class="w">●</i><span data-i18n="trustWhite">참고</span></span>
         <span class="pill hero-cap" id="regionHeroCap" hidden></span>
       </div>
@@ -242,7 +242,7 @@
     </div>
     <div id="regionError" class="card error-card" hidden role="alert">
       <div class="error-ico" aria-hidden="true">📡</div>
-      <p id="regionErrorMsg" class="error-title" data-i18n="loadError">지역 데이터를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.</p>
+      <p id="regionErrorMsg" class="error-title" data-i18n="loadError"></p>
       <p id="regionErrorDetail" class="muted small"></p>
       <div class="error-actions">
         <button id="regionRetry" class="btn cta sm" type="button" data-i18n="retry">↻ 다시 시도</button>
@@ -338,11 +338,12 @@
               <button id="mapZoomIn" class="map-btn" type="button" aria-label="확대">＋</button>
               <button id="mapZoomOut" class="map-btn" type="button" aria-label="축소">－</button>
               <button id="mapReset" class="map-btn" type="button" aria-label="지도 초기화">⌂</button>
+              <button id="mapPanToggle" class="map-btn pan-toggle" type="button" aria-label="지도 끌기 잠김 — 눌러서 한 손가락 이동 켜기" aria-pressed="false" title="지도 끌기 잠김"><span id="mapPanIcon" aria-hidden="true">🔒</span><span id="mapPanTx">이동</span></button>
             </div>
           </div>
           <div class="map-wrap" id="mapWrap">
             <svg id="mapSvg" role="img" aria-label="지역 지도"></svg>
-            <div class="map-caption" id="mapCaption">캐릭터 핀을 누르면 그 동네 장소가 열려요 · 끌어서 이동 · ＋/－ 확대</div>
+            <div class="map-caption" id="mapCaption">핀을 누르면 동네 장소 열림 · 스크롤은 그대로 · 확대·이동 버튼으로 지도 조절</div>
           </div>
           <div class="map-ctl" id="mapCtl">
             <div class="map-ctl-row">
@@ -518,7 +519,7 @@
       <button id="partnerOpen" class="btn ghost sm" type="button"><span aria-hidden="true">🏢</span> <span data-i18n="partnerBtn">입점·제휴 신청</span></button>
     </div>
     <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다.</p>
-    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4f · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
+    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4g · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
   </div>
 </footer>
 
@@ -682,6 +683,6 @@
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <button id="toTop" class="to-top" type="button" aria-label="맨 위로" hidden>↑</button>
 
-<script src="assets/app.js?v=4f"></script>
+<script src="assets/app.js?v=4g"></script>
 </body>
 </html>
