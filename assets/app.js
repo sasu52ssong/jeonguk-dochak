@@ -116,12 +116,12 @@
     retry: ['↻ 다시 시도', '↻ Retry', '↻ 再試行', '↻ 重试'],
     otherSido: ['← 다른 시·도 보기', '← View other regions', '← 他の市・道を見る', '← 查看其他市·道'],
     gwStandalone: ['강원도착 단독 사이트로 보기', 'Open Gangwon Dochak standalone site', '江原到着 単独サイトを開く', '打开江原到达独立网站'],
-    hubEtaDriveNote: ['🚗 자동차 기준 · OSRM 실제 도로 추정(실시간 교통 미반영). 🚌 대중교통·🚶 도보 시간은 네이버·카카오·구글 길찾기 앱에서 실시간 확인을 권장해요.', '🚗 By car · OSRM road estimate (live traffic not included). 🚌 For public transit or 🚶 walking, check live times in Naver, Kakao or Google Maps.', '🚗 車基準・OSRM実道路推定（リアルタイム交通未反映）。🚌 公共交通・🚶 徒歩はNaver・Kakao・Googleマップで最新の時間をご確認ください。', '🚗 自驾基准 · OSRM真实道路估算（不含实时路况）。🚌 公共交通·🚶 步行请在Naver·Kakao·Google地图中实时确认。'],
-    hubEtaWalkNote: ['🚶 도보 거리 추정 · 실제 도보·대중교통 시간은 길찾기 앱에서 실시간 확인을 권장해요.', '🚶 Walking distance estimate · check live walking and transit times in a maps app.', '🚶 徒歩距離の推定・実際の徒歩・公共交通の時間は地図アプリで最新情報をご確認ください。', '🚶 步行距离估算 · 实际步行·公共交通时间请在地图应用中实时确认。'],
-    hubEtaModesNote: ['🚗 자동차는 OSRM 실제 도로 기준 추정 · 🚌 대중교통·🚶 도보는 길찾기 앱에서 실시간 확인을 권장해요.', '🚗 Car times use an OSRM road estimate · 🚌 for public transit or 🚶 walking, check live times in a maps app.', '🚗 車はOSRM実道路基準の推定・🚌 公共交通・🚶 徒歩は地図アプリで最新情報をご確認ください。', '🚗 自驾按OSRM真实道路估算 · 🚌 公共交通·🚶 步行请在地图应用中实时确认。'],
-    itinNoteCar: ['🚗 자동차 기준 · OSRM 실제 도로 추정(실시간 교통 미반영) — 대중교통·도보는 길찾기 앱에서 실시간 확인을 권장해요.', '🚗 By car · OSRM road estimate (live traffic not included) — for public transit or walking, check live times in a maps app.', '🚗 車基準・OSRM実道路推定（リアルタイム交通未反映）— 公共交通・徒歩は地図アプリで最新情報をご確認ください。', '🚗 自驾基准 · OSRM真实道路估算（不含实时路况）— 公共交通·步行请在地图应用中实时确认。'],
-    itinNoteBus: ['🚌 대중교통 기준 추정(배차·환승 미반영) — 실제 시간은 네이버·카카오·구글 길찾기에서 실시간 확인을 권장해요.', '🚌 Public transit estimate (timetables and transfers not included) — check live times in Naver, Kakao or Google Maps.', '🚌 公共交通基準の推定（時刻表・乗り換え未反映）— 実際の時間はNaver・Kakao・Googleマップで最新情報をご確認ください。', '🚌 公共交通估算（不含班次与换乘）— 实际时间请在Naver·Kakao·Google地图中实时确认。'],
-    itinNoteWalk: ['🚶 도보 기준 추정 — 실제 경로·시간은 길찾기 앱에서 실시간 확인을 권장해요.', '🚶 Walking estimate — check the actual route and time in a maps app.', '🚶 徒歩基準の推定 — 実際の経路・時間は地図アプリで最新情報をご確認ください。', '🚶 步行估算 — 实际路线与时间请在地图应用中实时确认。'],
+    hubEtaDriveNote: ['🚗 자가용 기준 · OSRM 실제 도로 추정(실시간 교통 미반영). 🚌 대중교통: 실시간 환승·배차 간격은 3.0 API 연동 예정 (길찾기 앱에서 실시간 확인). 🚶 도보 4.2km/h 추정.', '🚗 By car · OSRM road estimate (live traffic not included). 🚌 Public transit: live transfers and headways are planned for the 3.0 API (check live times in a maps app). 🚶 Walking at 4.2 km/h.', '🚗 自家用車基準・OSRM実道路推定（リアルタイム交通未反映）。🚌 公共交通：リアルタイムの乗換・運転間隔は3.0 API連携予定（地図アプリで最新情報を確認）。🚶 徒歩4.2km/h推定。', '🚗 自驾基准 · OSRM真实道路估算（不含实时路况）。🚌 公共交通：实时换乘·发车间隔计划于3.0 API接入（请在地图应用中实时确认）。🚶 步行4.2km/h估算。'],
+    hubEtaWalkNote: ['🚶 도보 시간은 시속 4.2km/h 기준 추정입니다 · 실제 도로·경사·신호에 따라 달라질 수 있어요.', '🚶 Walking times are estimated at 4.2 km/h · actual roads, slopes and signals may change them.', '🚶 徒歩時間は時速4.2km/h基準の推定です・実際の道路・坂・信号により変わることがあります。', '🚶 步行时间按时速4.2公里估算 · 实际道路·坡度·信号可能有所不同。'],
+    hubEtaModesNote: ['🚗 자가용은 직선거리×1.3·OSRM 추정(실시간 교통 미반영) · 🚌 대중교통: 실시간 환승·배차 간격은 3.0 API 연동 예정 (길찾기 앱에서 실시간 확인) · 🚶 도보 4.2km/h 추정', '🚗 By car: straight-line × 1.3 / OSRM estimate (live traffic not included) · 🚌 Public transit: live transfers and headways are planned for the 3.0 API (check live times in a maps app) · 🚶 Walking at 4.2 km/h', '🚗 自家用車：直線距離×1.3・OSRM推定（リアルタイム交通未反映）・🚌 公共交通：リアルタイムの乗換・運転間隔は3.0 API連携予定（地図アプリで最新情報を確認）・🚶 徒歩4.2km/h推定', '🚗 自驾：直线距离×1.3·OSRM估算（不含实时路况）· 🚌 公共交通：实时换乘·发车间隔计划于3.0 API接入（请在地图应用中实时确认）· 🚶 步行4.2km/h估算'],
+    itinNoteCar: ['🚗 자가용 기준 · 직선거리×1.3 추정(실시간 교통 미반영) — 🚌 대중교통·🚶 도보는 길찾기 앱에서 실시간 확인을 권장해요.', '🚗 By car · straight-line × 1.3 estimate (live traffic not included) — for 🚌 public transit or 🚶 walking, check live times in a maps app.', '🚗 自家用車基準・直線距離×1.3推定（リアルタイム交通未反映）— 🚌 公共交通・🚶 徒歩は地図アプリで最新情報をご確認ください。', '🚗 自驾基准 · 直线距离×1.3估算（不含实时路况）— 🚌 公共交通·🚶 步行请在地图应用中实时确认。'],
+    itinNoteBus: ['🚌 대중교통 기준 추정(배차·환승 미반영) — 실시간 환승·배차 간격은 3.0 API 연동 예정 (길찾기 앱에서 실시간 확인)', '🚌 Public transit estimate (timetables and transfers not included) — live transfers and headways are planned for the 3.0 API (check live times in a maps app)', '🚌 公共交通基準の推定（時刻表・乗換未反映）— リアルタイムの乗換・運転間隔は3.0 API連携予定（地図アプリで最新情報を確認）', '🚌 公共交通估算（不含班次与换乘）— 实时换乘·发车间隔计划于3.0 API接入（请在地图应用中实时确认）'],
+    itinNoteWalk: ['🚶 도보 기준 추정 · 시속 4.2km/h — 실제 도로·경사·신호에 따라 달라질 수 있어요.', '🚶 Walking estimate at 4.2 km/h — actual roads, slopes and signals may change it.', '🚶 徒歩基準の推定・時速4.2km/h — 実際の道路・坂・信号により変わることがあります。', '🚶 步行基准估算 · 时速4.2公里 — 实际道路·坡度·信号可能有所不同。'],
     resultUnit: ['곳', 'places', 'か所', '处'],
     listTitle: ['장소 목록', 'Places', 'スポット一覧', '地点列表'],
     mapCaption: ['핀을 누르면 동네 장소 열림 · 스크롤은 그대로 · 확대·이동 버튼으로 지도 조절', 'Tap a pin to open its places · scrolling stays on the page · use zoom and pan buttons to move the map', 'ピンを押すと地域の場所が開きます・スクロールはそのまま・拡大・移動ボタンで地図を操作', '点击标记打开该地区地点 · 滚动不受影响 · 用放大与移动按钮调整地图'],
@@ -139,8 +139,8 @@
     routeClear: ['비우기', 'Clear', 'クリア', '清空'],
     routeNeed2: ['2곳 이상 담으면 실제 도로 경로를 계산합니다.', 'Add 2 or more places to calculate the road route.', '2か所以上で実道路ルートを計算します。', '加入2处以上即计算真实道路路线。'],
     routeSummary: ['총 {0}km · 약 {1} · {2}곳', '{0} km total · about {1} · {2} places', '合計{0}km・約{1}・{2}か所', '共{0}公里 · 约{1} · {2}处'],
-    routeSourceOSRM: ['출처: 자동차 기준 OSRM 실제 도로망 추정 (실시간 교통 미반영) · 대중교통·도보는 길찾기 앱에서 실시간 확인 권장', 'Source: OSRM road network estimate for cars (live traffic not included) · for transit or walking, check live times in a maps app', '出典：車基準のOSRM実道路網推定（リアルタイム交通未反映）・公共交通・徒歩は地図アプリで最新情報をご確認ください', '来源：自驾基准OSRM真实道路网估算（不含实时路况）· 公共交通·步行请在地图应用中实时确认'],
-    routeSourceEst: ['출처: 자동차 기준 직선거리×1.3 추정 (도로 경로 응답 없음) · 대중교통·도보는 길찾기 앱에서 실시간 확인 권장', 'Source: straight-line ×1.3 estimate for cars (no road response) · for transit or walking, check live times in a maps app', '出典：車基準の直線距離×1.3推定（道路応答なし）・公共交通・徒歩は地図アプリで最新情報をご確認ください', '来源：自驾基准直线距离×1.3估算（无道路响应）· 公共交通·步行请在地图应用中实时确认'],
+    routeSourceOSRM: ['출처: 자가용 기준 OSRM 실제 도로망 추정 (실시간 교통 미반영) · 🚌 대중교통·🚶 도보는 이동 수단을 바꾸면 별도 추정', 'Source: OSRM road network estimate for cars (live traffic not included) · for 🚌 transit or 🚶 walking, switch the transport mode', '出典：自家用車基準のOSRM実道路網推定（リアルタイム交通未反映）・🚌 公共交通・🚶 徒歩は移動手段を切り替えると別途推定', '来源：自驾基准OSRM真实道路网估算（不含实时路况）· 🚌 公共交通·🚶 步行切换出行方式后另行估算'],
+    routeSourceEst: ['출처: 자가용 기준 직선거리×1.3 추정 (도로 경로 응답 없음) · 🚌 대중교통·🚶 도보는 이동 수단을 바꾸면 별도 추정', 'Source: straight-line ×1.3 estimate for cars (no road response) · for 🚌 transit or 🚶 walking, switch the transport mode', '出典：自家用車基準の直線距離×1.3推定（道路応答なし）・🚌 公共交通・🚶 徒歩は移動手段を切り替えると別途推定', '来源：自驾基准直线距离×1.3估算（无道路响应）· 🚌 公共交通·🚶 步行切换出行方式后另行估算'],
     routeLeg: ['{0} → {1} · {2}km · {3}', '{0} → {1} · {2} km · {3}', '{0} → {1}・{2}km・{3}', '{0} → {1} · {2}公里 · {3}'],
     routeMax: ['동선은 최대 {0}곳까지 담을 수 있어요.', 'A route can hold up to {0} places.', 'コースは最大{0}か所までです。', '路线最多可加入{0}处。'],
     routeAdded: ['동선에 담았어요', 'Added to route', 'コースに追加しました', '已加入路线'],
@@ -244,9 +244,9 @@
     dRating: ['평점', 'Rating', '評価', '评分'],
     dReviews: ['리뷰', 'Reviews', '口コミ', '点评'],
     dNone: ['정보 없음', 'Not available', '情報なし', '暂无信息'],
-    dNaver: ['네이버 대중교통 길찾기', 'Naver Map transit directions', 'Naver地図 公共交通 経路検索', 'Naver地图 公共交通路线'],
-    dKakao: ['카카오 대중교통 길찾기', 'Kakao Map transit directions', 'Kakao地図 公共交通 経路検索', 'Kakao地图 公共交通路线'],
-    dGoogle: ['Google Maps 대중교통 길찾기', 'Google Maps transit directions', 'Googleマップ 公共交通 経路検索', 'Google地图 公共交通路线'],
+    dNaver: ['네이버 길찾기', 'Naver Map directions', 'Naver地図 経路検索', 'Naver地图 路线'],
+    dKakao: ['카카오 길찾기', 'Kakao Map directions', 'Kakao地図 経路検索', 'Kakao地图 路线'],
+    dGoogle: ['Google Maps 길찾기', 'Google Maps directions', 'Googleマップ 経路検索', 'Google地图 路线'],
     dCopy: ['링크 복사', 'Copy link', 'リンクをコピー', '复制链接'],
     dCopied: ['링크를 복사했어요', 'Link copied', 'リンクをコピーしました', '已复制链接'],
     dAddRoute: ['＋ 내 동선 담기', '＋ Add to my route', '＋コースに追加', '＋加入我的路线'],
@@ -312,7 +312,7 @@
     hubEtaOsrm: ['실제 도로 기준', 'road route', '実際の道路ベース', '实际道路'],
     hubEtaNeedGeo: ['📍 내 위치를 허용하면 거점까지 거리·예상 시간을 보여드려요', '📍 Allow location to see the distance and estimated time to this hub', '📍 位置情報を許可すると拠点までの距離・所要時間を表示します', '📍 允许定位后显示到该枢纽的距离与预计时间'],
     hubEtaDenied: ['위치 권한이 거부되어 거리 계산을 할 수 없어요 — 브라우저에서 위치를 허용해 주세요.', 'Location permission was denied — allow location in your browser to calculate the distance.', '位置情報の許可が拒否されました — ブラウザで位置情報を許可してください。', '位置权限被拒绝 — 请在浏览器中允许定位。'],
-    hubEtaLoading: ['내 위치 확인 중…', 'Checking your location…', '現在地を確認中…', '正在确认位置…'],
+    hubEtaLoading: ['이동거리 계산 중', 'Calculating travel distance', '移動距離を計算中', '正在计算移动距离'],
     hubLocBtn: ['📍 내 위치로 거리 보기', '📍 Use my location', '📍 現在地で距離を見る', '📍 用我的位置计算'],
     hubAddRoute: ['＋ 거점 동선 담기', '＋ Add hub to route', '＋拠点をコースに追加', '＋把枢纽加入路线'],
     hubInRoute: ['✓ 거점 동선 담김', '✓ Hub in route', '✓ 拠点は追加済み', '✓ 枢纽已加入'],
@@ -362,7 +362,7 @@
     w_clear: ['☀️ 맑음', '☀️ Clear', '☀️ 晴れ', '☀️ 晴'],
     w_rain: ['🌨️ 눈·비 — 실내 우선', '🌨️ Rain/snow — indoors first', '🌨️ 雨・雪 — 屋内優先', '🌨️ 雨雪 — 室内优先'],
     w_cold: ['🥶 한파 — 실내 우선', '🥶 Cold wave — indoors first', '🥶 寒波 — 屋内優先', '🥶 寒潮 — 室内优先'],
-    t_car: ['🚗 자동차', '🚗 Car', '🚗 車', '🚗 自驾'],
+    t_car: ['🚗 자가용', '🚗 By car', '🚗 自家用車', '🚗 自驾'],
     t_bus: ['🚌 대중교통', '🚌 Public transit', '🚌 公共交通', '🚌 公共交通'],
     t_walk: ['🚶 도보', '🚶 Walking', '🚶 徒歩', '🚶 步行'],
     p_1: ['1명', '1', '1人', '1人'],
@@ -428,7 +428,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v4h · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4h · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4h・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4h · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 2026.12'],
+    footMeta: ['전국도착 v4i · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4i · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4i・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4i · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 2026.12'],
     /* ── v4e: 강원도착 v47처럼 맞춘 첫 화면·지도·동선·상태 스트립·글씨 크기 ── */
     stepSearch: ['통합 검색 & 여행 시작', 'Integrated search & trip start', '統合検索＆旅のスタート', '综合搜索 & 开始旅行'],
     hubSearchPh: ['시·도·지역·별칭 검색', 'Search regions · cities · nicknames', '市・道・地域・ニックネーム検索', '搜索市·道·地区·昵称'],
@@ -508,7 +508,89 @@
     bookBus: ['고속버스 예매 · KOBUS ↗', 'Book express bus · KOBUS ↗', '高速バス予約・KOBUS ↗', '预订高速巴士 · KOBUS ↗'],
     bookAir: ['공항 정보 · 한국공항공사 ↗', 'Airport info · Korea Airports Corp. ↗', '空港情報・韓国空港公社 ↗', '机场信息 · 韩国机场公社 ↗'],
     bookAirIcn: ['인천공항 안내 ↗', 'Incheon Airport info ↗', '仁川空港案内 ↗', '仁川机场指南 ↗'],
-    bookFerry: ['여객선 예매 · KSA ↗', 'Book ferry · KSA ↗', '旅客船予約・KSA ↗', '预订客轮 · KSA ↗']
+    bookFerry: ['여객선 예매 · KSA ↗', 'Book ferry · KSA ↗', '旅客船予約・KSA ↗', '预订客轮 · KSA ↗'],
+    /* ── v4i: ① 여행 혜택 및 업체 제휴 · ② 거리 4단계 상태 · ③ 이동 수단 3종 · ④ 다국어 보강 ── */
+    benefitsTitle: ['여행 혜택 및 업체 제휴', 'Travel benefits & business partnerships', '旅行特典・提携', '旅行优惠·商家合作'],
+    benefitsKicker: ['여행 혜택 및 업체 제휴', 'Travel benefits & partners', '旅行特典・提携', '旅行优惠·商家合作'],
+    benefitsSubHub: ['지역 업체 제휴 혜택과 입점 문의를 한곳에서 확인하세요. 아직 준비 중인 기능은 정직하게 표시합니다.', 'Check local partnership benefits and business listing inquiries in one place. Features not ready yet are marked honestly.', '地域の提携特典と掲載のお問い合わせを一か所で。まだ準備中の機能は正直に表示します。', '在这里查看地区商家合作优惠与入驻咨询，尚未准备好的功能如实标注。'],
+    benefitsSubRegion: ['이 지역의 업체 입점·제휴 문의와 여행 혜택을 모았습니다. 준비 중인 기능은 개발 예정으로 표시합니다.', 'Business listing and partnership inquiries for this region, plus travel benefits. Features in preparation are marked as planned.', 'この地域の掲載・提携のお問い合わせと旅行特典をまとめました。準備中の機能は開発予定と表示します。', '汇总本地区商家入驻·合作咨询与旅行优惠，筹备中的功能标注为开发计划。'],
+    benefitsOpen: ['펼치기', 'Show', '開く', '展开'],
+    benefitsClose: ['접기', 'Hide', '閉じる', '收起'],
+    benefitPartnerT: ['업체 입점·제휴 신청', 'Business listing & partnership', '掲載・提携のお申し込み', '商家入驻·合作申请'],
+    benefitPartnerD: ['식당·숙소·체험 업체의 입점·광고·제휴 문의를 바로 접수합니다.', 'Submit listing, advertising or partnership inquiries for restaurants, stays and activities.', '飲食店・宿泊・体験施設の掲載・広告・提携のお問い合わせをすぐ受け付けます。', '直接受理餐厅·住宿·体验商家的入驻·广告·合作咨询。'],
+    benefitTransitT: ['대중교통 가이드 · 교통패스', 'Public transit guide · passes', '公共交通ガイド・交通パス', '公共交通指南·交通通票'],
+    benefitTransitD: ['공항에서 전국 도시로 가는 법, 교통카드·패스, 공식 예매처를 확인하세요.', 'Airport-to-city routes, transit cards & passes and official booking sites.', '空港から全国主要都市への行き方、交通カード・パス、公式予約サイトをご確認ください。', '查看从机场前往全国各城市的方法、交通卡与通票、官方预订网站。'],
+    benefitStayT: ['숙소·체험 제휴 예약', 'Partner stay & activity booking', '宿泊・体験の提携予約', '住宿·体验合作预订'],
+    benefitStayD: ['제휴 숙소·체험 실시간 예약은 개발 예정입니다. 지금은 장소 카드의 예약·문의 확인 링크를 이용하세요.', 'Live booking for partner stays and activities is planned. For now, use the reserve/inquire links on place cards.', '提携宿泊・体験のリアルタイム予約は開発予定です。現在はスポットカードの予約・お問い合わせリンクをご利用ください。', '合作住宿·体验实时预订开发中。目前请使用地点卡片上的预订·咨询链接。'],
+    benefitCouponT: ['지역 제휴 혜택·쿠폰', 'Local partner benefits & coupons', '地域提携特典・クーポン', '地区合作优惠·优惠券'],
+    benefitCouponD: ['지역 업체 제휴 할인·쿠폰 발급은 준비 중입니다.', 'Partner discounts and coupon issuance are coming soon.', '地域店舗の提携割引・クーポン発行は準備中です。', '地区商家合作折扣与优惠券发放正在筹备中。'],
+    benefitCalcT: ['여행 경비 계산기 · 내 동선', 'Trip cost calculator · my route', '旅行費用計算・マイコース', '旅行费用计算·我的路线'],
+    benefitCalcD: ['유류비·숙박·식비를 엔빵까지 계산하고, 지도에서 동선을 담으세요.', 'Split fuel, lodging and meals, and build a route on the map.', 'ガソリン代・宿泊・食事代の割り勘計算と、地図でのコース作成。', '计算油费·住宿·餐费并AA分摊，在地图上规划路线。'],
+    benefitStayListT: ['숙소·예약 장소 보기', 'Browse stays & booking places', '宿泊・予約スポットを見る', '查看住宿·预订地点'],
+    benefitStayListD: ['이 지역의 숙소와 예약·문의 링크가 있는 장소를 모아 봅니다.', 'Show stays in this region with reserve/inquire links.', 'この地域の宿泊と予約・お問い合わせリンクがあるスポットを集めて表示します。', '汇总本地区带预订·咨询链接的住宿与地点。'],
+    benefitBadgeLive: ['운영 중', 'Live', '運営中', '运营中'],
+    benefitBadgeSoon: ['개발 예정', 'Planned', '開発予定', '开发计划'],
+    benefitBadgePrep: ['준비 중', 'Coming soon', '準備中', '筹备中'],
+    benefitsNote: ['※ 정식 제휴 예약·쿠폰 발급은 준비 중입니다. 현재 운영 중인 기능은 업체 입점·제휴 문의 접수, 공식 예매처·길찾기 안내, 경비 계산기입니다.', 'Note: formal partner booking and coupons are in preparation. Live now: business listing/partnership inquiries, official booking & directions links, and the cost calculator.', '※ 正式な提携予約・クーポン発行は準備中です。現在運営中の機能は、掲載・提携のお問い合わせ受付、公式予約サイト・経路案内、費用計算です。', '※ 正式合作预订与优惠券发放正在筹备中。目前运营中的功能：商家入驻·合作咨询受理、官方预订网站与路线指引、费用计算器。'],
+    benefitsToastSoon: ['준비 중인 기능이에요 — 개발 예정입니다.', 'This feature is coming soon — planned for a later release.', '準備中の機能です — 開発予定です。', '该功能正在筹备中 — 计划后续开发。'],
+    tmodeTitle: ['이동 수단', 'Transport mode', '移動手段', '交通方式'],
+    tmodeNow: ['{0} 기준', '{0} basis', '{0} 基準', '以{0}为准'],
+    tmodeCar: ['🚗 자가용', '🚗 By car', '🚗 自家用車', '🚗 自驾'],
+    tmodeBus: ['🚌 대중교통', '🚌 Public transit', '🚌 公共交通', '🚌 公共交通'],
+    tmodeWalk: ['🚶 도보', '🚶 Walking', '🚶 徒歩', '🚶 步行'],
+    tmodeTarget_car: ['🚗 자가용 — 직선거리×도로계수 1.3 추정 (실시간 교통 미반영) · 길찾기는 자가용 경로로 연결', '🚗 By car — straight-line × 1.3 road factor estimate (no live traffic) · directions open driving routes', '🚗 自家用車 — 直線距離×道路係数1.3の推定（リアルタイム交通未反映）・経路は車ルート', '🚗 自驾 — 直线距离×道路系数1.3估算（不含实时路况）· 路线按驾车模式打开'],
+    tmodeTarget_bus: ['🚌 대중교통 — 배차·환승 미반영 추정 · 길찾기는 대중교통 경로로 연결', '🚌 Public transit — estimate without timetables or transfers · directions open transit routes', '🚌 公共交通 — 時刻表・乗換未反映の推定・経路は公共交通ルート', '🚌 公共交通 — 未计入班次与换乘的估算 · 路线按公共交通模式打开'],
+    tmodeTarget_walk: ['🚶 도보 — 시속 4.2km/h 기준 추정 · 길찾기는 도보 경로로 연결', '🚶 Walking — estimated at 4.2 km/h · directions open walking routes', '🚶 徒歩 — 時速4.2km/h基準の推定・経路は徒歩ルート', '🚶 步行 — 按时速4.2公里估算 · 路线按步行模式打开'],
+    tmodeLiveNote: ['🚌 대중교통: 실시간 환승·배차 간격은 3.0 API 연동 예정 (길찾기 앱에서 실시간 확인)', '🚌 Public transit: live transfers and headways are planned for the 3.0 API (check live times in a maps app)', '🚌 公共交通：リアルタイムの乗換・運転間隔は3.0 API連携予定（地図アプリで最新情報を確認）', '🚌 公共交通：实时换乘·发车间隔计划于3.0 API接入（请在地图应用中实时确认）'],
+    tmodeWalkNote: ['🚶 도보 시간은 시속 4.2km/h 기준 추정입니다 · 실제 도로·경사·신호에 따라 달라질 수 있어요.', '🚶 Walking times are estimated at 4.2 km/h · actual roads, slopes and signals may change them.', '🚶 徒歩時間は時速4.2km/h基準の推定です・実際の道路・坂・信号により変わることがあります。', '🚶 步行时间按时速4.2公里估算 · 实际道路·坡度·信号可能有所不同。'],
+    tmodeCarNote: ['🚗 자가용 시간은 직선거리×도로계수 기준 추정입니다 · 실시간 교통 미반영', '🚗 Driving times are straight-line × road-factor estimates · live traffic not included', '🚗 車の時間は直線距離×道路係数基準の推定です・リアルタイム交通未反映', '🚗 自驾时间按直线距离×道路系数估算 · 不含实时路况'],
+    tmodeGeoBtn: ['📍 현위치 다시 잡기', '📍 Re-detect my location', '📍 現在地を再取得', '📍 重新定位'],
+    dirModeLabel_car: ['🚗 자가용 길찾기', '🚗 Driving directions', '🚗 自家用車 経路検索', '🚗 自驾路线'],
+    dirModeLabel_bus: ['🚌 대중교통 길찾기', '🚌 Transit directions', '🚌 公共交通 経路検索', '🚌 公共交通路线'],
+    dirModeLabel_walk: ['🚶 도보 길찾기', '🚶 Walking directions', '🚶 徒歩 経路検索', '🚶 步行路线'],
+    dirAriaTpl: ['{0} {1} 길찾기', '{1} directions · {0}', '{0} {1} 経路検索', '{0} {1} 路线'],
+    routeSourceBus: ['출처: 대중교통 기준 직선거리×1.4 추정 (실시간 배차·환승 미반영) · 실시간 환승·배차 간격은 3.0 API 연동 예정 (길찾기 앱에서 실시간 확인)', 'Source: straight-line × 1.4 estimate for public transit (timetables and transfers not included) · live transfers and headways are planned for the 3.0 API (check live times in a maps app)', '出典：公共交通基準の直線距離×1.4推定（時刻表・乗換未反映）・リアルタイムの乗換・運転間隔は3.0 API連携予定（地図アプリで最新情報を確認）', '来源：公共交通基准直线距离×1.4估算（不含班次与换乘）· 实时换乘·发车间隔计划于3.0 API接入（请在地图应用中实时确认）'],
+    routeSourceWalk: ['출처: 도보 기준 직선거리×1.15 · 시속 4.2km/h 추정 (실제 도로·경사·신호 미반영)', 'Source: straight-line × 1.15 walking estimate at 4.2 km/h (actual roads, slopes and signals not included)', '出典：徒歩基準の直線距離×1.15・時速4.2km/h推定（実際の道路・坂・信号未反映）', '来源：步行基准直线距离×1.15 · 时速4.2公里估算（不含实际道路·坡度·信号）'],
+    etaUnset: ['내 위치 설정 후 거리 확인', 'Set your location to see distance', '現在地を設定すると距離を確認できます', '设置我的位置后查看距离'],
+    etaPending: ['이동거리 계산 중', 'Calculating travel distance', '移動距離を計算中', '正在计算移动距离'],
+    etaFail: ['거리 정보를 확인할 수 없습니다.', 'Distance information is unavailable.', '距離情報を確認できません。', '无法确认距离信息。'],
+    etaGeoName: ['현재 위치', 'your location', '現在地', '当前位置'],
+    etaDoneFrom: ['📍 {0}에서 약 {1}km', '📍 About {1} km from {0}', '📍 {0}から約{1}km', '📍 距{0}约{1}公里'],
+    etaSubTpl: ['{0} · {1} · {2}', '{0} · {1} · {2}', '{0} · {1} · {2}', '{0} · {1} · {2}'],
+    etaCarMin: ['🚗 약 {0} · 추정', '🚗 about {0} · est.', '🚗 約{0}・推定', '🚗 约{0} · 估算'],
+    etaBusMin: ['🚌 약 {0} · 추정', '🚌 about {0} · est.', '🚌 約{0}・推定', '🚌 约{0} · 估算'],
+    etaWalkMin: ['🚶 약 {0} · 추정', '🚶 about {0} · est.', '🚶 約{0}・推定', '🚶 约{0} · 估算'],
+    etaTitleTpl: ['{0} → {1} · 직선거리×도로계수 추정 (실시간 교통 미반영)', '{0} → {1} · straight-line × road-factor estimate (live traffic not included)', '{0} → {1}・直線距離×道路係数の推定（リアルタイム交通未反映）', '{0} → {1} · 直线距离×道路系数估算（不含实时路况）'],
+    /* v4i: 접근성(aria/title/placeholder) 보강 키 */
+    themeToDark: ['다크 모드로', 'Switch to dark mode', 'ダークモードに', '切换到深色模式'],
+    themeToDarkT: ['다크 모드', 'Dark mode', 'ダークモード', '深色模式'],
+    themeToLight: ['라이트 모드로', 'Switch to light mode', 'ライトモードに', '切换到浅色模式'],
+    themeToLightT: ['라이트 모드', 'Light mode', 'ライトモード', '浅色模式'],
+    langBtnAriaKo: ['언어 바꾸기 (한국어/English/日本語/中文)', 'Change language', '言語を変更', '切换语言'],
+    hubSearchAria: ['시·도 검색', 'Search regions', '市・道を検索', '搜索市·道'],
+    searchClearAria: ['검색 지우기', 'Clear search', '検索をクリア', '清除搜索'],
+    groupTabsAria: ['권역', 'Region groups', '圏域', '区域'],
+    sidoQuickAria: ['시·도 바로가기', 'Quick region links', '市・道ショートカット', '市·道快捷入口'],
+    catTilesAria: ['카테고리 바로가기', 'Category shortcuts', 'カテゴリーショートカット', '分类快捷入口'],
+    sortAria: ['정렬', 'Sort', '並び替え', '排序'],
+    districtChipsAria: ['지역(시군구)', 'Districts', '地域（市郡区）', '地区(市区)'],
+    distChipsAria: ['거리 필터', 'Distance filter', '距離フィルター', '距离筛选'],
+    catChipsAria: ['카테고리', 'Category', 'カテゴリー', '分类'],
+    petChipsAria: ['반려견 필터', 'Pet filter', 'ペットフィルター', '宠物筛选'],
+    mapZoomInAria: ['확대', 'Zoom in', '拡大', '放大'],
+    mapZoomOutAria: ['축소', 'Zoom out', '縮小', '缩小'],
+    mapResetAria: ['지도 초기화', 'Reset map', '地図をリセット', '重置地图'],
+    itinModeAria: ['일정 모드', 'Itinerary mode', '日程モード', '行程模式'],
+    dhcTabsAria: ['소속 카테고리 필터', 'Category filter for this district', '所属カテゴリー絞り込み', '所属分类筛选'],
+    tabbarAria: ['하단 메뉴', 'Bottom menu', '下部メニュー', '底部菜单'],
+    toTopAria: ['맨 위로', 'Back to top', 'トップへ', '回到顶部'],
+    adminPwAria: ['관리자 비밀번호', 'Admin password', '管理者パスワード', '管理员密码'],
+    adminWebhookAria: ['웹훅 URL', 'Webhook URL', 'ウェブフックURL', 'Webhook地址'],
+    dStartAria: ['출발 시각 직접 선택', 'Pick departure time', '出発時刻を直接選択', '直接选择出发时间'],
+    pKindPh: ['숙소·맛집·카페·체험', 'Stay · restaurant · café · activity', '宿泊・飲食・カフェ・体験', '住宿·餐饮·咖啡·体验'],
+    pProductPh: ['입점·추천 노출·배너·축제 홍보', 'Listing · featured placement · banner · festival promo', '掲載・おすすめ表示・バナー・祭りPR', '入驻·推荐展示·横幅·节庆宣传'],
+    sidoCardAria: ['{0} · {1}', '{0} · {1}', '{0} · {1}', '{0} · {1}'],
+    modalCloseAria: ['닫기', 'Close', '閉じる', '关闭']
   };
   function t(key) {
     var row = T[key];
@@ -574,7 +656,7 @@
         { t: '길찾기 앱', d: '한국 대중교통 경로는 네이버·카카오 지도가 더 정확해요. Google Maps는 영문 UI라 외국인에게 편해요 — 세 가지 길찾기 버튼을 모두 제공합니다.' },
         { t: '승강장 확인', d: '지하철은 행선지 방향을, 버스는 노선번호와 정류장명을 확인하고 타세요.' }
       ],
-      foot: '거점 카드와 장소 상세의 네이버·카카오·Google 버튼은 모두 대중교통 길찾기로 연결돼요. 위치를 허용하면 현위치에서 출발합니다.'
+      foot: '거점 카드와 장소 상세의 네이버·카카오·Google 버튼은 선택한 이동 수단(🚗 자가용·🚌 대중교통·🚶 도보) 길찾기로 연결돼요. 위치를 허용하면 현위치에서 출발합니다.'
     },
     en: {
       sub: 'Korea public transit at a glance for international travelers — airports to cities nationwide, transit cards & passes, official booking, and tips.',
@@ -614,7 +696,7 @@
         { t: 'Route apps', d: 'Naver Map and Kakao Map are stronger for Korean transit routes; Google Maps has an English UI and is familiar to visitors — all three direction buttons are provided.' },
         { t: 'Check platform & stop', d: 'Check the subway direction and the bus route number and stop name before boarding.' }
       ],
-      foot: 'Naver, Kakao and Google buttons on hub cards and place details all open public-transit directions. Allow location to start from your current position.'
+      foot: 'Naver, Kakao and Google buttons on hub cards and place details open directions for the selected mode (🚗 car · 🚌 transit · 🚶 walk). Allow location to start from your current position.'
     },
     ja: {
       sub: '外国人旅行者のための韓国公共交通早わかり — 空港から全国主要都市へ、交通カード・パス、公式予約サイト、利用のコツ。',
@@ -654,7 +736,7 @@
         { t: '経路アプリ', d: '韓国の公共交通ルートはNaver・Kakao地図がより正確です。Google Mapsは英語UIで外国人に便利 — 3つの経路ボタンを用意しています。' },
         { t: 'ホーム・停留所確認', d: '地下鉄は行き先の方向、バスは路線番号と停留所名を確認してから乗車しましょう。' }
       ],
-      foot: '拠点カードとスポット詳細のNaver・Kakao・Googleボタンはすべて公共交通の経路検索につながります。位置情報を許可すると現在地から出発します。'
+      foot: '拠点カードとスポット詳細のNaver・Kakao・Googleボタンは、選択した移動手段（🚗 自家用車・🚌 公共交通・🚶 徒歩）の経路検索につながります。位置情報を許可すると現在地から出発します。'
     },
     zh: {
       sub: '为外国游客准备的韩国公共交通速览 — 从机场到全国主要城市、交通卡与通票、官方预订网站、乘车贴士。',
@@ -694,7 +776,7 @@
         { t: '路线应用', d: '韩国公交地铁路线用 Naver·Kakao 地图更准确；Google Maps 为英文界面，外国游客更熟悉 — 我们三种路线按钮都已提供。' },
         { t: '确认站台', d: '地铁请确认方向（终点方向），公交请确认线路号与站名后再上车。' }
       ],
-      foot: '枢纽卡片与地点详情中的 Naver·Kakao·Google 按钮均连接公共交通路线。允许定位后将从当前位置出发。'
+      foot: '枢纽卡片与地点详情中的 Naver·Kakao·Google 按钮会按所选出行方式（🚗 自驾·🚌 公共交通·🚶 步行）打开路线。允许定位后将从当前位置出发。'
     }
   };
 
@@ -730,29 +812,44 @@
     showModal('transitModal');
   }
 
-  /* GPS 현위치 출발 — transit 3종(네이버·카카오·Google) 딥링크 */
+  /* GPS 현위치 출발 — 이동 수단 3종(🚗 자가용 · 🚌 대중교통 · 🚶 도보) 길찾기 딥링크 (v4i) */
   function geoPoint() {
     var g = STATE.geo;
     if (g && isFinite(g.lat) && isFinite(g.lng)) return { lat: g.lat, lng: g.lng, name: t('hubSelfGeo') };
     return null;
   }
-  function transitUrls(dest) {
-    var d = dest || {};
+  var TMODES = ['car', 'bus', 'walk'];
+  function tmodeCap(m) { return m === 'bus' ? 'Bus' : (m === 'walk' ? 'Walk' : 'Car'); }
+  function tmodeNow() { return TMODES.indexOf(STATE.transport) < 0 ? 'car' : STATE.transport; }
+  function tmodeLabel(m) { return t('tmode' + tmodeCap(m || tmodeNow())); }
+  function tmodeUrlMode(m) { return m === 'bus' ? 'transit' : (m === 'walk' ? 'walk' : 'car'); }
+  function dirLinks(dest, mode) {
+    var d = dest || {}, m = mode || tmodeNow();
     var dlat = Number(d.lat).toFixed(6), dlng = Number(d.lng).toFixed(6);
     var dname = encodeURIComponent(d.name || '');
     var g = geoPoint(), naver, kakao, google;
+    var um = tmodeUrlMode(m);
+    var kby = m === 'bus' ? 'publictransit' : (m === 'walk' ? 'walk' : 'car');
+    var gt = m === 'bus' ? 'transit' : (m === 'walk' ? 'walking' : 'driving');
     if (g) {
       var glat = Number(g.lat).toFixed(6), glng = Number(g.lng).toFixed(6);
       var gname = encodeURIComponent(g.name || '');
-      naver = 'https://map.naver.com/p/directions/' + glng + ',' + glat + ',' + gname + ',,' + '/' + dlng + ',' + dlat + ',' + dname + ',,' + '/-/transit';
-      kakao = 'https://m.map.kakao.com/scheme/route?sp=' + glat + ',' + glng + '&ep=' + dlat + ',' + dlng + '&by=publictransit';
-      google = 'https://www.google.com/maps/dir/?api=1&origin=' + glat + ',' + glng + '&destination=' + dlat + ',' + dlng + '&travelmode=transit';
+      naver = 'https://map.naver.com/p/directions/' + glng + ',' + glat + ',' + gname + ',,' + '/' + dlng + ',' + dlat + ',' + dname + ',,' + '/-/' + um;
+      kakao = 'https://m.map.kakao.com/scheme/route?sp=' + glat + ',' + glng + '&ep=' + dlat + ',' + dlng + '&by=' + kby;
+      google = 'https://www.google.com/maps/dir/?api=1&origin=' + glat + ',' + glng + '&destination=' + dlat + ',' + dlng + '&travelmode=' + gt;
     } else {
-      naver = 'https://map.naver.com/p/directions/-/' + dlng + ',' + dlat + ',' + dname + ',,' + '/-/transit';
-      kakao = 'https://m.map.kakao.com/scheme/route?ep=' + dlat + ',' + dlng + '&by=publictransit';
-      google = 'https://www.google.com/maps/dir/?api=1&destination=' + dlat + ',' + dlng + '&travelmode=transit';
+      naver = 'https://map.naver.com/p/directions/-/' + dlng + ',' + dlat + ',' + dname + ',,' + '/-/' + um;
+      kakao = 'https://m.map.kakao.com/scheme/route?ep=' + dlat + ',' + dlng + '&by=' + kby;
+      google = 'https://www.google.com/maps/dir/?api=1&destination=' + dlat + ',' + dlng + '&travelmode=' + gt;
     }
-    return { naver: naver, kakao: kakao, google: google, fromGeo: !!g };
+    return { naver: naver, kakao: kakao, google: google, fromGeo: !!g, mode: um };
+  }
+  function transitUrls(dest) { return dirLinks(dest, 'bus'); }   /* v4h 호환 — 대중교통 고정 */
+  function tmodePlain(m) { return tmodeLabel(m).replace(/^[^A-Za-z\u00C0-\u024F\uAC00-\uD7A3\u3040-\u30FF\u4E00-\u9FFF]+/, ''); }
+  function dirAria(svc, m) { return t('dirAriaTpl', t(svc), tmodePlain(m)); }
+  function dirUrls(p) {
+    /* v4i: 장소 카드·상세 길찾기는 현재 이동 수단(🚗/🚌/🚶) 따라가고, GPS 현위치가 있으면 출발지로 사용 */
+    return dirLinks({ lat: p.lat, lng: p.lng, name: nameOf(p) }, tmodeNow());
   }
   function paintDhcGeoState() {
     var el = $('#dhcGeoState'); if (!el) return;
@@ -763,30 +860,134 @@
   }
   function paintDetailDirLinks(id) {
     var p = SIDO_PLACE(id); if (!p) return;
-    var urls = dirUrls(p);
+    var m = tmodeNow();
+    var urls = dirLinks({ lat: p.lat, lng: p.lng, name: nameOf(p) }, m);
+    var map = { detailDirNv: 'dirNv', detailDirKk: 'dirKk', detailDirGg: 'dirGg' };
     var nv = $('#detailDirNv'), kk = $('#detailDirKk'), gg = $('#detailDirGg');
-    if (nv) nv.href = urls.naver;
-    if (kk) kk.href = urls.kakao;
-    if (gg) gg.href = urls.google;
+    if (nv) { nv.href = urls.naver; nv.setAttribute('data-mode', urls.mode); nv.setAttribute('aria-label', dirAria(map.detailDirNv, m)); nv.title = dirAria(map.detailDirNv, m); }
+    if (kk) { kk.href = urls.kakao; kk.setAttribute('data-mode', urls.mode); kk.setAttribute('aria-label', dirAria(map.detailDirKk, m)); kk.title = dirAria(map.detailDirKk, m); }
+    if (gg) { gg.href = urls.google; gg.setAttribute('data-mode', urls.mode); gg.setAttribute('aria-label', dirAria(map.detailDirGg, m)); gg.title = dirAria(map.detailDirGg, m); }
+    $$('#detailModeSeg [data-tmode]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-tmode') === m)); });
+    var dl = $('#detailModeLabel'); if (dl) dl.textContent = t('dirModeLabel_' + m);
+    var dn = $('#detailModeNote'); if (dn) dn.textContent = t(m === 'bus' ? 'tmodeLiveNote' : (m === 'walk' ? 'tmodeWalkNote' : 'tmodeCarNote'));
   }
-  function requestTransitGeo() {
-    if (!navigator.geolocation) { toast(t('hubEtaDenied')); return; }
+  function paintHubDirLinks() {
+    var d = STATE.dhc && STATE.dhc.district ? districtOf(STATE.dhc.district) : null; if (!d || !d.hub) return;
+    var hub = d.hub, m = tmodeNow();
+    var tu = dirLinks({ lat: hub.lat, lng: hub.lng, name: hubNameOf(d, hub) }, m);
+    var nv = $('#dhcDirNv'), kk = $('#dhcDirKk'), gg = $('#dhcDirGg');
+    if (nv) { nv.href = tu.naver; nv.textContent = t('dirNv'); nv.setAttribute('aria-label', dirAria('dirNv', m)); nv.title = dirAria('dirNv', m); nv.setAttribute('data-mode', tu.mode); }
+    if (kk) { kk.href = tu.kakao; kk.textContent = t('dirKk'); kk.setAttribute('aria-label', dirAria('dirKk', m)); kk.title = dirAria('dirKk', m); kk.setAttribute('data-mode', tu.mode); }
+    if (gg) { gg.href = tu.google; gg.textContent = t('dirGg'); gg.setAttribute('aria-label', dirAria('dirGg', m)); gg.title = dirAria('dirGg', m); gg.setAttribute('data-mode', tu.mode); }
+    var dl = $('#dhcDirLabel'); if (dl) dl.textContent = t('dirModeLabel_' + m);
+    $$('#dhcModeSeg [data-tmode]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-tmode') === m)); });
+    var mn = $('#dhcModeNote'); if (mn) mn.textContent = t(m === 'bus' ? 'tmodeLiveNote' : (m === 'walk' ? 'tmodeWalkNote' : 'tmodeCarNote'));
+  }
+  function refreshDirLinks() {
+    if (!STATE.region) return;
+    var m = tmodeNow();
+    $$('#placeCards .pcard').forEach(function (card) {
+      var p = SIDO_PLACE(card.getAttribute('data-id')); if (!p) return;
+      var u = dirLinks({ lat: p.lat, lng: p.lng, name: nameOf(p) }, m);
+      var dm = card.querySelector('.pcard-dirmode'); if (dm) dm.textContent = tmodeLabel(m);
+      var set = function (sel, href, svc) {
+        var a = card.querySelector(sel); if (!a) return;
+        a.href = href; a.setAttribute('data-mode', u.mode);
+        a.setAttribute('aria-label', dirAria(svc, m)); a.title = dirAria(svc, m);
+      };
+      set('.dir-link.nv', u.naver, 'dirNv'); set('.dir-link.kk', u.kakao, 'dirKk'); set('.dir-link.gg', u.google, 'dirGg');
+    });
+    if (STATE.dhc.open) paintHubDirLinks();
+    if (STATE.detailId && !$('#detailModal').hidden) paintDetailDirLinks(STATE.detailId);
+  }
+
+  /* ══════════ v4i: 거리 4단계 상태 (위치 미설정 / 계산 중 / 완료 / 실패) ══════════ */
+  function distSource() {
+    var g = STATE.geo;
+    if (g && isFinite(g.lat) && isFinite(g.lng)) return { state: 'done', lat: g.lat, lng: g.lng, name: t('etaGeoName'), key: 'geo', my: true, geo: true };
+    if (STATE.geoStatus === 'pending') return { state: 'pending', key: 'pending' };
+    if (STATE.itinDetail && STATE.itinDetail.origin && STATE.itinDetail.origin !== 'all') {
+      var od = districtOf(STATE.itinDetail.origin);
+      if (od && od.center) return { state: 'done', lat: od.center[0], lng: od.center[1], name: districtLabel(od), key: 'o:' + od.id };
+    }
+    if (STATE.geoStatus === 'fail') return { state: 'fail', key: 'fail' };
+    return { state: 'unset', key: 'unset' };
+  }
+  function legEstimates(d) {
+    /* d: 직선거리 km → 수단별 (도로거리 추정, 분). 도보 4.2km/h 기준 */
+    var carKm = d * 1.3, carMin = carKm / 55 * 60 + (d >= 2 ? 4 : 0);
+    var busKm = d * 1.4, busMin = busKm / 28 * 60 + 10;
+    var walkKm = d * 1.15, walkMin = walkKm / 4.2 * 60;
+    return { d: d, carKm: carKm, carMin: carMin, busKm: busKm, busMin: busMin, walkKm: walkKm, walkMin: walkMin };
+  }
+  function fmtKm(km) { return (km >= 100 ? Math.round(km) : Math.round(km * 100) / 100) + 'km'; }
+  function etaDoneText(srcName, km, carMin, busMin, walkMin) {
+    var main = t('etaDoneFrom', srcName, fmtKm(km).replace('km', ''));
+    var sub = [t('etaCarMin', durTxt(carMin)), t('etaBusMin', durTxt(busMin)), t('etaWalkMin', durTxt(walkMin))].join(' · ');
+    return { main: main, sub: sub, text: main + ' · ' + sub };
+  }
+  function placeEtaState(p) {
+    var src = distSource();
+    if (src.state !== 'done') return { state: src.state, text: t(src.state === 'pending' ? 'etaPending' : (src.state === 'fail' ? 'etaFail' : 'etaUnset')), main: '', sub: '' };
+    if (!p || p.lat == null || p.lng == null || p.lat === '' || p.lng === '' || !isFinite(Number(p.lat)) || !isFinite(Number(p.lng))) return { state: 'fail', text: t('etaFail'), main: '', sub: '' };
+    try {
+      var e = legEstimates(haversine({ lat: src.lat, lng: src.lng }, { lat: Number(p.lat), lng: Number(p.lng) }));
+      var out = etaDoneText(src.name, e.carKm, e.carMin, e.busMin, e.walkMin);
+      return { state: 'done', text: out.text, main: out.main, sub: out.sub };
+    } catch (err) { return { state: 'fail', text: t('etaFail'), main: '', sub: '' }; }
+  }
+  function paintCardEtas() {
+    var wrap = $('#placeCards'); if (!wrap) return;
+    var m = tmodeNow();
+    $$('#placeCards .pcard').forEach(function (card) {
+      var box = card.querySelector('.pcard-eta'); if (!box) return;
+      var p = SIDO_PLACE(card.getAttribute('data-id'));
+      var st = placeEtaState(p);
+      box.setAttribute('data-eta-state', st.state);
+      box.setAttribute('data-eta-mode', m);
+      if (st.state === 'done') {
+        box.innerHTML = '<span class="pe-main">' + esc(st.main) + '</span><span class="pe-sub">' + esc(st.sub) + '</span>';
+        box.title = t('etaTitleTpl', distSource().name, nameOf(p));
+      } else {
+        box.textContent = st.text;
+        box.removeAttribute('title');
+      }
+    });
+  }
+  function refreshDistanceUI() {
+    window.__JD_STATE.geoStatus = STATE.geoStatus;
+    try { paintCardEtas(); } catch (e1) {}
+    try { paintDistNote(); } catch (e2) {}
+    try { if (STATE.dhc.open) paintHubEta(false); } catch (e3) {}
+    try { paintMapHubEta(); } catch (e4) {}
+    try { paintTmodeUI(); } catch (e5) {}
+  }
+  function requestGeo(opts) {
+    opts = opts || {};
+    if (!navigator.geolocation) { STATE.geoStatus = STATE.geo ? 'ok' : 'fail'; refreshDistanceUI(); if (!opts.silent) toast(t('hubEtaDenied')); return; }
+    STATE.geoStatus = 'pending';
+    refreshDistanceUI();
     var tx = $('#dhcEtaTx');
-    if (tx && STATE.dhc.open) tx.textContent = t('hubEtaLoading');
+    if (tx && STATE.dhc.open) tx.textContent = t('etaPending');
     navigator.geolocation.getCurrentPosition(function (pos) {
       STATE.geo = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+      STATE.geoStatus = 'ok';
       if (STATE.dhc.open) renderHubCard(STATE.dhc.district);
       if (STATE.detailId && !$('#detailModal').hidden) paintDetailDirLinks(STATE.detailId);
-      if (STATE.region) renderCards();
-      renderPetChip();
+      if (STATE.region) { paintCardEtas(); }
+      renderDistChips(); renderPetChip();
       if (STATE.dhc.open) paintHubEta(true);
       if (!$('#transitModal').hidden) renderTransitGuide();
-      toast(t('geoApplied'));
+      refreshDistanceUI();
+      if (!opts.silent) toast(t('geoApplied'));
     }, function () {
-      toast(t('hubEtaDenied'));
+      STATE.geoStatus = STATE.geo ? 'ok' : 'fail';
+      refreshDistanceUI();
       if (STATE.dhc.open) paintHubEta(false);
+      if (!opts.silent) toast(t('hubEtaDenied'));
     }, { timeout: 6000, maximumAge: 300000 });
   }
+  function requestTransitGeo() { requestGeo({}); }
 
   /* 카테고리 메타 */
   var CATS = {
@@ -826,6 +1027,9 @@
     regionCache: {}, regionInflight: {}, prefetchStarted: {},
     filters: { district: 'all', cat: 'all', q: '', sort: 'rec', distKm: 0, pet: false },
     geo: null,
+    // v4i: 거리 4단계 상태(idle|pending|ok|fail) · 이동 수단 3종(car|bus|walk, 기본 자가용)
+    geoStatus: 'idle',
+    transport: (function () { var v = LS.get('jd.tmode.v1', 'car'); return (v === 'car' || v === 'bus' || v === 'walk') ? v : 'car'; })(),
     limit: 24, selectedId: null,
     route: [], routeData: null, routeSeq: 0, routeTimer: null,
     itin: { days: 1, theme: 'all', who: 'any' }, itinMode: 'simple',
@@ -851,6 +1055,7 @@
     ready: false, lang: STATE.lang, regionId: null, count: 0, filtered: 0,
     routeLen: 0, itinLen: 0, mapPins: 0, initialBytes: 0, errors: [],
     largeText: STATE.large, textSize: STATE.textSize, textScale: 1, itinMode: STATE.itinMode, pet: false, distKm: 0, tab: 'home', modal: null,
+    transport: STATE.transport, geoStatus: STATE.geoStatus,
     retries: 0, loadError: null, regionCacheIds: [], prefetched: [],
     routeDraw: false, mapMode: 'overview', mapPinLayout: [], mapLabelsShown: 0, mapPinOverlaps: 0, charCount: 0,
     mapScale: 1, mapPanUnlocked: false, mapFreePan: false
@@ -1001,8 +1206,8 @@
     var btn = $('#themeBtn'); if (!btn) return;
     var dark = effectiveTheme() === 'dark';
     btn.textContent = dark ? '☀️' : '🌙';
-    btn.setAttribute('aria-label', dark ? '라이트 모드로' : '다크 모드로');
-    btn.title = dark ? '라이트 모드' : '다크 모드';
+    btn.setAttribute('aria-label', dark ? t('themeToLight') : t('themeToDark'));
+    btn.title = dark ? t('themeToLightT') : t('themeToDarkT');
   }
   function toggleTheme() {
     var next = effectiveTheme() === 'dark' ? 'light' : 'dark';
@@ -1180,7 +1385,7 @@
       var nm = sidoName(s);
       var full = (s.en && STATE.lang === 'en') ? s.en : s.ko;
       var unit = STATE.lang === 'ko' ? '곳' : (STATE.lang === 'en' ? ' places' : (STATE.lang === 'ja' ? 'か所' : '处'));
-      return '<button class="scard" type="button" data-sido="' + s.id + '" style="--ac:' + s.color + '" aria-label="' + esc(nm + ' ' + s.brand) + '">' +
+      return '<button class="scard" type="button" data-sido="' + s.id + '" style="--ac:' + s.color + '" aria-label="' + esc(t('sidoCardAria', brandOf(s), nm)) + '">' +
         '<span class="scard-top"><span class="scard-emoji" aria-hidden="true">' + s.emoji + '</span><span class="scard-count">' + fmtNum(s.count) + unit + '</span></span>' +
         '<span class="scard-name">' + esc(nm) + '</span>' +
         '<span class="scard-sub">' + esc(brandOf(s)) + '</span>' +
@@ -1205,6 +1410,7 @@
     renderGroupTabs();
     renderSidoGrid();
     renderHubNaming();
+    try { renderBenefits('hub'); } catch (e) {}
     var tot = totalPlaces();
     var stat = $('#statPlaces'); if (stat) stat.textContent = fmtNum(tot);
     var sub = $('#heroSub'); if (sub) sub.textContent = T.heroSub[LIDX[STATE.lang]].replace('{0}', fmtNum(tot));
@@ -1331,6 +1537,7 @@
     $('#hub').hidden = false;
     document.title = TITLE[STATE.lang];
     window.scrollTo({ top: 0, behavior: 'auto' });
+    try { renderHub(); } catch (eHub) {}
     paintStatus();
     paintRouteDrawUI();
     updateState({ regionId: null, count: 0, filtered: 0, routeLen: 0, itinLen: 0, mapPins: 0 });
@@ -1406,6 +1613,9 @@
     paintDefaultCalc();
     renderRoute();
     applyFilters();
+    try { renderBenefits('region'); } catch (eB) {}
+    try { paintTmodeUI(); } catch (eT) {}
+    try { paintCardEtas(); } catch (eE) {}
     if (STATE.dhc && STATE.dhc.open) renderHubCard(STATE.dhc.district);
   }
   // 히어로 사진 랜덤 뽑기 — 사진 보유 장소 중 직전 사진(optional: skipId) 회피
@@ -1465,6 +1675,7 @@
   /* ═══════════ v4: 도시 거점 상세 카드 (#districtHubCard) ═══════════ */
   function paintDhcTabs() {
     var box = $('#dhcTabs'); if (!box || !STATE.dhc.open || !STATE.dhc.tabs) return;
+    box.setAttribute('aria-label', t('dhcTabsAria'));
     var tb = STATE.dhc.tabs, f = STATE.filters;
     var pet = !!f.pet, cat = f.cat;
     var order = ['all', 'spot', 'eat', 'stay', 'pet'];
@@ -1491,25 +1702,18 @@
     if (!noScroll) scrollToEl('#districtHubCard');
   }
   function hubSource() {
-    if (STATE.geo) return { lat: STATE.geo.lat, lng: STATE.geo.lng, name: t('hubSelfGeo'), key: 'geo', geo: true };
+    if (STATE.geo) return { lat: STATE.geo.lat, lng: STATE.geo.lng, name: t('etaGeoName'), key: 'geo', geo: true };
     if (STATE.itinDetail && STATE.itinDetail.origin && STATE.itinDetail.origin !== 'all') {
       var od = districtOf(STATE.itinDetail.origin);
-      if (od && od.center) return { lat: od.center[0], lng: od.center[1], name: t('hubSelfOrigin', districtLabel(od)), key: 'o:' + od.id };
+      if (od && od.center) return { lat: od.center[0], lng: od.center[1], name: districtLabel(od), key: 'o:' + od.id };
     }
     return null;
   }
-  function hubEtaParts() {
-    var snap = STATE.dhc.eta; if (!snap) return null;
-    var src = hubSource(); if (!src || snap.key !== src.key) return null;
-    var ride = snap.walk ? t('hubEtaWalk', durTxt(snap.min)) : t('hubEtaDrive', durTxt(snap.min));
-    var km = (snap.km >= 100 ? Math.round(snap.km) : Math.round(snap.km * 10) / 10) + 'km';
-    var note = snap.src === 'osrm' ? t('hubEtaOsrm') : t('hubEtaEst');
-    return { srcName: src.name, ride: ride, km: km, note: note };
-  }
   function etaNoteText() {
-    var snap = STATE.dhc.eta;
-    if (!snap) return t('hubEtaModesNote');
-    return snap.walk ? t('hubEtaWalkNote') : t('hubEtaDriveNote');
+    var m = tmodeNow();
+    if (m === 'bus') return t('tmodeLiveNote');
+    if (m === 'walk') return t('tmodeWalkNote');
+    return t('hubEtaModesNote');
   }
   function paintMapHubEta() {
     var el = $('#mapHubEta'); if (!el) return;
@@ -1517,13 +1721,10 @@
     var d = STATE.dhc.district ? districtOf(STATE.dhc.district) : null;
     if (!d || !d.hub || !STATE.dhc.open) { el.hidden = true; el.textContent = ''; if (noteEl) { noteEl.hidden = true; noteEl.textContent = ''; } return; }
     el.hidden = false;
-    var parts = hubEtaParts();
-    if (!parts) {
-      el.textContent = t('hubEtaNeedGeo');
-      if (noteEl) { noteEl.textContent = t('hubEtaModesNote'); noteEl.hidden = false; }
-      return;
-    }
-    el.textContent = t('hubMapEta', parts.srcName, hubNameOf(d, d.hub), parts.ride + ' · ' + parts.km);
+    var txEl = $('#dhcEtaTx');
+    var txt = txEl ? (txEl.innerText || txEl.textContent || '') : t('etaUnset');
+    el.textContent = '📍 ' + hubNameOf(d, d.hub) + ' · ' + txt;
+    el.setAttribute('data-eta-state', txEl ? (txEl.getAttribute('data-eta-state') || '') : '');
     if (noteEl) { noteEl.textContent = etaNoteText(); noteEl.hidden = false; }
   }
   function paintHubEta(fetchToo) {
@@ -1535,26 +1736,36 @@
     var src = hubSource();
     if (!src) {
       STATE.dhc.eta = null;
-      tx.textContent = t('hubEtaNeedGeo');
-      if (noteEl) noteEl.textContent = t('hubEtaModesNote');
+      var st0 = distSource().state;   /* unset / pending / fail */
+      tx.textContent = t(st0 === 'pending' ? 'etaPending' : (st0 === 'fail' ? 'etaFail' : 'etaUnset'));
+      tx.setAttribute('data-eta-state', st0);
+      if (noteEl) noteEl.textContent = st0 === 'fail' ? t('hubEtaDenied') : t('hubEtaNeedGeo');
       if (locBtn) locBtn.hidden = false;
       paintMapHubEta();
       return;
     }
     if (locBtn) locBtn.hidden = true;
     var hub = d.hub;
+    if (hub.lat == null || hub.lng == null || hub.lat === '' || hub.lng === '' || !isFinite(Number(hub.lat)) || !isFinite(Number(hub.lng))) {
+      STATE.dhc.eta = null;
+      tx.textContent = t('etaFail');
+      tx.setAttribute('data-eta-state', 'fail');
+      if (noteEl) noteEl.textContent = t('hubEtaModesNote');
+      paintMapHubEta();
+      return;
+    }
     if (!(STATE.dhc.eta && STATE.dhc.eta.key === src.key && STATE.dhc.eta.district === d.id && STATE.dhc.eta.src === 'osrm')) {
       var dist = haversine(src, hub);
-      if (dist < 2) {
-        STATE.dhc.eta = { district: d.id, key: src.key, src: 'est', km: dist, min: Math.max(1, Math.round(dist / 4.5 * 60)), walk: true };
-      } else {
-        var roadKm = dist * 1.3;
-        STATE.dhc.eta = { district: d.id, key: src.key, src: 'est', km: roadKm, min: roadKm / 55 * 60 + 4, walk: false };
-      }
-      if (fetchToo && src.geo && STATE.dhc.eta.src !== 'osrm' && !STATE.dhc.eta.walk) fetchHubOsrm(src, hub, d);
+      STATE.dhc.eta = { district: d.id, key: src.key, src: 'est', km: dist * 1.3, osrmKm: null, osrmMin: null };
+      if (fetchToo && src.geo) fetchHubOsrm(src, hub, d);
     }
-    var parts = hubEtaParts();
-    if (parts) tx.textContent = '📍 ' + parts.srcName + ' → ' + hubNameOf(d, hub) + ' · ' + parts.ride + ' (' + parts.km + ', ' + parts.note + ')';
+    var snap = STATE.dhc.eta;
+    var e = legEstimates(haversine(src, hub));
+    var carMin = snap.osrmMin != null ? snap.osrmMin : e.carMin;
+    var km = snap.osrmKm != null ? snap.osrmKm : e.carKm;
+    var out = etaDoneText(src.name, km, carMin, e.busMin, e.walkMin);
+    tx.innerHTML = '<span class="pe-main">' + esc(out.main) + '</span> · <span class="pe-sub">' + esc(out.sub) + '</span>';
+    tx.setAttribute('data-eta-state', 'done');
     if (noteEl) noteEl.textContent = etaNoteText();
     paintMapHubEta();
   }
@@ -1571,7 +1782,7 @@
         if (seq !== STATE.dhc.seq || STATE.dhc.district !== d.id) return;
         if (!j || !j.routes || !j.routes[0]) throw new Error('no route');
         var rt = j.routes[0];
-        STATE.dhc.eta = { district: d.id, key: src.key, src: 'osrm', km: rt.distance / 1000, min: rt.duration / 60, walk: false };
+        STATE.dhc.eta = { district: d.id, key: src.key, src: 'osrm', km: rt.distance / 1000, osrmKm: rt.distance / 1000, osrmMin: rt.duration / 60 };
         paintHubEta(false);
       }).catch(function () { clearTimeout(to); /* 추정치 유지 */ });
   }
@@ -1605,12 +1816,8 @@
     $('#dhcHubIco').textContent = HUB_ICON[kind] || '🚉';
     $('#dhcHubName').textContent = hubNameOf(d, hub);
     var meta = STATE.sidos.filter(function (s) { return s.id === STATE.regionId; })[0] || {};
-    // v4h: 길찾기 3종 모두 대중교통(transit) — GPS 현위치가 있으면 실제 좌표 출발
-    var tu = transitUrls({ lat: hub.lat, lng: hub.lng, name: hubNameOf(d, hub) });
-    var nv = $('#dhcDirNv'), kk = $('#dhcDirKk'), gg = $('#dhcDirGg');
-    if (nv) { nv.href = tu.naver; nv.textContent = t('dirNv'); nv.setAttribute('aria-label', t('dNaver')); nv.setAttribute('data-mode', 'transit'); }
-    if (kk) { kk.href = tu.kakao; kk.textContent = t('dirKk'); kk.setAttribute('aria-label', t('dKakao')); kk.setAttribute('data-mode', 'transit'); }
-    if (gg) { gg.href = tu.google; gg.textContent = t('dirGg'); gg.setAttribute('aria-label', t('dGoogle')); gg.setAttribute('data-mode', 'transit'); }
+    // v4i: 길찾기 3종이 현재 이동 수단(🚗/🚌/🚶)을 따라가고, GPS 현위치가 있으면 실제 좌표 출발
+    paintHubDirLinks();
     // v4h: 거점 유형별 외국인 친화 대중교통 요약 · 공식 예매처 · 현위치 출발 상태
     card.setAttribute('data-hub-kind', kind);
     var tr = HUB_TRANSIT[kind] || HUB_TRANSIT.bus;
@@ -1719,7 +1926,7 @@
     $$('#itinDetail [data-dw]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-dw') === d.weather)); });
     $$('#itinDetail [data-dspan]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-dspan') === String(d.span))); });
     $$('#itinDetail [data-dtheme]').forEach(function (b) { b.setAttribute('aria-pressed', String((d.themes || []).indexOf(b.getAttribute('data-dtheme')) >= 0)); });
-    $$('#itinDetail [data-dt]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-dt') === d.transport)); });
+    $$('#itinDetail [data-dt]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-dt') === tmodeNow())); });
     $$('#itinDetail [data-dp]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-dp') === String(d.people))); });
     $$('#itinDetail [data-db]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-db') === d.budget)); });
     $$('#itinDetail [data-dage]').forEach(function (b) { b.setAttribute('aria-pressed', String((d.ages || []).indexOf(b.getAttribute('data-dage')) >= 0)); });
@@ -2330,6 +2537,7 @@
     var ytQ = encodeURIComponent(p.name + (STATE.region ? ' ' + (STATE.region.name.ko || '') : '') + ' 여행');
     var igQ = encodeURIComponent(p.name.replace(/\s+/g, ''));
     var urls = dirUrls(p);
+    var tmv = tmodeNow(), tmlabel = tmodeLabel(tmv), umode = tmodeUrlMode(tmv);
     var bookUrl = p.website || p.mapsUrl || p.link || urls.naver;
     var parkHtml = p.parking ? '<div class="pcard-parking">🅿️ ' + esc(parkingText(p)) + '</div>' : '';
     return '<article class="pcard' + (STATE.selectedId === p.id ? ' sel' : '') + '" data-id="' + esc(p.id) + '" style="--cc:' + m.color + '">' +
@@ -2344,6 +2552,7 @@
           (rating ? '<span class="sep">·</span><span>' + esc(rating) + '</span>' : '') + '</div>' +
         '<p class="pcard-sum">' + esc(sum) + '</p>' +
         '<div class="pcard-facts">' + facts.map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + '</div>' +
+        '<div class="pcard-eta" data-leg="1" data-eta-state="unset" data-eta-mode="car" aria-live="polite"></div>' +
         parkHtml +
         '<div class="pcard-actions">' +
           '<button class="btn cta js-detail" type="button">' + (l === 'ko' ? '상세' : l === 'en' ? 'Details' : l === 'ja' ? '詳細' : '详情') + '</button>' +
@@ -2352,9 +2561,10 @@
           '<button class="btn ghost sm edit-btn js-inquiry" type="button" data-id="' + esc(p.id) + '">' + esc(t('cardEdit')) + '</button>' +
         '</div>' +
         '<div class="pcard-dirs">' +
-          '<a class="dir-link nv" data-mode="transit" href="' + esc(urls.naver) + '" target="_blank" rel="noopener" aria-label="' + esc(t('dNaver')) + '" title="' + esc(t('dNaver')) + '">' + esc(t('dirNv')) + '</a>' +
-          '<a class="dir-link kk" data-mode="transit" href="' + esc(urls.kakao) + '" target="_blank" rel="noopener" aria-label="' + esc(t('dKakao')) + '" title="' + esc(t('dKakao')) + '">' + esc(t('dirKk')) + '</a>' +
-          '<a class="dir-link gg" data-mode="transit" href="' + esc(urls.google) + '" target="_blank" rel="noopener" aria-label="' + esc(t('dGoogle')) + '" title="' + esc(t('dGoogle')) + '">' + esc(t('dirGg')) + '</a>' +
+          '<span class="pcard-dirmode">' + esc(tmlabel) + '</span>' +
+          '<a class="dir-link nv" data-mode="' + esc(umode) + '" href="' + esc(urls.naver) + '" target="_blank" rel="noopener" aria-label="' + esc(dirAria('dirNv', tmv)) + '" title="' + esc(dirAria('dirNv', tmv)) + '">' + esc(t('dirNv')) + '</a>' +
+          '<a class="dir-link kk" data-mode="' + esc(umode) + '" href="' + esc(urls.kakao) + '" target="_blank" rel="noopener" aria-label="' + esc(dirAria('dirKk', tmv)) + '" title="' + esc(dirAria('dirKk', tmv)) + '">' + esc(t('dirKk')) + '</a>' +
+          '<a class="dir-link gg" data-mode="' + esc(umode) + '" href="' + esc(urls.google) + '" target="_blank" rel="noopener" aria-label="' + esc(dirAria('dirGg', tmv)) + '" title="' + esc(dirAria('dirGg', tmv)) + '">' + esc(t('dirGg')) + '</a>' +
           '<a class="icon-sns" data-sns="youtube" href="https://www.youtube.com/results?search_query=' + ytQ + '" target="_blank" rel="noopener" aria-label="' + esc(t('dSnsYt')) + '" title="' + esc(t('dSnsYt')) + '"><svg class="sns-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-yt"/></svg></a>' +
           '<a class="icon-sns" data-sns="instagram" href="https://www.instagram.com/explore/tags/' + igQ + '/" target="_blank" rel="noopener" aria-label="' + esc(t('dSnsIg')) + '" title="' + esc(t('dSnsIg')) + '"><svg class="sns-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-ig"/></svg></a>' +
         '</div>' +
@@ -2376,6 +2586,7 @@
     } else more.hidden = true;
     var lm = $('#listMeta');
     if (lm) lm.textContent = (STATE.lang === 'ko' ? slice.length + ' / ' + list.length + '곳' : STATE.lang === 'en' ? slice.length + ' of ' + list.length : STATE.lang === 'ja' ? slice.length + ' / ' + list.length + 'か所' : slice.length + ' / ' + list.length + '处');
+    try { paintCardEtas(); } catch (e) {}
   }
   function lText(k, n) {
     var l = STATE.lang;
@@ -2408,22 +2619,28 @@
       if (d) hb.textContent = STATE.route.indexOf(hubRouteId(d)) >= 0 ? t('hubInRoute') : t('hubAddRoute');
     }
   }
-  function routeDistanceEst() {
-    var km = 0;
+  function routeDistanceEst(mode) {
+    mode = mode || tmodeNow();
+    var km = 0, min = 0, legs = [];
     for (var i = 0; i < STATE.route.length - 1; i++) {
       var a = SIDO_PLACE(STATE.route[i]), b = SIDO_PLACE(STATE.route[i + 1]);
-      if (a && b) km += haversine(a, b) * 1.3;
+      if (!a || !b) continue;
+      var e = legEstimates(haversine(a, b));
+      var l = mode === 'walk' ? { km: e.walkKm, min: e.walkMin } : (mode === 'bus' ? { km: e.busKm, min: e.busMin } : { km: e.carKm, min: e.carMin });
+      km += l.km; min += l.min; legs.push(l);
     }
-    return { km: km, min: km / 50 * 60 + Math.max(0, STATE.route.length - 2) * 3 };
+    return { km: km, min: min, legs: legs };
   }
   function calcRoute() {
     var seq = ++STATE.routeSeq;
     if (STATE.routeTimer) clearTimeout(STATE.routeTimer);
     if (STATE.route.length < 2) { STATE.routeData = null; renderRoute(); if (STATE.region) renderMap(); return; }
-    var est = routeDistanceEst();
-    STATE.routeData = { src: 'est', km: est.km, min: est.min, geom: null, legs: null };
+    var mode = tmodeNow();
+    var est = routeDistanceEst(mode);
+    STATE.routeData = { src: 'est', mode: mode, km: est.km, min: est.min, geom: null, legs: est.legs };
     renderRoute();
     if (STATE.region) renderMap();
+    if (mode !== 'car') return;   /* OSRM은 자가용 도로 경로만 — 대중교통·도보는 직선거리 추정 */
     if (!/^https?:$/.test(location.protocol) || !window.fetch) return;
     var coords = STATE.route.map(function (id) { var p = SIDO_PLACE(id); return p.lng.toFixed(5) + ',' + p.lat.toFixed(5); }).join(';');
     var ctrl = window.AbortController ? new AbortController() : null;
@@ -2432,11 +2649,11 @@
       .then(function (r) { if (!r.ok) throw new Error('osrm ' + r.status); return r.json(); })
       .then(function (j) {
         clearTimeout(to);
-        if (seq !== STATE.routeSeq) return;
+        if (seq !== STATE.routeSeq || tmodeNow() !== 'car') return;
         if (!j || !j.routes || !j.routes[0]) throw new Error('no route');
         var rt = j.routes[0];
         STATE.routeData = {
-          src: 'osrm', km: rt.distance / 1000, min: rt.duration / 60,
+          src: 'osrm', mode: 'car', km: rt.distance / 1000, min: rt.duration / 60,
           geom: rt.geometry && rt.geometry.coordinates, legs: (rt.legs || []).map(function (l) { return { km: l.distance / 1000, min: l.duration / 60 }; })
         };
         renderRoute(); if (STATE.region) renderMap();
@@ -2465,8 +2682,10 @@
             return '<span>' + esc(t('routeLeg', a ? nameOf(a) : '', b ? nameOf(b) : '', l.km.toFixed(1), durTxt(l.min))) + '</span>';
           }).join('') + '</div>';
         }
-        sum.innerHTML = '<div><b>' + esc(t('routeSummary', rd.km.toFixed(1), durTxt(rd.min), STATE.route.length)) + '</b></div>' + legsHtml +
-          '<div class="route-src">' + esc(rd.src === 'osrm' ? t('routeSourceOSRM') : t('routeSourceEst')) + '</div>';
+        var rmode = rd.mode || 'car';
+        var rsrc = rd.src === 'osrm' ? t('routeSourceOSRM') : (rmode === 'bus' ? t('routeSourceBus') : (rmode === 'walk' ? t('routeSourceWalk') : t('routeSourceEst')));
+        sum.innerHTML = '<div><b>' + esc(tmodeLabel(rmode) + ' · ' + t('routeSummary', rd.km.toFixed(1), durTxt(rd.min), STATE.route.length)) + '</b></div>' + legsHtml +
+          '<div class="route-src">' + esc(rsrc) + '</div>';
       }
     } else { sum.hidden = true; sum.innerHTML = ''; }
     paintMapRouteUI();
@@ -2589,13 +2808,14 @@
       var out0 = $('#itinOut'); out0.hidden = false; out0.innerHTML = '<p class="muted small">' + esc(t('itinNoData')) + '</p>';
       STATE.itinIds = []; STATE.itinData = null; updateState({ itinLen: 0 }); renderMap(); return;
     }
-    // 이동 수단 · 출발 시각
-    var startMin = 9 * 60, speed = 50, moveExtra = 4, distMul = 1.3;
+    // 이동 수단(v4i: STATE.transport 3종 공용) · 출발 시각
+    var startMin = 9 * 60, speed = 55, moveExtra = 4, distMul = 1.3;
+    var trMode = tmodeNow();
+    if (trMode === 'bus') { speed = 28; moveExtra = 10; distMul = 1.4; }
+    else if (trMode === 'walk') { speed = 4.2; moveExtra = 1; distMul = 1.15; }
     if (det) {
       var mstart = /^(\d{1,2}):(\d{2})$/.exec(det.startTime || '');
       if (mstart) startMin = parseInt(mstart[1], 10) * 60 + parseInt(mstart[2], 10);
-      if (det.transport === 'bus') { speed = 30; moveExtra = 12; distMul = 1.4; }
-      else if (det.transport === 'walk') { speed = 4.5; moveExtra = 1; distMul = 1.15; }
     }
     var usedMeals = {};
     var dayArr = [], flat = [], totalKm = 0, totalMin = 0, seq = 0;
@@ -2631,7 +2851,7 @@
     try { if (STATE.regionId) LS.set('jd.itin.v1.' + STATE.regionId, { ids: flat.slice(), at: new Date().toISOString().slice(0, 16).replace('T', ' '), mode: STATE.itinMode, days: days }); } catch (e) {}
     var spanTxt = days === 0 ? t('itinDayTrip') : (days === 1 ? (l === 'ko' ? '1박 2일' : l === 'en' ? '1 night 2 days' : l === 'ja' ? '1泊2日' : '1晚2天') : (l === 'ko' ? '2박 3일' : l === 'en' ? '2 nights 3 days' : l === 'ja' ? '2泊3日' : '2晚3天'));
     var html = '<div class="itin-total">' + esc(t('itinSummary', spanTxt, flat.length, totalKm.toFixed(1), durTxt(totalMin))) + '</div>';
-    var trMode = det ? det.transport : 'car';
+    var trMode = tmodeNow();
     html += '<div class="itin-note" id="itinNote">' + esc(t(trMode === 'bus' ? 'itinNoteBus' : trMode === 'walk' ? 'itinNoteWalk' : 'itinNoteCar')) + '</div>';
     dayArr.forEach(function (day, di) {
       html += '<div class="itin-day"><div class="itin-day-h"><span>' + esc(t('itinDay', di + 1)) + '</span><span>' + (STATE.lang === 'ko' ? '이동 ' + day.km.toFixed(1) + 'km' : '↔ ' + day.km.toFixed(1) + ' km') + '</span></div>';
@@ -2684,10 +2904,6 @@
   }
 
   /* ═══════════ 15. 상세 모달 ═══════════ */
-  function dirUrls(p) {
-    // v4h: 장소 카드·상세 길찾기는 모두 대중교통(transit) 기준 · GPS 현위치가 있으면 출발지로 사용
-    return transitUrls({ lat: p.lat, lng: p.lng, name: nameOf(p) });
-  }
   function openDetail(id) {
     var p = SIDO_PLACE(id); if (!p) return;
     var l = STATE.lang, m = catOf(p), trust = p.trust || 'yellow';
@@ -2713,6 +2929,9 @@
     var igQ = encodeURIComponent(p.name.replace(/\s+/g, ''));
     var inRoute = STATE.route.indexOf(id) >= 0;
     var bookUrl = p.website || p.mapsUrl || p.link || urls.naver;
+    var tmv = tmodeNow();
+    var dModeSeg = '<div class="tmode-seg detail-tmode" id="detailModeSeg" role="group" aria-label="' + esc(t('tmodeTitle')) + '">' +
+      TMODES.map(function (m0) { return '<button type="button" data-tmode="' + m0 + '" aria-pressed="' + (m0 === tmv) + '">' + esc(t('tmode' + tmodeCap(m0))) + '</button>'; }).join('') + '</div>';
     var html = '<div class="detail-hero" style="--cc:' + m.color + '">' + media +
       '<button class="modal-x" type="button" data-close="detailModal" aria-label="' + esc(t('dClose')) + '">✕</button>' +
       '<div class="pcard-badges"><span class="badge cat">' + m.emoji + ' ' + esc(m[l] || m.ko) + '</span>' + (p.pet ? '<span class="badge">🐶</span>' : '') + '</div></div>' +
@@ -2725,11 +2944,15 @@
       '<p class="detail-sum">' + esc(summaryOf(p)) + '</p>' +
       '<dl class="detail-facts">' + facts.join('') + '</dl>' +
       '<p class="detail-trust">' + TRUST[trust].emoji + ' ' + esc(trust === 'green' ? t('trustGreenD') : trust === 'yellow' ? t('trustYellowD') : t('trustWhiteD')) + '</p>' +
+      '<div class="detail-dirbox">' +
+        '<div class="detail-dirhead"><span class="dir-mode-label" id="detailModeLabel">' + esc(t('dirModeLabel_' + tmv)) + '</span>' + dModeSeg + '</div>' +
+        '<p class="detail-mode-note" id="detailModeNote">' + esc(t(tmv === 'bus' ? 'tmodeLiveNote' : (tmv === 'walk' ? 'tmodeWalkNote' : 'tmodeCarNote'))) + '</p>' +
+      '</div>' +
       '<div class="detail-actions">' +
         '<button class="btn cta js-route" type="button" data-id="' + esc(p.id) + '">' + (inRoute ? t('dInRoute') : t('dAddRoute')) + '</button>' +
-        '<a class="btn ghost" id="detailDirNv" data-mode="transit" href="' + urls.naver + '" target="_blank" rel="noopener">' + esc(t('dNaver')) + ' ↗</a>' +
-        '<a class="btn ghost" id="detailDirKk" data-mode="transit" href="' + urls.kakao + '" target="_blank" rel="noopener">' + esc(t('dKakao')) + ' ↗</a>' +
-        '<a class="btn ghost" id="detailDirGg" data-mode="transit" href="' + urls.google + '" target="_blank" rel="noopener">' + esc(t('dGoogle')) + ' ↗</a>' +
+        '<a class="btn ghost" id="detailDirNv" data-mode="' + esc(urls.mode) + '" href="' + urls.naver + '" target="_blank" rel="noopener" aria-label="' + esc(dirAria('dirNv', tmv)) + '">' + esc(t('dirNv')) + ' ↗</a>' +
+        '<a class="btn ghost" id="detailDirKk" data-mode="' + esc(urls.mode) + '" href="' + urls.kakao + '" target="_blank" rel="noopener" aria-label="' + esc(dirAria('dirKk', tmv)) + '">' + esc(t('dirKk')) + ' ↗</a>' +
+        '<a class="btn ghost" id="detailDirGg" data-mode="' + esc(urls.mode) + '" href="' + urls.google + '" target="_blank" rel="noopener" aria-label="' + esc(dirAria('dirGg', tmv)) + '">' + esc(t('dirGg')) + ' ↗</a>' +
         '<a class="btn ghost book-btn" href="' + esc(bookUrl) + '" target="_blank" rel="noopener">' + esc(t('cardBook')) + '</a>' +
         '<button class="btn ghost edit-btn js-inquiry" type="button" data-id="' + esc(p.id) + '">' + esc(t('cardEdit')) + '</button>' +
         '<button class="btn ghost" type="button" id="detailCopy">' + esc(t('dCopy')) + '</button>' +
@@ -2821,9 +3044,14 @@
     paintStatus();
     paintRouteDrawUI();
     paintMapPanUI();
+    paintThemeBtn();
+    paintTmodeUI();
+    renderAllBenefits();
     // 언어를 바꾸면 이전 언어로 떠 있던 토스트를 즉시 숨긴다 (EN/日/中 화면에 한글 토스트 잔존 방지)
     var tEl = $('#toast'); if (tEl) { tEl.hidden = true; clearTimeout(toastTimer); }
-    $('#langBtn').setAttribute('aria-label', lang === 'ko' ? '언어 바꾸기 (한국어/English/日本語/中文)' : 'Change language (한국어/English/日本語/中文)');
+    $('#langBtn').setAttribute('aria-label', lang === 'ko' ? t('langBtnAriaKo') : 'Change language');
+    var bh = $('#brandHome'); if (bh) bh.setAttribute('aria-label', BRAND[lang]);
+    var hsi = $('#hubSearchInput'); if (hsi) hsi.setAttribute('aria-label', t('hubSearchPh'));
     window.__JD_STATE.lang = lang;
     // 로딩 중·오류 상태 문구도 언어에 맞춰 즉시 갱신
     if (STATE.loading) paintRegionLoading();
@@ -3316,6 +3544,7 @@
     toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
     paintMapPanUI();
     bindV2();
+    bindV4i();
   }
 
   /* ═══════════ 18b. v2 기능 (글씨 크기 3단계·탭·반려견·거리·제보·내 여행·메뉴) ═══════════ */
@@ -3411,6 +3640,11 @@
       b.setAttribute('aria-pressed', String(s === size));
       b.setAttribute('aria-label', t(sizeKey('size', s) + 'Aria'));
       b.textContent = t(sizeKey('size', s));
+    });
+    // menu 사이즈 버튼 aria-label도 언어 반영
+    $$('#menuModal [data-menu^="size:"]').forEach(function (b) {
+      var s2 = b.getAttribute('data-menu').slice(5);
+      b.setAttribute('aria-label', t(sizeKey('size', s2) + 'Aria'));
     });
     // 헤더 🔍 버튼: 누르면 다음 단계로 순환 (큰 → 중간 → 작은 → 큰)
     var lb = $('#largeBtn');
@@ -3593,14 +3827,16 @@
     var nm = $('#nearMeBtn');
     if (nm) nm.addEventListener('click', function () {
       if (!navigator.geolocation) { toast(t('geoDenied')); return; }
+      STATE.geoStatus = 'pending'; refreshDistanceUI();
       navigator.geolocation.getCurrentPosition(function (pos) {
         STATE.geo = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+        STATE.geoStatus = 'ok';
         if (!STATE.filters.distKm) STATE.filters.distKm = 20;
         applyFilters(); renderDistChips(); renderPetChip(); renderCatTiles(); toast(t('geoOk'));
         if (STATE.dhc && STATE.dhc.open) renderHubCard(STATE.dhc.district);
         if (STATE.detailId && !$('#detailModal').hidden) paintDetailDirLinks(STATE.detailId);
-        if (STATE.dhc && STATE.dhc.open) paintHubEta(true);
-      }, function () { toast(t('geoDenied')); }, { timeout: 6000, maximumAge: 300000 });
+        refreshDistanceUI();
+      }, function () { STATE.geoStatus = STATE.geo ? 'ok' : 'fail'; refreshDistanceUI(); toast(t('geoDenied')); }, { timeout: 6000, maximumAge: 300000 });
     });
     var sm = $('#startMap'); if (sm) sm.addEventListener('click', function () { paintTabs('map'); scrollToEl('#mapCard'); toast(t('startMapToast')); });
     var si = $('#startItin'); if (si) si.addEventListener('click', function () { paintTabs('itin'); scrollToEl('#itinCard'); toast(t('startItinToast')); });
@@ -3616,7 +3852,7 @@
       var d = STATE.itinDetail;
       if (b.hasAttribute('data-dw')) d.weather = b.getAttribute('data-dw');
       else if (b.hasAttribute('data-dspan')) d.span = b.getAttribute('data-dspan');
-      else if (b.hasAttribute('data-dt')) d.transport = b.getAttribute('data-dt');
+      if (b.hasAttribute('data-dt')) { setTransport(b.getAttribute('data-dt')); return; }
       else if (b.hasAttribute('data-dp')) d.people = b.getAttribute('data-dp');
       else if (b.hasAttribute('data-db')) d.budget = b.getAttribute('data-db');
       else if (b.hasAttribute('data-dstart')) d.startTime = b.getAttribute('data-dstart');
@@ -3631,7 +3867,7 @@
       paintItinDetail();
     });
     var ds = $('#dStart'); if (ds) ds.addEventListener('change', function () { STATE.itinDetail.startTime = ds.value || '09:00'; paintItinDetail(); });
-    var dorg = $('#dOrigin'); if (dorg) dorg.addEventListener('change', function () { STATE.itinDetail.origin = dorg.value || 'all'; });
+    var dorg = $('#dOrigin'); if (dorg) dorg.addEventListener('change', function () { STATE.itinDetail.origin = dorg.value || 'all'; refreshDistanceUI(); });
     var tb = $('#tabbar');
     if (tb) tb.addEventListener('click', function (e) {
       var b = e.target.closest('[data-tab]'); if (!b) return;
@@ -3719,7 +3955,7 @@
       else if (!rd) { sumEl.hidden = false; sumEl.textContent = t('routeNeed2'); }
       else {
         sumEl.hidden = false;
-        sumEl.textContent = t('routeSumMap', rd.km.toFixed(1) + 'km', durTxt(rd.min), STATE.route.length);
+        sumEl.textContent = tmodeLabel(rd.mode || 'car') + ' · ' + t('routeSumMap', rd.km.toFixed(1) + 'km', durTxt(rd.min), STATE.route.length);
       }
     }
     if (reset) reset.hidden = !STATE.route.length;
@@ -3837,6 +4073,107 @@
       STATE.hub.q = ''; var _hi = $('#hubSearchInput'); if (_hi) _hi.value = '';
       renderHub(); paintStatusWeather(true); toast(t('reloadToast'));
     }
+  }
+
+  /* ═══════════ 18d. v4i: 이동 수단 3종 · 여행 혜택 및 업체 제휴 · 접근성 보강 ═══════════ */
+  function paintTmodeUI() {
+    var m = tmodeNow();
+    $$('.tmode-seg [data-tmode]').forEach(function (b) {
+      var v = b.getAttribute('data-tmode');
+      b.setAttribute('aria-pressed', String(v === m));
+      var lb = t('tmode' + tmodeCap(v));
+      if (b.textContent !== lb) b.textContent = lb;
+    });
+    $$('#itinDetail [data-dt]').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-dt') === m));
+    });
+    var now = $('#tmodeNow'); if (now) now.textContent = t('tmodeNow', tmodeLabel(m));
+    var tg = $('#tmodeTarget'); if (tg) tg.textContent = t('tmodeTarget_' + m);
+    var n1 = $('#tmodeNote'); if (n1) n1.textContent = t('tmodeLiveNote');
+    var n2 = $('#tmodeNote2'); if (n2) { n2.textContent = m === 'walk' ? t('tmodeWalkNote') : (m === 'car' ? t('tmodeCarNote') : ''); n2.hidden = m === 'bus'; }
+    var gb = $('#tmodeGeoBtn'); if (gb) gb.textContent = t('tmodeGeoBtn');
+    document.documentElement.setAttribute('data-tmode', m);
+    window.__JD_STATE.transport = m;
+  }
+  function setTransport(m) {
+    if (TMODES.indexOf(m) < 0) m = 'car';
+    STATE.transport = m; STATE.itinDetail.transport = m;
+    try { LS.set('jd.tmode.v1', m); } catch (e) {}
+    paintTmodeUI();
+    refreshDirLinks();
+    if (STATE.itinData) { try { buildItinerary(); } catch (e2) {} }
+    if (STATE.route.length >= 2) { try { calcRoute(); } catch (e3) {} }
+    if (STATE.dhc.open) paintHubEta(false);
+    try { paintCardEtas(); } catch (e4) {}
+    if (STATE.detailId && !$('#detailModal').hidden) paintDetailDirLinks(STATE.detailId);
+    updateState({});
+  }
+  var BENEFITS = {
+    hub: [
+      { k: 'partner', ic: '🏢', t: 'benefitPartnerT', d: 'benefitPartnerD', badge: 'live' },
+      { k: 'transit', ic: '🚆', t: 'benefitTransitT', d: 'benefitTransitD', badge: 'live' },
+      { k: 'booking', ic: '🛏️', t: 'benefitStayT', d: 'benefitStayD', badge: 'soon' },
+      { k: 'coupon', ic: '🎟️', t: 'benefitCouponT', d: 'benefitCouponD', badge: 'prep' }
+    ],
+    region: [
+      { k: 'partner', ic: '🏢', t: 'benefitPartnerT', d: 'benefitPartnerD', badge: 'live' },
+      { k: 'transit', ic: '🚆', t: 'benefitTransitT', d: 'benefitTransitD', badge: 'live' },
+      { k: 'staylist', ic: '🛏️', t: 'benefitStayListT', d: 'benefitStayListD', badge: 'live' },
+      { k: 'calc', ic: '🧮', t: 'benefitCalcT', d: 'benefitCalcD', badge: 'live' },
+      { k: 'booking', ic: '🛏️', t: 'benefitStayT', d: 'benefitStayD', badge: 'soon' },
+      { k: 'coupon', ic: '🎟️', t: 'benefitCouponT', d: 'benefitCouponD', badge: 'prep' }
+    ]
+  };
+  function renderBenefits(which) {
+    var hostId = which === 'region' ? 'regionBenefits' : 'hubBenefits';
+    var host = document.getElementById(hostId); if (!host) return;
+    var bodyId = hostId + 'Body', togId = hostId + 'Toggle';
+    var open = host.getAttribute('data-open') === '1';
+    var items = BENEFITS[which] || BENEFITS.hub;
+    var badge = { live: t('benefitBadgeLive'), soon: t('benefitBadgeSoon'), prep: t('benefitBadgePrep') };
+    host.setAttribute('aria-label', t('benefitsTitle'));
+    host.innerHTML = '<div class="benefits-head">' +
+      '<p class="sec-kicker">' + (which === 'region' ? '⑧ ' : '') + '<span>' + esc(t('benefitsKicker')) + '</span></p>' +
+      '<div class="benefits-trow"><h2 class="benefits-t" id="' + hostId + 'Title"><span aria-hidden="true">🎁</span> <span>' + esc(t('benefitsTitle')) + '</span></h2>' +
+      '<button type="button" class="btn ghost sm benefits-toggle" id="' + togId + '" aria-expanded="' + (open ? 'true' : 'false') + '" aria-controls="' + bodyId + '">' + esc(t(open ? 'benefitsClose' : 'benefitsOpen')) + '</button></div>' +
+      '<p class="benefits-sub">' + esc(t(which === 'region' ? 'benefitsSubRegion' : 'benefitsSubHub')) + '</p></div>' +
+      '<div class="benefits-body" id="' + bodyId + '"' + (open ? '' : ' hidden') + '>' +
+      '<div class="benefit-grid">' + items.map(function (it) {
+        return '<button type="button" class="benefit-card" data-benefit="' + it.k + '" data-which="' + which + '">' +
+          '<span class="benefit-ic" aria-hidden="true">' + it.ic + '</span>' +
+          '<span class="benefit-tx"><b>' + esc(t(it.t)) + '</b><small>' + esc(t(it.d)) + '</small></span>' +
+          '<span class="benefit-badge ' + it.badge + '">' + esc(badge[it.badge]) + '</span></button>';
+      }).join('') + '</div>' +
+      '<p class="benefits-note">' + esc(t('benefitsNote')) + '</p></div>';
+  }
+  function renderAllBenefits() { try { renderBenefits('hub'); } catch (e1) {} try { if (STATE.region) renderBenefits('region'); } catch (e2) {} }
+  function toggleBenefits(hostId) {
+    var host = document.getElementById(hostId); if (!host) return;
+    host.setAttribute('data-open', host.getAttribute('data-open') === '1' ? '0' : '1');
+    renderBenefits(hostId === 'regionBenefits' ? 'region' : 'hub');
+  }
+  function onBenefit(k) {
+    if (k === 'partner') { openPartner(); return; }
+    if (k === 'transit') { openTransitGuide(); return; }
+    if (k === 'calc') { if (STATE.region) scrollToEl('#calcCard'); else toast(t('needRegion')); return; }
+    if (k === 'staylist') {
+      if (!STATE.region) { toast(t('needRegion')); return; }
+      STATE.filters.cat = 'stay'; STATE.filters.pet = false; STATE.limit = 24;
+      applyFilters(); renderCatTiles(); renderPetChip(); scrollToEl('#listTitle'); return;
+    }
+    toast(t('benefitsToastSoon'));
+  }
+  function bindV4i() {
+    var tgb = $('#tmodeGeoBtn'); if (tgb) tgb.addEventListener('click', function () { requestGeo({}); });
+    document.addEventListener('click', function (e) {
+      var t = e.target; if (!t || !t.closest) return;
+      var tg = t.closest('.benefits-toggle');
+      if (tg) { var host = tg.closest('.benefits'); if (host) toggleBenefits(host.id); return; }
+      var bc = t.closest('.benefit-card');
+      if (bc) { onBenefit(bc.getAttribute('data-benefit')); return; }
+      var tm = t.closest('[data-tmode]');
+      if (tm) { setTransport(tm.getAttribute('data-tmode')); return; }
+    });
   }
 
   /* ═══════════ 19. 부팅 ═══════════ */

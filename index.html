@@ -58,7 +58,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
-<link rel="stylesheet" href="assets/app.css?v=4h">
+<link rel="stylesheet" href="assets/app.css?v=4i">
 <script type="application/ld+json" id="jd-jsonld">{"@context":"https://schema.org","@type":"WebApplication","name":"전국도착","alternateName":"Jeonguk Dochak","url":"https://sasu52ssong.github.io/jeonguk-dochak/","description":"대한민국 17개 시·도 여행을 한곳에서 — 지도 핀, 시군구·카테고리 필터, OSRM 도로 동선, 맞춤 일정, 경비 계산기.","applicationCategory":"TravelApplication","operatingSystem":"Web","inLanguage":["ko","en","ja","zh"]}</script>
 </head>
 <body>
@@ -98,7 +98,7 @@
     </a>
     <div class="top-actions">
       <button id="themeBtn" class="top-btn icon-btn" type="button" aria-label="다크/라이트 전환" title="다크/라이트">🌙</button>
-      <button id="reloadBtn" class="top-btn icon-btn" type="button" aria-label="새로고침" title="새로고침">↻</button>
+      <button id="reloadBtn" class="top-btn icon-btn" type="button" aria-label="새로고침" title="새로고침" data-i18n-aria="reloadAria" data-i18n-title="reloadAria">↻</button>
       <button id="largeBtn" class="top-btn icon-btn" type="button" aria-label="글씨 크기: 중간 글씨" title="글씨 크기" aria-pressed="true">🔍</button>
       <div class="lang-wrap">
         <button id="langBtn" class="top-btn lang-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="언어 바꾸기 (한국어/English/日本語/中文)">
@@ -111,7 +111,7 @@
           <button role="option" data-lang="zh">中文</button>
         </div>
       </div>
-      <button id="menuBtn" class="top-btn icon-btn" type="button" aria-label="메뉴" title="메뉴">☰</button>
+      <button id="menuBtn" class="top-btn icon-btn" type="button" aria-label="메뉴" title="메뉴" data-i18n-aria="menuBtnAria" data-i18n-title="menuBtnAria">☰</button>
     </div>
   </div>
 </header>
@@ -156,8 +156,8 @@
           <div class="search-row hub-search-row">
             <label class="search-box">
               <span aria-hidden="true">🔍</span>
-              <input id="hubSearchInput" type="search" autocomplete="off" inputmode="search" spellcheck="false" aria-label="시·도 검색" data-i18n-ph="hubSearchPh" placeholder="시·도·지역·별칭 검색">
-              <button id="hubSearchClear" class="x-btn" type="button" aria-label="검색 지우기" hidden>✕</button>
+              <input id="hubSearchInput" type="search" autocomplete="off" inputmode="search" spellcheck="false" aria-label="시·도 검색" data-i18n-aria="hubSearchPh" data-i18n-ph="hubSearchPh" placeholder="시·도·지역·별칭 검색">
+              <button id="hubSearchClear" class="x-btn" type="button" aria-label="검색 지우기" data-i18n-aria="hubSearchClearAria" hidden>✕</button>
             </label>
             <button id="hubSearchGo" class="btn cta search-go" type="button">🔍 <span data-i18n="searchGo">검색</span></button>
           </div>
@@ -188,7 +188,7 @@
       </div>
     </div>
     <div class="hub-head">
-      <div class="group-tabs" id="groupTabs" role="tablist" aria-label="권역"></div>
+      <div class="group-tabs" id="groupTabs" role="tablist" aria-label="권역" data-i18n-aria="groupTabsAria"></div>
       <p class="hub-hint" id="hubHint" data-i18n="hubHint">권역을 누르면 아래 시·도가 걸러집니다 · 시·도 카드를 누르면 바로 열립니다</p>
     </div>
     <div class="sido-grid" id="sidoGrid"></div>
@@ -210,6 +210,8 @@
         <p data-i18n="feat3D">핀을 눌러 동선을 담으면 실제 도로 거리·시간과 경로선을 지도 위에 그립니다. 응답이 없으면 직선 추정으로 자동 전환합니다.</p>
       </div>
     </div>
+    <!-- v4i ① 허브: 여행 혜택 및 업체 제휴 (접기/펼침) -->
+    <section class="benefits card" id="hubBenefits" data-open="0" aria-labelledby="hubBenefitsTitle"></section>
   </section>
 
   <!-- ═══ 선택한 시·도 ═══ -->
@@ -217,7 +219,7 @@
     <div class="region-bar">
       <button id="backHub" class="btn ghost sm">← <span data-i18n="backHub">17개 시·도 선택</span></button>
       <button id="regionTransitBtn" class="btn ghost sm region-transit-btn" type="button" data-i18n="transitGuideBtn">🚆 대중교통 가이드</button>
-      <div class="sido-quick" id="sidoQuick" aria-label="시·도 바로가기"></div>
+      <div class="sido-quick" id="sidoQuick" aria-label="시·도 바로가기" data-i18n-aria="sidoQuickAria"></div>
     </div>
 
     <div class="region-head" id="regionHead">
@@ -266,6 +268,25 @@
         <button id="startItin" class="qs-btn cta" type="button"><span aria-hidden="true">✨</span> <b data-i18n="quickItin">맞춤 일정 만들기</b></button>
       </div>
 
+      <!-- v4i ③ 이동 수단 3종 공용 선택 (일정·동선·거점·길찾기 전반에 적용) -->
+      <section class="tmode card" id="tmodeBar" aria-labelledby="tmodeTitle">
+        <div class="tmode-head">
+          <h2 class="tmode-t" id="tmodeTitle"><span aria-hidden="true">🧭</span> <span data-i18n="tmodeTitle">이동 수단</span></h2>
+          <span class="tmode-now" id="tmodeNow"></span>
+        </div>
+        <div class="tmode-row">
+          <div class="tmode-seg" id="tmodeSeg" role="group" aria-label="이동 수단" data-i18n-aria="tmodeTitle">
+            <button type="button" data-tmode="car" aria-pressed="true">🚗 자가용</button>
+            <button type="button" data-tmode="bus" aria-pressed="false">🚌 대중교통</button>
+            <button type="button" data-tmode="walk" aria-pressed="false">🚶 도보</button>
+          </div>
+          <button type="button" class="btn ghost sm tmode-geo-btn" id="tmodeGeoBtn">📍 현위치 다시 잡기</button>
+        </div>
+        <p class="tmode-dest" id="tmodeTarget"></p>
+        <p class="tmode-note" id="tmodeNote"></p>
+        <p class="tmode-note2" id="tmodeNote2"></p>
+      </section>
+
       <!-- 시·군·구 네이밍 칩 바 (첫 화면 가로 스크롤 · 누르면 해당 시·군으로 필터/스크롤) -->
       <section class="area-naming" id="areaNaming" aria-labelledby="areaNamingTitle">
         <div class="area-nh">
@@ -302,12 +323,18 @@
           <p class="dhc-transit-note" id="dhcTransitNote"></p>
         </div>
         <div class="dhc-dirs">
-          <span class="dir-transit-label" data-i18n="dirTransitLabel">🚌 대중교통 길찾기</span>
-          <a class="dir-link nv" id="dhcDirNv" target="_blank" rel="noopener" aria-label="네이버 대중교통 길찾기" data-mode="transit">네이버</a>
-          <a class="dir-link kk" id="dhcDirKk" target="_blank" rel="noopener" aria-label="카카오 대중교통 길찾기" data-mode="transit">카카오</a>
-          <a class="dir-link gg" id="dhcDirGg" target="_blank" rel="noopener" aria-label="Google Maps 대중교통 길찾기" data-mode="transit">구글</a>
+          <div class="tmode-seg dhc-tmode" id="dhcModeSeg" role="group" aria-label="이동 수단" data-i18n-aria="tmodeTitle">
+            <button type="button" data-tmode="car" aria-pressed="true">🚗 자가용</button>
+            <button type="button" data-tmode="bus" aria-pressed="false">🚌 대중교통</button>
+            <button type="button" data-tmode="walk" aria-pressed="false">🚶 도보</button>
+          </div>
+          <span class="dir-transit-label" id="dhcDirLabel">🚗 자가용 길찾기</span>
+          <a class="dir-link nv" id="dhcDirNv" target="_blank" rel="noopener" aria-label="네이버 자가용 길찾기" data-mode="car">네이버</a>
+          <a class="dir-link kk" id="dhcDirKk" target="_blank" rel="noopener" aria-label="카카오 자가용 길찾기" data-mode="car">카카오</a>
+          <a class="dir-link gg" id="dhcDirGg" target="_blank" rel="noopener" aria-label="Google Maps 자가용 길찾기" data-mode="car">구글</a>
           <button class="btn cta sm dhc-route-btn" id="dhcAddRoute" type="button">＋ 거점 동선 담기</button>
         </div>
+        <p class="dhc-mode-note" id="dhcModeNote"></p>
         <div class="dhc-geo-row">
           <span class="dhc-geo-state" id="dhcGeoState"></span>
           <button class="btn ghost sm dhc-geo-btn" id="dhcGeoBtn" type="button">📍 현위치 다시 잡기</button>
@@ -324,7 +351,7 @@
         <div class="top6-grid" id="top6Grid"></div>
       </section>
 
-      <div class="cat-tiles" id="catTiles" role="group" aria-label="카테고리 바로가기"></div>
+      <div class="cat-tiles" id="catTiles" role="group" aria-label="카테고리 바로가기" data-i18n-aria="catTilesAria"></div>
 
       <div class="controls card">
         <p class="sec-kicker" id="searchKicker">⑤ <span data-i18n="secSearch">장소 찾기 · 검색·필터</span></p>
@@ -332,14 +359,14 @@
           <label class="search-box">
             <span aria-hidden="true">🔍</span>
             <input id="searchInput" type="search" autocomplete="off" inputmode="search" spellcheck="false" aria-label="검색">
-            <button id="searchClear" class="x-btn" type="button" aria-label="검색 지우기" hidden>✕</button>
+            <button id="searchClear" class="x-btn" type="button" aria-label="검색 지우기" data-i18n-aria="searchClearAria" hidden>✕</button>
           </label>
-          <select id="sortSel" class="sort-sel" aria-label="정렬"></select>
+          <select id="sortSel" class="sort-sel" aria-label="정렬" data-i18n-aria="sortAria"></select>
         </div>
-        <div class="chip-scroll"><div class="chips" id="districtChips" role="group" aria-label="지역(시군구)"></div></div>
-        <div class="chip-scroll"><div class="chips" id="distChips" role="group" aria-label="거리 필터"></div></div>
-        <div class="chip-scroll"><div class="chips" id="catChips" role="group" aria-label="카테고리"></div></div>
-        <div class="chip-scroll"><div class="chips" id="petChips" role="group" aria-label="반려견 필터">
+        <div class="chip-scroll"><div class="chips" id="districtChips" role="group" aria-label="지역(시군구)" data-i18n-aria="districtChipsAria"></div></div>
+        <div class="chip-scroll"><div class="chips" id="distChips" role="group" aria-label="거리 필터" data-i18n-aria="distChipsAria"></div></div>
+        <div class="chip-scroll"><div class="chips" id="catChips" role="group" aria-label="카테고리" data-i18n-aria="catChipsAria"></div></div>
+        <div class="chip-scroll"><div class="chips" id="petChips" role="group" aria-label="반려견 필터" data-i18n-aria="petChipsAria">
           <button id="petChip" class="chip pet-chip" type="button" aria-pressed="false" data-i18n="petChip">🐶 반려견 동반</button>
           <button id="nearMeBtn" class="chip" type="button" aria-pressed="false" data-i18n="nearMe">📍 내 주변 거리</button>
         </div></div>
@@ -353,11 +380,11 @@
           <div class="map-toolbar">
             <div class="map-title" id="mapTitle">지도</div>
             <div class="map-btns">
-              <button id="mapLevelBack" class="map-btn level-back" type="button" aria-label="시·군·구 전체 지도로 돌아가기" title="전체 지도" hidden>←</button>
-              <button id="mapHubToggle" class="map-btn hub-toggle" type="button" aria-label="캐릭터 핀 보기/숨기기" aria-pressed="true" title="캐릭터 핀">🏷️</button>
-              <button id="mapZoomIn" class="map-btn" type="button" aria-label="확대">＋</button>
-              <button id="mapZoomOut" class="map-btn" type="button" aria-label="축소">－</button>
-              <button id="mapReset" class="map-btn" type="button" aria-label="지도 초기화">⌂</button>
+              <button id="mapLevelBack" class="map-btn level-back" type="button" aria-label="시·군·구 전체 지도로 돌아가기" title="전체 지도" data-i18n-aria="levelBackAria" data-i18n-title="levelBackAria" hidden>←</button>
+              <button id="mapHubToggle" class="map-btn hub-toggle" type="button" aria-label="캐릭터 핀 보기/숨기기" data-i18n-aria="hubPinToggle" aria-pressed="true" title="캐릭터 핀" data-i18n-title="hubPinToggle">🏷️</button>
+              <button id="mapZoomIn" class="map-btn" type="button" aria-label="확대" data-i18n-aria="mapZoomInAria">＋</button>
+              <button id="mapZoomOut" class="map-btn" type="button" aria-label="축소" data-i18n-aria="mapZoomOutAria">－</button>
+              <button id="mapReset" class="map-btn" type="button" aria-label="지도 초기화" data-i18n-aria="mapResetAria">⌂</button>
               <button id="mapPanToggle" class="map-btn pan-toggle" type="button" aria-label="지도 끌기 잠김 — 눌러서 한 손가락 이동 켜기" aria-pressed="false" title="지도 끌기 잠김"><span id="mapPanIcon" aria-hidden="true">🔒</span><span id="mapPanTx">이동</span></button>
             </div>
           </div>
@@ -393,7 +420,7 @@
           <div class="card itin-card" id="itinCard">
             <p class="sec-kicker" id="itinKicker">④ <span data-i18n="secItin">맞춤 일정 · 조건 추천</span></p>
             <h2 class="card-h"><span aria-hidden="true">✨</span> <span data-i18n="itinTitle">맞춤 일정</span></h2>
-            <div class="itin-mode" id="itinMode" role="tablist" aria-label="일정 모드">
+            <div class="itin-mode" id="itinMode" role="tablist" aria-label="일정 모드" data-i18n-aria="itinModeAria">
               <button type="button" role="tab" data-itinmode="simple" aria-pressed="true" data-i18n="itinSimple">간편</button>
               <button type="button" role="tab" data-itinmode="detail" aria-pressed="false" data-i18n="itinDetail">상세 01~09</button>
             </div>
@@ -403,23 +430,23 @@
               <div class="opt-row" id="itinWho" role="group"></div>
             </div>
             <div id="itinDetail" class="gwp-form" hidden>
-              <div class="gwp-field"><span class="gwp-lbl"><b>01</b> <span data-i18n="dOrigin">출발 위치</span></span><select id="dOrigin" class="gwp-sel" aria-label="출발 위치"></select></div>
+              <div class="gwp-field"><span class="gwp-lbl"><b>01</b> <span data-i18n="dOrigin">출발 위치</span></span><select id="dOrigin" class="gwp-sel" aria-label="출발 위치" data-i18n-aria="dOrigin"></select></div>
               <div class="gwp-field"><span class="gwp-lbl"><b>02</b> <span data-i18n="dWeather">오늘 날씨</span></span>
-                <div class="gwp-chips" role="group" aria-label="날씨">
+                <div class="gwp-chips" role="group" aria-label="날씨" data-i18n-aria="dWeather">
                   <button class="gwp-chip" type="button" data-dw="clear" aria-pressed="true" data-i18n="w_clear">☀️ 맑음</button>
                   <button class="gwp-chip" type="button" data-dw="rain" aria-pressed="false" data-i18n="w_rain">🌨️ 눈·비 — 실내 우선</button>
                   <button class="gwp-chip" type="button" data-dw="cold" aria-pressed="false" data-i18n="w_cold">🥶 한파 — 실내 우선</button>
                 </div>
               </div>
               <div class="gwp-field"><span class="gwp-lbl"><b>03</b> <span data-i18n="dSpan">기간</span></span>
-                <div class="gwp-chips" role="group" aria-label="기간">
+                <div class="gwp-chips" role="group" aria-label="기간" data-i18n-aria="dSpan">
                   <button class="gwp-chip" type="button" data-dspan="0" aria-pressed="false" data-i18n="day_0">☀️ 당일</button>
                   <button class="gwp-chip" type="button" data-dspan="1" aria-pressed="true" data-i18n="day_1">🌙 1박 2일</button>
                   <button class="gwp-chip" type="button" data-dspan="2" aria-pressed="false" data-i18n="day_2">🗓 2박 3일</button>
                 </div>
               </div>
               <div class="gwp-field"><span class="gwp-lbl"><b>04</b> <span data-i18n="dTheme">여행 취향</span> <small>(<span data-i18n="multi">복수 선택</span>)</small></span>
-                <div class="gwp-chips" role="group" aria-label="여행 취향">
+                <div class="gwp-chips" role="group" aria-label="여행 취향" data-i18n-aria="dTheme">
                   <button class="gwp-chip" type="button" data-dtheme="any" aria-pressed="true" data-i18n="th_all">전체</button>
                   <button class="gwp-chip" type="button" data-dtheme="nature" aria-pressed="false" data-i18n="th_nature">🌊 자연·바다</button>
                   <button class="gwp-chip" type="button" data-dtheme="history" aria-pressed="false" data-i18n="th_history">🏛 역사·문화</button>
@@ -430,14 +457,15 @@
                 </div>
               </div>
               <div class="gwp-field"><span class="gwp-lbl"><b>05</b> <span data-i18n="dTransport">이동 수단</span></span>
-                <div class="gwp-chips" role="group" aria-label="이동 수단">
-                  <button class="gwp-chip" type="button" data-dt="car" aria-pressed="true" data-i18n="t_car">🚗 자동차</button>
+                <div class="gwp-chips" role="group" aria-label="이동 수단" data-i18n-aria="dTransport">
+                  <button class="gwp-chip" type="button" data-dt="car" aria-pressed="true" data-i18n="t_car">🚗 자가용</button>
                   <button class="gwp-chip" type="button" data-dt="bus" aria-pressed="false" data-i18n="t_bus">🚌 대중교통</button>
                   <button class="gwp-chip" type="button" data-dt="walk" aria-pressed="false" data-i18n="t_walk">🚶 도보</button>
                 </div>
+                <p class="tmode-mini-note" data-i18n="tmodeLiveNote">🚌 대중교통: 실시간 환승·배차 간격은 3.0 API 연동 예정 (길찾기 앱에서 실시간 확인)</p>
               </div>
               <div class="gwp-field"><span class="gwp-lbl"><b>06</b> <span data-i18n="dPeople">여행 인원</span></span>
-                <div class="gwp-chips" role="group" aria-label="여행 인원">
+                <div class="gwp-chips" role="group" aria-label="여행 인원" data-i18n-aria="dPeople">
                   <button class="gwp-chip" type="button" data-dp="1" aria-pressed="false" data-i18n="p_1">1명</button>
                   <button class="gwp-chip" type="button" data-dp="2" aria-pressed="true" data-i18n="p_2">2명</button>
                   <button class="gwp-chip" type="button" data-dp="34" aria-pressed="false" data-i18n="p_34">3~4명</button>
@@ -445,23 +473,23 @@
                 </div>
               </div>
               <div class="gwp-field"><span class="gwp-lbl"><b>07</b> <span data-i18n="dBudget">예산 수준</span></span>
-                <div class="gwp-chips" role="group" aria-label="예산 수준">
+                <div class="gwp-chips" role="group" aria-label="예산 수준" data-i18n-aria="dBudget">
                   <button class="gwp-chip" type="button" data-db="save" aria-pressed="false" data-i18n="b_save">알뜰</button>
                   <button class="gwp-chip" type="button" data-db="normal" aria-pressed="true" data-i18n="b_normal">보통</button>
                   <button class="gwp-chip" type="button" data-db="rich" aria-pressed="false" data-i18n="b_rich">여유</button>
                 </div>
               </div>
               <div class="gwp-field"><span class="gwp-lbl"><b>08</b> <span data-i18n="dStart">출발 시각</span></span>
-                <div class="gwp-chips" role="group" aria-label="출발 시각">
+                <div class="gwp-chips" role="group" aria-label="출발 시각" data-i18n-aria="dStart">
                   <button class="gwp-chip" type="button" data-dstart="06:00" aria-pressed="false">🌅 06:00</button>
                   <button class="gwp-chip" type="button" data-dstart="09:00" aria-pressed="true">☀️ 09:00</button>
                   <button class="gwp-chip" type="button" data-dstart="12:00" aria-pressed="false">🌤️ 12:00</button>
                   <button class="gwp-chip" type="button" data-dstart="15:00" aria-pressed="false">🌇 15:00</button>
                 </div>
-                <input id="dStart" class="gwp-time" type="time" step="300" value="09:00" aria-label="출발 시각 직접 선택">
+                <input id="dStart" class="gwp-time" type="time" step="300" value="09:00" aria-label="출발 시각 직접 선택" data-i18n-aria="dStartAria">
               </div>
               <div class="gwp-field"><span class="gwp-lbl"><b>09</b> <span data-i18n="dAges">연령대</span> <small>(<span data-i18n="multi">복수 선택</span>)</small></span>
-                <div class="gwp-chips" role="group" aria-label="연령대">
+                <div class="gwp-chips" role="group" aria-label="연령대" data-i18n-aria="dAges">
                   <button class="gwp-chip" type="button" data-dage="infant" aria-pressed="false" data-i18n="a_infant">영유아</button>
                   <button class="gwp-chip" type="button" data-dage="kid" aria-pressed="true" data-i18n="a_kid">어린이</button>
                   <button class="gwp-chip" type="button" data-dage="teen" aria-pressed="false" data-i18n="a_teen">청소년</button>
@@ -520,6 +548,9 @@
           <li data-i18n="verify7">⑦ 한/영/일/중 번역</li>
         </ul>
       </div>
+
+      <!-- v4i ① 시·도 페이지: 여행 혜택 및 업체 제휴 (접기/펼침) -->
+      <section class="benefits card" id="regionBenefits" data-open="0" aria-labelledby="regionBenefitsTitle"></section>
     </div>
   </section>
 </main>
@@ -539,7 +570,7 @@
       <button id="partnerOpen" class="btn ghost sm" type="button"><span aria-hidden="true">🏢</span> <span data-i18n="partnerBtn">입점·제휴 신청</span></button>
     </div>
     <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다.</p>
-    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4h · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
+    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4i · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
   </div>
 </footer>
 
@@ -553,17 +584,17 @@
 <div id="partnerModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="partnerTitle">
   <div class="modal-back" data-close="partnerModal"></div>
   <div class="modal-panel">
-    <button class="modal-x" type="button" data-close="partnerModal" aria-label="닫기">✕</button>
+    <button class="modal-x" type="button" data-close="partnerModal" aria-label="닫기" data-i18n-aria="close">✕</button>
     <h2 id="partnerTitle" class="modal-h"><span aria-hidden="true">🏢</span> <span data-i18n="partnerTitle">입점·제휴 신청</span></h2>
     <p class="muted small" data-i18n="partnerDesc">업체 입점·광고·제휴를 원하시면 아래 내용을 보내 주세요. 접수 내용은 구글 시트(업체입점접수)로 전달됩니다.</p>
     <form id="partnerForm" class="form-grid" novalidate>
       <label><span data-i18n="pSido">시·도</span><select id="pSido" required></select></label>
       <label><span data-i18n="pName">업체명</span><input id="pName" type="text" required maxlength="60"></label>
-      <label><span data-i18n="pKind">업종</span><input id="pKind" type="text" maxlength="40" placeholder="숙소·맛집·카페·체험"></label>
+      <label><span data-i18n="pKind">업종</span><input id="pKind" type="text" maxlength="40" placeholder="숙소·맛집·카페·체험" data-i18n-ph="pKindPh"></label>
       <label><span data-i18n="pPerson">담당자</span><input id="pPerson" type="text" maxlength="40"></label>
       <label><span data-i18n="pPhone">연락처</span><input id="pPhone" type="tel" maxlength="30"></label>
       <label><span data-i18n="pEmail">이메일</span><input id="pEmail" type="email" maxlength="80"></label>
-      <label class="full"><span data-i18n="pProduct">희망 상품</span><input id="pProduct" type="text" maxlength="80" placeholder="입점·추천 노출·배너·축제 홍보"></label>
+      <label class="full"><span data-i18n="pProduct">희망 상품</span><input id="pProduct" type="text" maxlength="80" placeholder="입점·추천 노출·배너·축제 홍보" data-i18n-ph="pProductPh"></label>
       <label class="full"><span data-i18n="pMsg">문의 내용</span><textarea id="pMsg" rows="3" maxlength="500"></textarea></label>
       <div class="full form-actions">
         <button type="submit" class="btn cta" data-i18n="pSubmit">신청 보내기</button>
@@ -578,12 +609,12 @@
 <div id="adminModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="adminTitle">
   <div class="modal-back" data-close="adminModal"></div>
   <div class="modal-panel">
-    <button class="modal-x" type="button" data-close="adminModal" aria-label="닫기">✕</button>
+    <button class="modal-x" type="button" data-close="adminModal" aria-label="닫기" data-i18n-aria="close">✕</button>
     <h2 id="adminTitle" class="modal-h"><span aria-hidden="true">🔒</span> <span data-i18n="adminTitle">관리자 잠금</span></h2>
     <div id="adminLock">
       <p class="muted small" data-i18n="adminLockDesc">관리자 메뉴는 비밀번호로 잠겨 있습니다. 비밀번호는 저장되지 않고 SHA-256 해시로만 비교합니다.</p>
       <form id="adminForm" class="admin-form">
-        <input id="adminPw" type="password" inputmode="numeric" autocomplete="off" aria-label="관리자 비밀번호">
+        <input id="adminPw" type="password" inputmode="numeric" autocomplete="off" aria-label="관리자 비밀번호" data-i18n-aria="adminPwAria">
         <button type="submit" class="btn cta sm" data-i18n="unlock">열기</button>
       </form>
       <p id="adminWrong" class="err" hidden data-i18n="adminWrong">비밀번호가 맞지 않습니다.</p>
@@ -592,7 +623,7 @@
       <div class="admin-stats" id="adminStats"></div>
       <h3 class="admin-h" data-i18n="adminWebhook">구글 시트 입점 웹훅 URL</h3>
       <div class="admin-webhook">
-        <input id="webhookUrl" type="url" spellcheck="false" aria-label="웹훅 URL">
+        <input id="webhookUrl" type="url" spellcheck="false" aria-label="웹훅 URL" data-i18n-aria="adminWebhookAria">
         <div class="row">
           <button id="webhookSave" class="btn ghost sm" type="button" data-i18n="save">저장</button>
           <button id="webhookTest" class="btn ghost sm" type="button" data-i18n="test">연결 테스트</button>
@@ -611,7 +642,7 @@
 </div>
 
 <!-- 하단 5탭 바 -->
-<nav id="tabbar" class="tabbar" aria-label="하단 메뉴">
+<nav id="tabbar" class="tabbar" aria-label="하단 메뉴" data-i18n-aria="tabbarAria">
   <button type="button" data-tab="home" aria-current="true"><span class="ti" aria-hidden="true">🏠</span><span data-i18n="tabHome">홈</span></button>
   <button type="button" data-tab="map"><span class="ti" aria-hidden="true">🗺️</span><span data-i18n="tabMap">지도</span></button>
   <button type="button" data-tab="itin"><span class="ti" aria-hidden="true">🧭</span><span data-i18n="tabItin">맞춤 일정</span></button>
@@ -623,7 +654,7 @@
 <div id="inquiryModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="inquiryTitle">
   <div class="modal-back" data-close="inquiryModal"></div>
   <div class="modal-panel">
-    <button class="modal-x" type="button" data-close="inquiryModal" aria-label="닫기">✕</button>
+    <button class="modal-x" type="button" data-close="inquiryModal" aria-label="닫기" data-i18n-aria="close">✕</button>
     <h2 id="inquiryTitle" class="modal-h"><span aria-hidden="true">✏️</span> <span data-i18n="inquiryTitle">정보 수정·폐업 제보</span></h2>
     <p class="muted small" data-i18n="inquiryDesc">잘못된 정보나 폐업한 장소를 알려 주세요. 접수 내용은 이 기기에 저장되고 관리자 확인 후 반영됩니다.</p>
     <form id="inquiryForm" class="form-grid" novalidate>
@@ -644,7 +675,7 @@
 <div id="myTripModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="myTripTitle">
   <div class="modal-back" data-close="myTripModal"></div>
   <div class="modal-panel">
-    <button class="modal-x" type="button" data-close="myTripModal" aria-label="닫기">✕</button>
+    <button class="modal-x" type="button" data-close="myTripModal" aria-label="닫기" data-i18n-aria="close">✕</button>
     <h2 id="myTripTitle" class="modal-h"><span aria-hidden="true">🧳</span> <span data-i18n="myTripTitle">내 여행</span></h2>
     <div id="myTripBody" class="mytrip-body"></div>
   </div>
@@ -654,7 +685,7 @@
 <div id="menuModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="menuTitle">
   <div class="modal-back" data-close="menuModal"></div>
   <div class="modal-panel">
-    <button class="modal-x" type="button" data-close="menuModal" aria-label="닫기">✕</button>
+    <button class="modal-x" type="button" data-close="menuModal" aria-label="닫기" data-i18n-aria="close">✕</button>
     <h2 id="menuTitle" class="modal-h"><span aria-hidden="true">☰</span> <span data-i18n="menuTitle">메뉴</span></h2>
     <div class="menu-grid">
       <div class="menu-sec">
@@ -665,9 +696,9 @@
         <div class="size-menu" role="group" aria-labelledby="menuSizeLbl">
           <span class="muted small" id="menuSizeLbl" data-i18n="largeToggle">글씨 크기</span>
           <div class="row">
-            <button type="button" class="btn ghost sm" data-menu="size:big" aria-pressed="false" aria-label="큰 글씨로 보기">큰 글씨</button>
-            <button type="button" class="btn ghost sm" data-menu="size:mid" aria-pressed="true" aria-label="중간 글씨로 보기">중간 글씨</button>
-            <button type="button" class="btn ghost sm" data-menu="size:small" aria-pressed="false" aria-label="작은 글씨로 보기">작은 글씨</button>
+            <button type="button" class="btn ghost sm" data-menu="size:big" data-i18n-aria="sizeBigAria" aria-pressed="false" aria-label="큰 글씨로 보기">큰 글씨</button>
+            <button type="button" class="btn ghost sm" data-menu="size:mid" data-i18n-aria="sizeMidAria" aria-pressed="true" aria-label="중간 글씨로 보기">중간 글씨</button>
+            <button type="button" class="btn ghost sm" data-menu="size:small" data-i18n-aria="sizeSmallAria" aria-pressed="false" aria-label="작은 글씨로 보기">작은 글씨</button>
           </div>
         </div>
         <h3 data-i18n="menuLang">언어</h3>
@@ -705,15 +736,15 @@
 <div id="transitModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="transitTitle">
   <div class="modal-back" data-close="transitModal"></div>
   <div class="modal-panel transit-panel">
-    <button class="modal-x" type="button" data-close="transitModal" aria-label="닫기">✕</button>
+    <button class="modal-x" type="button" data-close="transitModal" aria-label="닫기" data-i18n-aria="close">✕</button>
     <h2 id="transitTitle" class="modal-h"><span aria-hidden="true">🚆</span> <span id="transitTitleTx" data-i18n="transitGuideText">대중교통 가이드</span></h2>
     <div id="transitBody" class="transit-body"></div>
   </div>
 </div>
 
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-<button id="toTop" class="to-top" type="button" aria-label="맨 위로" hidden>↑</button>
+<button id="toTop" class="to-top" type="button" aria-label="맨 위로" data-i18n-aria="toTopAria" hidden>↑</button>
 
-<script src="assets/app.js?v=4h"></script>
+<script src="assets/app.js?v=4i"></script>
 </body>
 </html>

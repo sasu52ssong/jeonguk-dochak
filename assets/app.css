@@ -1182,3 +1182,63 @@ body.jd-lg-touch .dhc-book-link, body.jd-lg-touch .tg-a, body.jd-lg-touch .tg-li
   .dhc-transit-links .dhc-guide-btn { width: 100%; justify-content: center; }
   .transit-card-btn { width: 100%; justify-content: center; }
 }
+
+/* ═══════════ v4i: 여행 혜택·업체 제휴 · 이동 수단 3종 · 거리 4단계 상태 ═══════════ */
+.benefits { margin-top: 16px; padding: 13px 14px; display: grid; gap: 6px; min-width: 0; }
+.benefits-head { display: grid; gap: 2px; min-width: 0; }
+.benefits-trow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 8px; }
+.benefits-t { font-family: var(--round); font-weight: 400; font-size: 16px; line-height: 1.3; color: var(--ink); display: flex; align-items: center; gap: 5px; overflow-wrap: anywhere; }
+.benefits-sub { font-size: 12px; line-height: 1.45; color: var(--ink-2); overflow-wrap: anywhere; }
+.benefits-toggle { flex: 0 0 auto; min-height: 32px; }
+.benefits-body { display: grid; gap: 8px; margin-top: 4px; min-width: 0; }
+.benefits-body[hidden] { display: none; }
+.benefit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 6px; }
+.benefit-card { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "ic tx" ". badge"; align-items: start; gap: 4px 8px; text-align: left; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); padding: 9px 10px; min-width: 0; cursor: pointer; color: var(--ink); font-family: inherit; }
+.benefit-card:hover { border-color: var(--teal); }
+.benefit-ic { grid-area: ic; font-size: 18px; line-height: 1.2; }
+.benefit-tx { grid-area: tx; display: grid; gap: 2px; min-width: 0; }
+.benefit-tx b { font-family: var(--round); font-weight: 400; font-size: 13.5px; line-height: 1.3; overflow-wrap: anywhere; }
+.benefit-tx small { font-size: 11.5px; line-height: 1.4; color: var(--ink-2); overflow-wrap: anywhere; }
+.benefit-badge { grid-area: badge; justify-self: start; display: inline-flex; align-items: center; font-size: 10.5px; line-height: 1.2; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--card); white-space: nowrap; }
+.benefit-badge.live { border-color: color-mix(in srgb, var(--teal) 55%, var(--line-2)); background: color-mix(in srgb, var(--teal) 16%, var(--card)); }
+.benefit-badge.soon { border-color: color-mix(in srgb, var(--gold) 55%, var(--line-2)); background: color-mix(in srgb, var(--gold) 14%, var(--card)); }
+.benefit-badge.prep { color: var(--muted); }
+.benefits-note { font-size: 11px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
+
+.tmode { margin-top: 10px; padding: 10px 12px; display: grid; gap: 6px; min-width: 0; }
+.tmode-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 8px; }
+.tmode-t { font-family: var(--round); font-weight: 400; font-size: 14.5px; line-height: 1.3; color: var(--ink); display: flex; align-items: center; gap: 5px; }
+.tmode-now { font-size: 11.5px; color: var(--muted); }
+.tmode-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; min-width: 0; }
+.tmode-seg { display: inline-flex; flex-wrap: wrap; gap: 2px; padding: 2px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--paper); max-width: 100%; min-width: 0; }
+.tmode-seg button { border: 0; background: transparent; border-radius: 999px; min-height: 34px; padding: 4px 10px; font-family: var(--round); font-size: 12.5px; line-height: 1.2; color: var(--ink-2); white-space: nowrap; cursor: pointer; }
+.tmode-seg button[aria-pressed="true"] { background: var(--teal); color: var(--teal-ink); font-weight: 400; }
+.tmode-geo-btn { min-height: 32px; padding: 3px 9px; font-size: 11.5px; }
+.tmode-dest { font-size: 12px; line-height: 1.45; color: var(--ink); overflow-wrap: anywhere; }
+.tmode-note { font-size: 11.5px; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
+.tmode-note2 { font-size: 11.5px; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
+.tmode-note2[hidden] { display: none; }
+.tmode-mini-note { margin-top: 4px; font-size: 10.5px; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
+.dhc-tmode { margin-bottom: 2px; }
+.dhc-tmode button { min-height: 30px; padding: 3px 8px; font-size: 11.5px; }
+.dhc-dirs .dir-transit-label { flex: 1 1 auto; }
+.dhc-mode-note { font-size: 11px; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
+
+.pcard-eta { font-size: 11.5px; line-height: 1.45; color: var(--ink-2); overflow-wrap: anywhere; padding: 5px 7px; border-radius: 8px; border: 1px dashed var(--line); background: color-mix(in srgb, var(--paper) 70%, transparent); display: grid; gap: 1px; }
+.pcard-eta[data-eta-state="done"] { border-style: solid; color: var(--ink); }
+.pcard-eta .pe-main { font-size: 12px; color: var(--ink); }
+.pcard-eta .pe-sub { font-size: 11px; color: var(--ink-2); }
+.pcard-eta[data-eta-state="fail"] { color: var(--muted); }
+.pcard-dirmode { flex: 0 0 auto; font-size: 10.5px; line-height: 1.2; padding: 2px 6px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--paper); color: var(--ink-2); white-space: nowrap; }
+
+.detail-dirbox { display: grid; gap: 4px; margin: 8px 0 2px; }
+.detail-dirhead { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px; }
+.detail-dirhead .dir-mode-label { font-size: 12px; color: var(--ink-2); }
+.detail-tmode button { min-height: 32px; padding: 3px 9px; font-size: 12px; }
+.detail-mode-note { font-size: 11px; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
+
+body.jd-lg-touch .tmode-seg button, body.jd-lg-touch .benefit-card, body.jd-lg-touch .benefits-toggle { min-height: 40px; }
+@media (max-width: 380px) {
+  .benefit-grid { grid-template-columns: 1fr; }
+  .tmode-seg button { padding: 4px 8px; font-size: 12px; }
+}
