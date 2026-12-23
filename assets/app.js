@@ -244,9 +244,9 @@
     dRating: ['평점', 'Rating', '評価', '评分'],
     dReviews: ['리뷰', 'Reviews', '口コミ', '点评'],
     dNone: ['정보 없음', 'Not available', '情報なし', '暂无信息'],
-    dNaver: ['네이버 지도', 'Naver Map', 'Naver地図', 'Naver地图'],
-    dKakao: ['카카오 길찾기', 'Kakao Directions', 'Kakaoルート検索', 'Kakao路线'],
-    dGoogle: ['구글 지도', 'Google Maps', 'Googleマップ', '谷歌地图'],
+    dNaver: ['네이버 대중교통 길찾기', 'Naver Map transit directions', 'Naver地図 公共交通 経路検索', 'Naver地图 公共交通路线'],
+    dKakao: ['카카오 대중교통 길찾기', 'Kakao Map transit directions', 'Kakao地図 公共交通 経路検索', 'Kakao地图 公共交通路线'],
+    dGoogle: ['Google Maps 대중교통 길찾기', 'Google Maps transit directions', 'Googleマップ 公共交通 経路検索', 'Google地图 公共交通路线'],
     dCopy: ['링크 복사', 'Copy link', 'リンクをコピー', '复制链接'],
     dCopied: ['링크를 복사했어요', 'Link copied', 'リンクをコピーしました', '已复制链接'],
     dAddRoute: ['＋ 내 동선 담기', '＋ Add to my route', '＋コースに追加', '＋加入我的路线'],
@@ -428,7 +428,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v4g · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4g · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4g・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4g · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 2026.12'],
+    footMeta: ['전국도착 v4h · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4h · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4h・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4h · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 2026.12'],
     /* ── v4e: 강원도착 v47처럼 맞춘 첫 화면·지도·동선·상태 스트립·글씨 크기 ── */
     stepSearch: ['통합 검색 & 여행 시작', 'Integrated search & trip start', '統合検索＆旅のスタート', '综合搜索 & 开始旅行'],
     hubSearchPh: ['시·도·지역·별칭 검색', 'Search regions · cities · nicknames', '市・道・地域・ニックネーム検索', '搜索市·道·地区·昵称'],
@@ -485,13 +485,307 @@
     wmo6: ['눈', 'Snow', '雪', '雪'],
     wmo7: ['소나기', 'Showers', 'にわか雨', '阵雨'],
     wmo8: ['뇌우', 'Thunderstorm', '雷雨', '雷雨'],
-    charAria: ['캐릭터', 'Character', 'キャラクター', '角色']
+    charAria: ['캐릭터', 'Character', 'キャラクター', '角色'],
+    /* ── v4h: 외국인 친화 대중교통 가이드 · 거점 대중교통 요약 · 현위치 출발 길찾기 ── */
+    transitGuideBtn: ['🚆 대중교통 가이드', '🚆 Transit guide', '🚆 公共交通ガイド', '🚆 公共交通指南'],
+    transitGuideText: ['대중교통 가이드', 'Public Transit Guide', '公共交通ガイド', '公共交通指南'],
+    transitCardTitle: ['외국인 친화 대중교통 가이드', 'Visitor-friendly transit guide', '外国人にやさしい公共交通ガイド', '外籍游客友好公共交通指南'],
+    transitCardDesc: ['공항에서 전국 핵심 도시로 가는 법 · 교통카드·패스 · 공식 예매처 · 한국 대중교통 꿀팁을 한곳에서 확인하세요.', 'Airport-to-city routes, transit cards & passes, official booking sites and Korea transit tips — all in one place.', '空港から全国主要都市への行き方・交通カード・パス・公式予約サイト・韓国公共交通のコツを一か所で。', '从机场前往全国主要城市的方法、交通卡与通票、官方预订网站、韩国公共交通贴士，一站查看。'],
+    transitOpenBtn: ['가이드 열기', 'Open guide', 'ガイドを開く', '打开指南'],
+    dirTransitLabel: ['🚌 대중교통 길찾기', '🚌 Transit directions', '🚌 公共交通 経路検索', '🚌 公共交通路线'],
+    hubGeoNow: ['📍 출발지: 현위치', '📍 Starting from: my location', '📍 出発地：現在地', '📍 出发地：我的位置'],
+    hubGeoNeed: ['📍 출발지: 미설정 — 위치를 허용하면 현위치에서 출발해요', '📍 Starting point: not set — allow location to start from here', '📍 出発地：未設定 — 位置を許可すると現在地から出発', '📍 出发地：未设置 — 允许定位后从当前位置出发'],
+    hubGeoBtn: ['📍 현위치 다시 잡기', '📍 Re-detect my location', '📍 現在地を再取得', '📍 重新定位'],
+    geoApplied: ['현위치를 출발지로 잡았어요 — 길찾기 버튼에 반영했어요', 'Using your location as the starting point — directions updated', '現在地を出発地に設定しました — 経路ボタンに反映', '已设为从当前位置出发 — 路线按钮已更新'],
+    hubTransit_ktx: ['🚄 KTX·고속철 — {0} 대표 고속철 거점. 전국 주요 도시로 바로 연결되고, 역에서 지하철·시내버스로 환승돼요.', '🚄 KTX high-speed rail — {0}\'s main high-speed rail hub. Direct links to major cities nationwide, with subway and city bus transfers at the station.', '🚄 KTX・高速鉄道 — {0}の代表高速鉄道拠点。全国主要都市へ直結し、駅で地下鉄・市内バスに乗り換えできます。', '🚄 KTX·高速铁路 — {0}代表高速铁路枢纽。直达全国主要城市，在车站可换乘地铁·市内公交。'],
+    hubTransit_rail: ['🚉 기차·전철역 — {0} 대표 철도 거점. 일반 열차와 광역 전철이 정차하고 시내버스·택시로 이어집니다.', '🚉 Rail & metro station — {0}\'s main rail hub. Regional trains and metro stop here, with city bus and taxi connections.', '🚉 鉄道・地下鉄駅 — {0}の代表鉄道拠点。一般列車と広域電鉄が停車し、市内バス・タクシーにつながります。', '🚉 火车·地铁站 — {0}代表铁路枢纽。普通列车与广域地铁停靠，可换乘市内公交·出租车。'],
+    hubTransit_bus: ['🚌 버스터미널 — {0} 대표 고속·시외버스 거점. 시내버스·택시 환승이 바로 가능해요.', '🚌 Bus terminal — {0}\'s main express & intercity bus hub. City buses and taxis connect right outside.', '🚌 バスターミナル — {0}の代表高速・市外バス拠点。市内バス・タクシーへの乗り換えがすぐできます。', '🚌 客运站 — {0}代表高速·城际巴士枢纽。可直接换乘市内公交·出租车。'],
+    hubTransit_air: ['✈️ 공항 — {0}의 관문 공항. 공항철도(AREX)·공항버스·택시로 시내와 연결돼요.', '✈️ Airport — {0}\'s gateway airport, linked to the city by AREX airport rail, airport buses and taxis.', '✈️ 空港 — {0}の玄関口。空港鉄道（AREX）・空港バス・タクシーで市内とつながります。', '✈️ 机场 — {0}的门户机场。通过机场铁路(AREX)·机场巴士·出租车连接市区。'],
+    hubTransit_ferry: ['⛴️ 여객선터미널 — {0}의 섬·연안 노선 거점. 운항 여부는 기상에 따라 달라질 수 있어요.', '⛴️ Ferry terminal — {0}\'s island and coastal ferry hub. Sailing schedules may change with weather.', '⛴️ 旅客船ターミナル — {0}の島・沿岸航路の拠点。運航は天候により変わることがあります。', '⛴️ 客运码头 — {0}的岛屿·沿海航线枢纽。是否通航可能随天气变化。'],
+    hubTransitNote: ['⏱ 실시간 운임·시간표는 공식 예매처에서 확인 · 실시간 도착·환승 정보 API는 3.0 예정', '⏱ Live fares & timetables: confirm at official booking sites · Real-time arrival/transfer API planned for 3.0', '⏱ リアルタイム運賃・時刻表は公式予約サイトで確認・リアルタイム到着・乗換APIは3.0予定', '⏱ 实时票价·时刻表请在官方预订网站确认 · 实时到站·换乘 API 计划于 3.0 推出'],
+    bookKtx: ['KTX 예매 · KORAIL ↗', 'Book KTX · KORAIL ↗', 'KTX予約・KORAIL ↗', '预订 KTX · KORAIL ↗'],
+    bookRail: ['기차 예매 · KORAIL ↗', 'Book trains · KORAIL ↗', '列車予約・KORAIL ↗', '预订列车 · KORAIL ↗'],
+    bookBus: ['고속버스 예매 · KOBUS ↗', 'Book express bus · KOBUS ↗', '高速バス予約・KOBUS ↗', '预订高速巴士 · KOBUS ↗'],
+    bookAir: ['공항 정보 · 한국공항공사 ↗', 'Airport info · Korea Airports Corp. ↗', '空港情報・韓国空港公社 ↗', '机场信息 · 韩国机场公社 ↗'],
+    bookAirIcn: ['인천공항 안내 ↗', 'Incheon Airport info ↗', '仁川空港案内 ↗', '仁川机场指南 ↗'],
+    bookFerry: ['여객선 예매 · KSA ↗', 'Book ferry · KSA ↗', '旅客船予約・KSA ↗', '预订客轮 · KSA ↗']
   };
   function t(key) {
     var row = T[key];
     var a = Array.prototype.slice.call(arguments, 1);
     var s = row ? row[LIDX[STATE.lang] || 0] : key;
     return String(s).replace(/\{(\d+)\}/g, function (_, i) { return a[+i] != null ? a[+i] : ''; });
+  }
+
+  /* ═══════════ v4h: 외국인 친화 대중교통 가이드 · 거점 대중교통 요약 · 현위치 출발 길찾기 ═══════════ */
+
+  /* 거점 유형별 대중교통 요약 키 · 공식 예매처 링크 (모두 공개 공식 사이트) */
+  var HUB_TRANSIT = {
+    ktx: { sum: 'hubTransit_ktx', book: 'bookKtx', url: 'https://www.letskorail.com/' },
+    rail: { sum: 'hubTransit_rail', book: 'bookRail', url: 'https://www.letskorail.com/' },
+    bus: { sum: 'hubTransit_bus', book: 'bookBus', url: 'https://www.kobus.co.kr/' },
+    air: { sum: 'hubTransit_air', book: 'bookAir', url: 'https://www.airport.co.kr/' },
+    ferry: { sum: 'hubTransit_ferry', book: 'bookFerry', url: 'https://island.theksa.co.kr/' }
+  };
+  function hubBookInfo(hub, kind) {
+    var tr = HUB_TRANSIT[kind] || HUB_TRANSIT.bus;
+    var nm = String((hub && hub.name) || '');
+    if (kind === 'air' && (nm.indexOf('인천') >= 0 || /incheon/i.test(nm))) return { key: 'bookAirIcn', url: 'https://www.airport.kr/ap/en/index.do' };
+    return { key: tr.book, url: tr.url };
+  }
+
+  /* 대중교통 가이드 콘텐츠 — KO / EN / JA / ZH 완역 (EN·JA·ZH 에는 한글 0) */
+  var TRANSIT_GUIDE = {
+    ko: {
+      sub: '외국인 여행자를 위한 한국 대중교통 한눈에 보기 — 공항에서 전국 도시로, 교통카드·패스, 공식 예매처, 이용 팁.',
+      badgeOk: '✅ 공식 예매·길찾기 연동 운영 중',
+      badgeSoon: '⏳ 실시간 버스·지하철 도착시간·환승 API는 3.0 예정',
+      note: '실시간 운임·시간표는 공식 예매처에서 확인하세요. 아래 링크는 각 기관의 공식 사이트입니다.',
+      s1: '✈️ 공항 → 전국 핵심 도시',
+      air: [
+        { t: '인천공항(ICN) → 서울', d: '공항철도 AREX(직통·일반) · 공항버스', lk: 'AREX', u: 'https://www.arex.or.kr/' },
+        { t: '인천·김포공항 → 부산·경주·대구', d: 'KTX — 서울역·수서역 등에서 연결', lk: 'KORAIL', u: 'https://www.letskorail.com/' },
+        { t: '인천·김포공항 → 강릉', d: 'KTX-이음 — 서울역·청량리에서 출발', lk: 'KORAIL', u: 'https://www.letskorail.com/' },
+        { t: '인천·김포공항 → 전주', d: '공항버스 · KTX', lk: 'KORAIL', u: 'https://www.letskorail.com/' },
+        { t: '김포공항(GMP) → 제주', d: '국내선 항공 (김포 → 제주)', lk: '한국공항공사', u: 'https://www.airport.co.kr/' }
+      ],
+      airNote: '정확한 운임·소요시간·시간표는 공식 예매처·운항사에서 확인하세요.',
+      s2: '💳 교통카드 · 외국인 패스',
+      cards: [
+        { t: 'T-money', d: '전국 지하철·버스 공용 교통카드. 편의점·역에서 구매·충전.', lk: 'T-money', u: 'https://www.tmoney.co.kr/' },
+        { t: 'WOWPASS', d: '외국인 여행자용 선불 결제카드 + T-money 교통 기능. 역·호텔·편의점 발급기.', lk: 'WOWPASS', u: 'https://www.wowpass.io/en/' },
+        { t: '기후동행카드 (서울)', d: '서울 지하철·버스 무제한 단기권(1·2·3·5·7일). 외국인도 구매 가능.', lk: '서울시 안내', u: 'https://world.seoul.go.kr/policy/transportation/climate-card/' },
+        { t: 'KORAIL Pass', d: '외국인 전용 한국 철도 패스. KORAIL 영문 사이트에서 구매·예약.', lk: 'KORAIL Pass', u: 'https://www.korail.com/global/eng/ticket/korailPass' }
+      ],
+      s3: '🎫 공식 예매 · 택시 호출',
+      links: [
+        { lk: 'KORAIL (Let\'s Korail · 영문 지원)', u: 'https://www.letskorail.com/' },
+        { lk: 'SRT', u: 'https://etk.srail.co.kr/main.do' },
+        { lk: '고속버스 KOBUS', u: 'https://www.kobus.co.kr/' },
+        { lk: '시외버스 · 티머니', u: 'https://www.tmoney.co.kr/' },
+        { lk: '카카오 T 택시', u: 'https://www.kakaomobility.com/' },
+        { lk: 'Uber 한국', u: 'https://www.uber.com/kr/en/' },
+        { lk: '여객선 예매 · KSA', u: 'https://island.theksa.co.kr/' }
+      ],
+      s4: '💡 한국 대중교통 이용 팁',
+      tips: [
+        { t: '승·하차 태그', d: '버스·지하철 모두 탈 때와 내릴 때 카드를 태그해야 환승 할인을 받을 수 있어요.' },
+        { t: '현금 없는 버스', d: '버스는 보통 거스름돈을 주지 않아요. T-money 등 교통카드를 준비하세요.' },
+        { t: '길찾기 앱', d: '한국 대중교통 경로는 네이버·카카오 지도가 더 정확해요. Google Maps는 영문 UI라 외국인에게 편해요 — 세 가지 길찾기 버튼을 모두 제공합니다.' },
+        { t: '승강장 확인', d: '지하철은 행선지 방향을, 버스는 노선번호와 정류장명을 확인하고 타세요.' }
+      ],
+      foot: '거점 카드와 장소 상세의 네이버·카카오·Google 버튼은 모두 대중교통 길찾기로 연결돼요. 위치를 허용하면 현위치에서 출발합니다.'
+    },
+    en: {
+      sub: 'Korea public transit at a glance for international travelers — airports to cities nationwide, transit cards & passes, official booking, and tips.',
+      badgeOk: '✅ Official booking & directions links active',
+      badgeSoon: '⏳ Real-time bus/subway arrivals & transfers: API planned for 3.0',
+      note: 'Live fares and timetables are confirmed at the official booking sites. Links below go to each operator\'s official site.',
+      s1: '✈️ Airport → key cities nationwide',
+      air: [
+        { t: 'Incheon Airport (ICN) → Seoul', d: 'Airport Railroad AREX (Express · All-stop) · Airport bus', lk: 'AREX', u: 'https://www.arex.or.kr/' },
+        { t: 'Incheon / Gimpo Airport → Busan · Gyeongju · Daegu', d: 'KTX high-speed rail via Seoul Station · Suseo Station', lk: 'KORAIL', u: 'https://www.letskorail.com/' },
+        { t: 'Incheon / Gimpo Airport → Gangneung', d: 'KTX-Eum from Seoul Station · Cheongnyangni', lk: 'KORAIL', u: 'https://www.letskorail.com/' },
+        { t: 'Incheon / Gimpo Airport → Jeonju', d: 'Airport bus · KTX', lk: 'KORAIL', u: 'https://www.letskorail.com/' },
+        { t: 'Gimpo Airport (GMP) → Jeju', d: 'Domestic flight (GMP → CJU)', lk: 'Korea Airports Corp.', u: 'https://www.airport.co.kr/' }
+      ],
+      airNote: 'Exact fares, travel times and timetables are confirmed at official booking sites and carriers.',
+      s2: '💳 Transit cards · visitor passes',
+      cards: [
+        { t: 'T-money', d: 'Nationwide subway & bus card. Buy and top up at convenience stores and stations.', lk: 'T-money', u: 'https://www.tmoney.co.kr/' },
+        { t: 'WOWPASS', d: 'Prepaid payment card for visitors with integrated T-money transit. Issue at machines in stations, hotels and convenience stores.', lk: 'WOWPASS', u: 'https://www.wowpass.io/en/' },
+        { t: 'Climate Card (Seoul)', d: 'Unlimited Seoul subway & bus short-term pass (1·2·3·5·7 days). Available to foreign visitors too.', lk: 'Seoul info', u: 'https://world.seoul.go.kr/policy/transportation/climate-card/' },
+        { t: 'KORAIL Pass', d: 'Rail pass for international visitors. Buy and reserve on KORAIL\'s English site.', lk: 'KORAIL Pass', u: 'https://www.korail.com/global/eng/ticket/korailPass' }
+      ],
+      s3: '🎫 Official booking · taxi hailing',
+      links: [
+        { lk: 'KORAIL (Let\'s Korail · English)', u: 'https://www.letskorail.com/' },
+        { lk: 'SRT', u: 'https://etk.srail.co.kr/main.do' },
+        { lk: 'Express buses · KOBUS', u: 'https://www.kobus.co.kr/' },
+        { lk: 'Intercity buses · Tmoney', u: 'https://www.tmoney.co.kr/' },
+        { lk: 'Kakao T taxi', u: 'https://www.kakaomobility.com/' },
+        { lk: 'Uber Korea', u: 'https://www.uber.com/kr/en/' },
+        { lk: 'Ferry tickets · KSA', u: 'https://island.theksa.co.kr/' }
+      ],
+      s4: '💡 Korea transit tips',
+      tips: [
+        { t: 'Tap in & out', d: 'Tag your card when boarding AND getting off buses and subways to get transfer discounts.' },
+        { t: 'Cashless buses', d: 'Buses usually give no change. Prepare a T-money transit card.' },
+        { t: 'Route apps', d: 'Naver Map and Kakao Map are stronger for Korean transit routes; Google Maps has an English UI and is familiar to visitors — all three direction buttons are provided.' },
+        { t: 'Check platform & stop', d: 'Check the subway direction and the bus route number and stop name before boarding.' }
+      ],
+      foot: 'Naver, Kakao and Google buttons on hub cards and place details all open public-transit directions. Allow location to start from your current position.'
+    },
+    ja: {
+      sub: '外国人旅行者のための韓国公共交通早わかり — 空港から全国主要都市へ、交通カード・パス、公式予約サイト、利用のコツ。',
+      badgeOk: '✅ 公式予約・経路検索リンク 稼働中',
+      badgeSoon: '⏳ バス・地下鉄のリアルタイム到着・乗換APIは3.0で予定',
+      note: 'リアルタイムの運賃・時刻表は公式予約サイトでご確認ください。下記リンクは各事業者の公式サイトです。',
+      s1: '✈️ 空港 → 全国主要都市',
+      air: [
+        { t: '仁川空港(ICN) → ソウル', d: '空港鉄道 AREX（直通・各駅停車）・ 空港バス', lk: 'AREX', u: 'https://www.arex.or.kr/' },
+        { t: '仁川・金浦空港 → 釜山・慶州・大邱', d: 'KTX（ソウル駅・水西駅などから）', lk: 'KORAIL', u: 'https://www.letskorail.com/' },
+        { t: '仁川・金浦空港 → 江陵', d: 'KTX-イウム（ソウル駅・清凉里）', lk: 'KORAIL', u: 'https://www.letskorail.com/' },
+        { t: '仁川・金浦空港 → 全州', d: '空港バス ・ KTX', lk: 'KORAIL', u: 'https://www.letskorail.com/' },
+        { t: '金浦空港(GMP) → 済州', d: '国内線（GMP→CJU）', lk: '韓国空港公社', u: 'https://www.airport.co.kr/' }
+      ],
+      airNote: '正確な運賃・所要時間・時刻表は公式予約サイト・運航会社でご確認ください。',
+      s2: '💳 交通カード・外国人パス',
+      cards: [
+        { t: 'T-money', d: '全国の地下鉄・バス共通交通カード。コンビニや駅で購入・チャージ。', lk: 'T-money', u: 'https://www.tmoney.co.kr/' },
+        { t: 'WOWPASS', d: '外国人旅行者向けプリペイド決済カード + T-money交通機能。駅・ホテル・コンビニの発券機で発行。', lk: 'WOWPASS', u: 'https://www.wowpass.io/en/' },
+        { t: '気候同行カード（ソウル）', d: 'ソウルの地下鉄・バス乗り放題の短期券（1・2・3・5・7日）。外国人も購入可能。', lk: 'ソウル市案内', u: 'https://world.seoul.go.kr/policy/transportation/climate-card/' },
+        { t: 'KORAIL Pass', d: '外国人専用の韓国鉄道パス。KORAIL英語サイトで購入・予約。', lk: 'KORAIL Pass', u: 'https://www.korail.com/global/eng/ticket/korailPass' }
+      ],
+      s3: '🎫 公式予約・タクシー配車',
+      links: [
+        { lk: 'KORAIL（Let\'s Korail・英語対応）', u: 'https://www.letskorail.com/' },
+        { lk: 'SRT', u: 'https://etk.srail.co.kr/main.do' },
+        { lk: '高速バス・KOBUS', u: 'https://www.kobus.co.kr/' },
+        { lk: '市外バス・Tmoney', u: 'https://www.tmoney.co.kr/' },
+        { lk: 'Kakao T タクシー', u: 'https://www.kakaomobility.com/' },
+        { lk: 'Uber 韓国', u: 'https://www.uber.com/kr/en/' },
+        { lk: '旅客船予約・KSA', u: 'https://island.theksa.co.kr/' }
+      ],
+      s4: '💡 韓国公共交通のコツ',
+      tips: [
+        { t: '乗車・降車タッチ', d: 'バス・地下鉄とも乗るときも降りるときもカードをタッチすると乗換割引が受けられます。' },
+        { t: '現金なしバス', d: 'バスは通常おつりを出しません。T-moneyなどの交通カードを用意しましょう。' },
+        { t: '経路アプリ', d: '韓国の公共交通ルートはNaver・Kakao地図がより正確です。Google Mapsは英語UIで外国人に便利 — 3つの経路ボタンを用意しています。' },
+        { t: 'ホーム・停留所確認', d: '地下鉄は行き先の方向、バスは路線番号と停留所名を確認してから乗車しましょう。' }
+      ],
+      foot: '拠点カードとスポット詳細のNaver・Kakao・Googleボタンはすべて公共交通の経路検索につながります。位置情報を許可すると現在地から出発します。'
+    },
+    zh: {
+      sub: '为外国游客准备的韩国公共交通速览 — 从机场到全国主要城市、交通卡与通票、官方预订网站、乘车贴士。',
+      badgeOk: '✅ 官方预订·路线链接运行中',
+      badgeSoon: '⏳ 实时公交·地铁到站及换乘 API 计划于 3.0 推出',
+      note: '实时票价与时刻表请在官方预订网站确认。以下链接均为各运营方的官方网站。',
+      s1: '✈️ 机场 → 全国主要城市',
+      air: [
+        { t: '仁川机场(ICN) → 首尔', d: '机场铁路 AREX（直达·普通）· 机场巴士', lk: 'AREX', u: 'https://www.arex.or.kr/' },
+        { t: '仁川·金浦机场 → 釜山·庆州·大邱', d: 'KTX（从首尔站·水西站等出发）', lk: 'KORAIL', u: 'https://www.letskorail.com/' },
+        { t: '仁川·金浦机场 → 江陵', d: 'KTX-Eum（首尔站·清凉里）', lk: 'KORAIL', u: 'https://www.letskorail.com/' },
+        { t: '仁川·金浦机场 → 全州', d: '机场巴士 · KTX', lk: 'KORAIL', u: 'https://www.letskorail.com/' },
+        { t: '金浦机场(GMP) → 济州', d: '国内航班（GMP→CJU）', lk: '韩国机场公社', u: 'https://www.airport.co.kr/' }
+      ],
+      airNote: '准确票价、所需时间与时刻表请在官方预订网站或航空公司确认。',
+      s2: '💳 交通卡 · 外国人通票',
+      cards: [
+        { t: 'T-money', d: '全国地铁·公交通用交通卡。在便利店或车站购买、充值。', lk: 'T-money', u: 'https://www.tmoney.co.kr/' },
+        { t: 'WOWPASS', d: '面向外国游客的预付支付卡 + T-money 交通功能。可在车站、酒店、便利店的发卡机办理。', lk: 'WOWPASS', u: 'https://www.wowpass.io/en/' },
+        { t: '气候同行卡（首尔）', d: '首尔地铁·公交无限次短期票（1·2·3·5·7日）。外国游客也可购买。', lk: '首尔市指南', u: 'https://world.seoul.go.kr/policy/transportation/climate-card/' },
+        { t: 'KORAIL Pass', d: '外国人专用韩国铁路通票。在 KORAIL 英文网站购买、预约。', lk: 'KORAIL Pass', u: 'https://www.korail.com/global/eng/ticket/korailPass' }
+      ],
+      s3: '🎫 官方预订 · 打车',
+      links: [
+        { lk: 'KORAIL（Let\'s Korail·支持英文）', u: 'https://www.letskorail.com/' },
+        { lk: 'SRT', u: 'https://etk.srail.co.kr/main.do' },
+        { lk: '高速巴士·KOBUS', u: 'https://www.kobus.co.kr/' },
+        { lk: '城际巴士·Tmoney', u: 'https://www.tmoney.co.kr/' },
+        { lk: 'Kakao T 出租车', u: 'https://www.kakaomobility.com/' },
+        { lk: 'Uber 韩国', u: 'https://www.uber.com/kr/en/' },
+        { lk: '客轮预订·KSA', u: 'https://island.theksa.co.kr/' }
+      ],
+      s4: '💡 韩国公共交通贴士',
+      tips: [
+        { t: '上下车刷卡', d: '公交、地铁上下车都要刷卡，才能享受换乘优惠。' },
+        { t: '无现金公交', d: '公交通常不找零。请准备 T-money 等交通卡。' },
+        { t: '路线应用', d: '韩国公交地铁路线用 Naver·Kakao 地图更准确；Google Maps 为英文界面，外国游客更熟悉 — 我们三种路线按钮都已提供。' },
+        { t: '确认站台', d: '地铁请确认方向（终点方向），公交请确认线路号与站名后再上车。' }
+      ],
+      foot: '枢纽卡片与地点详情中的 Naver·Kakao·Google 按钮均连接公共交通路线。允许定位后将从当前位置出发。'
+    }
+  };
+
+  function renderTransitGuide() {
+    var body = $('#transitBody'); if (!body) return;
+    var g = TRANSIT_GUIDE[STATE.lang] || TRANSIT_GUIDE.ko;
+    var html = '<p class="tg-sub">' + esc(g.sub) + '</p>' +
+      '<div class="tg-badges"><span class="tg-badge ok">' + esc(g.badgeOk) + '</span><span class="tg-badge soon">' + esc(g.badgeSoon) + '</span></div>' +
+      '<p class="tg-note">' + esc(g.note) + '</p>' +
+      '<section class="tg-sec"><h3>' + esc(g.s1) + '</h3><ul class="tg-list">' +
+      g.air.map(function (r) {
+        return '<li><div class="tg-row-tx"><b>' + esc(r.t) + '</b><span>' + esc(r.d) + '</span></div>' +
+          '<a class="tg-a" href="' + esc(r.u) + '" target="_blank" rel="noopener">' + esc(r.lk) + ' ↗</a></li>';
+      }).join('') + '</ul><p class="tg-small">' + esc(g.airNote) + '</p></section>' +
+      '<section class="tg-sec"><h3>' + esc(g.s2) + '</h3><div class="tg-cards">' +
+      g.cards.map(function (c) {
+        return '<div class="tg-card"><div class="tg-card-h"><b>' + esc(c.t) + '</b><a class="tg-a" href="' + esc(c.u) + '" target="_blank" rel="noopener">' + esc(c.lk) + ' ↗</a></div><p>' + esc(c.d) + '</p></div>';
+      }).join('') + '</div></section>' +
+      '<section class="tg-sec"><h3>' + esc(g.s3) + '</h3><div class="tg-links">' +
+      g.links.map(function (l) {
+        return '<a class="tg-link" href="' + esc(l.u) + '" target="_blank" rel="noopener">' + esc(l.lk) + ' ↗</a>';
+      }).join('') + '</div></section>' +
+      '<section class="tg-sec"><h3>' + esc(g.s4) + '</h3><ul class="tg-tips">' +
+      g.tips.map(function (p) {
+        return '<li><b>' + esc(p.t) + '</b><span>' + esc(p.d) + '</span></li>';
+      }).join('') + '</ul></section>' +
+      '<p class="tg-foot">' + esc(g.foot) + '</p>';
+    body.innerHTML = html;
+    body.setAttribute('data-lang', STATE.lang);
+  }
+  function openTransitGuide() {
+    renderTransitGuide();
+    showModal('transitModal');
+  }
+
+  /* GPS 현위치 출발 — transit 3종(네이버·카카오·Google) 딥링크 */
+  function geoPoint() {
+    var g = STATE.geo;
+    if (g && isFinite(g.lat) && isFinite(g.lng)) return { lat: g.lat, lng: g.lng, name: t('hubSelfGeo') };
+    return null;
+  }
+  function transitUrls(dest) {
+    var d = dest || {};
+    var dlat = Number(d.lat).toFixed(6), dlng = Number(d.lng).toFixed(6);
+    var dname = encodeURIComponent(d.name || '');
+    var g = geoPoint(), naver, kakao, google;
+    if (g) {
+      var glat = Number(g.lat).toFixed(6), glng = Number(g.lng).toFixed(6);
+      var gname = encodeURIComponent(g.name || '');
+      naver = 'https://map.naver.com/p/directions/' + glng + ',' + glat + ',' + gname + ',,' + '/' + dlng + ',' + dlat + ',' + dname + ',,' + '/-/transit';
+      kakao = 'https://m.map.kakao.com/scheme/route?sp=' + glat + ',' + glng + '&ep=' + dlat + ',' + dlng + '&by=publictransit';
+      google = 'https://www.google.com/maps/dir/?api=1&origin=' + glat + ',' + glng + '&destination=' + dlat + ',' + dlng + '&travelmode=transit';
+    } else {
+      naver = 'https://map.naver.com/p/directions/-/' + dlng + ',' + dlat + ',' + dname + ',,' + '/-/transit';
+      kakao = 'https://m.map.kakao.com/scheme/route?ep=' + dlat + ',' + dlng + '&by=publictransit';
+      google = 'https://www.google.com/maps/dir/?api=1&destination=' + dlat + ',' + dlng + '&travelmode=transit';
+    }
+    return { naver: naver, kakao: kakao, google: google, fromGeo: !!g };
+  }
+  function paintDhcGeoState() {
+    var el = $('#dhcGeoState'); if (!el) return;
+    var g = geoPoint();
+    el.textContent = g ? t('hubGeoNow') : t('hubGeoNeed');
+    el.setAttribute('data-geo', g ? '1' : '0');
+    var btn = $('#dhcGeoBtn'); if (btn) btn.textContent = t('hubGeoBtn');
+  }
+  function paintDetailDirLinks(id) {
+    var p = SIDO_PLACE(id); if (!p) return;
+    var urls = dirUrls(p);
+    var nv = $('#detailDirNv'), kk = $('#detailDirKk'), gg = $('#detailDirGg');
+    if (nv) nv.href = urls.naver;
+    if (kk) kk.href = urls.kakao;
+    if (gg) gg.href = urls.google;
+  }
+  function requestTransitGeo() {
+    if (!navigator.geolocation) { toast(t('hubEtaDenied')); return; }
+    var tx = $('#dhcEtaTx');
+    if (tx && STATE.dhc.open) tx.textContent = t('hubEtaLoading');
+    navigator.geolocation.getCurrentPosition(function (pos) {
+      STATE.geo = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+      if (STATE.dhc.open) renderHubCard(STATE.dhc.district);
+      if (STATE.detailId && !$('#detailModal').hidden) paintDetailDirLinks(STATE.detailId);
+      if (STATE.region) renderCards();
+      renderPetChip();
+      if (STATE.dhc.open) paintHubEta(true);
+      if (!$('#transitModal').hidden) renderTransitGuide();
+      toast(t('geoApplied'));
+    }, function () {
+      toast(t('hubEtaDenied'));
+      if (STATE.dhc.open) paintHubEta(false);
+    }, { timeout: 6000, maximumAge: 300000 });
   }
 
   /* 카테고리 메타 */
@@ -1311,11 +1605,22 @@
     $('#dhcHubIco').textContent = HUB_ICON[kind] || '🚉';
     $('#dhcHubName').textContent = hubNameOf(d, hub);
     var meta = STATE.sidos.filter(function (s) { return s.id === STATE.regionId; })[0] || {};
-    var hv = hub.name + (meta.short ? ' ' + meta.short : '');
+    // v4h: 길찾기 3종 모두 대중교통(transit) — GPS 현위치가 있으면 실제 좌표 출발
+    var tu = transitUrls({ lat: hub.lat, lng: hub.lng, name: hubNameOf(d, hub) });
     var nv = $('#dhcDirNv'), kk = $('#dhcDirKk'), gg = $('#dhcDirGg');
-    if (nv) { nv.href = 'https://map.naver.com/p/search/' + encodeURIComponent(hv); nv.textContent = t('dirNv'); nv.setAttribute('aria-label', t('dNaver')); }
-    if (kk) { kk.href = 'https://map.kakao.com/link/to/' + encodeURIComponent(hub.name) + ',' + hub.lat + ',' + hub.lng; kk.textContent = t('dirKk'); kk.setAttribute('aria-label', t('dKakao')); }
-    if (gg) { gg.href = 'https://www.google.com/maps/dir/?api=1&destination=' + hub.lat + ',' + hub.lng + '&travelmode=driving'; gg.textContent = t('dirGg'); gg.setAttribute('aria-label', t('dGoogle')); }
+    if (nv) { nv.href = tu.naver; nv.textContent = t('dirNv'); nv.setAttribute('aria-label', t('dNaver')); nv.setAttribute('data-mode', 'transit'); }
+    if (kk) { kk.href = tu.kakao; kk.textContent = t('dirKk'); kk.setAttribute('aria-label', t('dKakao')); kk.setAttribute('data-mode', 'transit'); }
+    if (gg) { gg.href = tu.google; gg.textContent = t('dirGg'); gg.setAttribute('aria-label', t('dGoogle')); gg.setAttribute('data-mode', 'transit'); }
+    // v4h: 거점 유형별 외국인 친화 대중교통 요약 · 공식 예매처 · 현위치 출발 상태
+    card.setAttribute('data-hub-kind', kind);
+    var tr = HUB_TRANSIT[kind] || HUB_TRANSIT.bus;
+    var sshort = STATE.lang === 'ko' ? (meta.short || meta.ko || '') : (meta[STATE.lang] || meta.en || '');
+    var sumEl = $('#dhcTransitSum'); if (sumEl) sumEl.textContent = t(tr.sum, sshort);
+    var book = hubBookInfo(hub, kind);
+    var bkEl = $('#dhcBookLink');
+    if (bkEl) { bkEl.href = book.url; bkEl.textContent = t(book.key); bkEl.setAttribute('aria-label', t(book.key).replace(' ↗', '')); }
+    var tnEl = $('#dhcTransitNote'); if (tnEl) tnEl.textContent = t('hubTransitNote');
+    paintDhcGeoState();
     var lbEl = $('#dhcLocBtn'); if (lbEl) lbEl.textContent = t('hubLocBtn');
     var clEl = $('#dhcClose'); if (clEl) clEl.setAttribute('aria-label', t('close'));
     // 소속 카테고리 필터 탭 + 건수
@@ -2047,9 +2352,9 @@
           '<button class="btn ghost sm edit-btn js-inquiry" type="button" data-id="' + esc(p.id) + '">' + esc(t('cardEdit')) + '</button>' +
         '</div>' +
         '<div class="pcard-dirs">' +
-          '<a class="dir-link nv" href="' + esc(urls.naver) + '" target="_blank" rel="noopener" aria-label="' + esc(t('dNaver')) + '">' + esc(t('dirNv')) + '</a>' +
-          '<a class="dir-link kk" href="' + esc(urls.kakao) + '" target="_blank" rel="noopener" aria-label="' + esc(t('dKakao')) + '">' + esc(t('dirKk')) + '</a>' +
-          '<a class="dir-link gg" href="' + esc(urls.google) + '" target="_blank" rel="noopener" aria-label="' + esc(t('dGoogle')) + '">' + esc(t('dirGg')) + '</a>' +
+          '<a class="dir-link nv" data-mode="transit" href="' + esc(urls.naver) + '" target="_blank" rel="noopener" aria-label="' + esc(t('dNaver')) + '" title="' + esc(t('dNaver')) + '">' + esc(t('dirNv')) + '</a>' +
+          '<a class="dir-link kk" data-mode="transit" href="' + esc(urls.kakao) + '" target="_blank" rel="noopener" aria-label="' + esc(t('dKakao')) + '" title="' + esc(t('dKakao')) + '">' + esc(t('dirKk')) + '</a>' +
+          '<a class="dir-link gg" data-mode="transit" href="' + esc(urls.google) + '" target="_blank" rel="noopener" aria-label="' + esc(t('dGoogle')) + '" title="' + esc(t('dGoogle')) + '">' + esc(t('dirGg')) + '</a>' +
           '<a class="icon-sns" data-sns="youtube" href="https://www.youtube.com/results?search_query=' + ytQ + '" target="_blank" rel="noopener" aria-label="' + esc(t('dSnsYt')) + '" title="' + esc(t('dSnsYt')) + '"><svg class="sns-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-yt"/></svg></a>' +
           '<a class="icon-sns" data-sns="instagram" href="https://www.instagram.com/explore/tags/' + igQ + '/" target="_blank" rel="noopener" aria-label="' + esc(t('dSnsIg')) + '" title="' + esc(t('dSnsIg')) + '"><svg class="sns-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-ig"/></svg></a>' +
         '</div>' +
@@ -2380,13 +2685,8 @@
 
   /* ═══════════ 15. 상세 모달 ═══════════ */
   function dirUrls(p) {
-    var meta = STATE.sidos.filter(function (s) { return s.id === STATE.regionId; })[0] || {};
-    var q = p.name + (meta.short ? ' ' + meta.short : '');
-    return {
-      naver: 'https://map.naver.com/p/search/' + encodeURIComponent(q),
-      kakao: 'https://map.kakao.com/link/to/' + encodeURIComponent(p.name) + ',' + p.lat + ',' + p.lng,
-      google: 'https://www.google.com/maps/dir/?api=1&destination=' + p.lat + ',' + p.lng + '&travelmode=driving'
-    };
+    // v4h: 장소 카드·상세 길찾기는 모두 대중교통(transit) 기준 · GPS 현위치가 있으면 출발지로 사용
+    return transitUrls({ lat: p.lat, lng: p.lng, name: nameOf(p) });
   }
   function openDetail(id) {
     var p = SIDO_PLACE(id); if (!p) return;
@@ -2427,12 +2727,13 @@
       '<p class="detail-trust">' + TRUST[trust].emoji + ' ' + esc(trust === 'green' ? t('trustGreenD') : trust === 'yellow' ? t('trustYellowD') : t('trustWhiteD')) + '</p>' +
       '<div class="detail-actions">' +
         '<button class="btn cta js-route" type="button" data-id="' + esc(p.id) + '">' + (inRoute ? t('dInRoute') : t('dAddRoute')) + '</button>' +
-        '<a class="btn ghost" href="' + urls.naver + '" target="_blank" rel="noopener">' + esc(t('dNaver')) + ' ↗</a>' +
-        '<a class="btn ghost" href="' + urls.kakao + '" target="_blank" rel="noopener">' + esc(t('dKakao')) + ' ↗</a>' +
-        '<a class="btn ghost" href="' + urls.google + '" target="_blank" rel="noopener">' + esc(t('dGoogle')) + ' ↗</a>' +
+        '<a class="btn ghost" id="detailDirNv" data-mode="transit" href="' + urls.naver + '" target="_blank" rel="noopener">' + esc(t('dNaver')) + ' ↗</a>' +
+        '<a class="btn ghost" id="detailDirKk" data-mode="transit" href="' + urls.kakao + '" target="_blank" rel="noopener">' + esc(t('dKakao')) + ' ↗</a>' +
+        '<a class="btn ghost" id="detailDirGg" data-mode="transit" href="' + urls.google + '" target="_blank" rel="noopener">' + esc(t('dGoogle')) + ' ↗</a>' +
         '<a class="btn ghost book-btn" href="' + esc(bookUrl) + '" target="_blank" rel="noopener">' + esc(t('cardBook')) + '</a>' +
         '<button class="btn ghost edit-btn js-inquiry" type="button" data-id="' + esc(p.id) + '">' + esc(t('cardEdit')) + '</button>' +
         '<button class="btn ghost" type="button" id="detailCopy">' + esc(t('dCopy')) + '</button>' +
+        '<button class="btn ghost" type="button" id="detailGeoBtn">' + esc(t('hubGeoBtn')) + '</button>' +
       '</div>' +
       '<div class="detail-sns">' +
         '<a class="sns-btn" data-sns="youtube" href="https://www.youtube.com/results?search_query=' + ytQ + '" target="_blank" rel="noopener"><svg class="sns-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-yt"/></svg><span>' + esc(t('dSnsYt')) + '</span></a>' +
@@ -2447,6 +2748,7 @@
       var url = SITE_URL + '?sido=' + encodeURIComponent(STATE.regionId) + '&place=' + encodeURIComponent(id);
       copyText(url);
     });
+    var dgb = $('#detailGeoBtn'); if (dgb) dgb.addEventListener('click', function () { requestTransitGeo(); });
     // 포커스 이동
     var x = $('#detailPanel .modal-x'); if (x) x.focus();
   }
@@ -2539,6 +2841,7 @@
       renderHub();
     }
     if (!$('#adminModal').hidden) renderAdmin();
+    if (!$('#transitModal').hidden) renderTransitGuide();
     paintPartnerSelect();
     paintStatus();
     // 언어를 바꾸면 글꼴 기준이 달라지므로 현재 글씨 배율을 다시 계산
@@ -2721,19 +3024,12 @@
     var dhcCloseEl = $('#dhcClose');
     if (dhcCloseEl) dhcCloseEl.addEventListener('click', closeHubCard);
     var dhcLocEl = $('#dhcLocBtn');
-    if (dhcLocEl) dhcLocEl.addEventListener('click', function () {
-      if (!navigator.geolocation) { toast(t('hubEtaDenied')); return; }
-      var tx = $('#dhcEtaTx'); if (tx) tx.textContent = t('hubEtaLoading');
-      navigator.geolocation.getCurrentPosition(function (pos) {
-        STATE.geo = { lat: pos.coords.latitude, lng: pos.coords.longitude };
-        renderPetChip();
-        if (STATE.dhc.open) paintHubEta(true);
-        toast(t('geoOk'));
-      }, function () {
-        toast(t('hubEtaDenied'));
-        if (STATE.dhc.open) paintHubEta(false);
-      }, { timeout: 6000, maximumAge: 300000 });
-    });
+    if (dhcLocEl) dhcLocEl.addEventListener('click', requestTransitGeo);
+    // v4h: 가이드 열기·현위치 다시 잡기 버튼
+    var hubTransitBtn = $('#hubTransitBtn'); if (hubTransitBtn) hubTransitBtn.addEventListener('click', openTransitGuide);
+    var regionTransitBtn = $('#regionTransitBtn'); if (regionTransitBtn) regionTransitBtn.addEventListener('click', openTransitGuide);
+    var dhcGuideBtn = $('#dhcTransitGuideBtn'); if (dhcGuideBtn) dhcGuideBtn.addEventListener('click', openTransitGuide);
+    var dhcGeoBtn = $('#dhcGeoBtn'); if (dhcGeoBtn) dhcGeoBtn.addEventListener('click', requestTransitGeo);
     var dhcRouteEl = $('#dhcAddRoute');
     if (dhcRouteEl) dhcRouteEl.addEventListener('click', function () {
       var did = STATE.dhc.district, d = districtOf(did); if (!d) return;
@@ -3301,6 +3597,8 @@
         STATE.geo = { lat: pos.coords.latitude, lng: pos.coords.longitude };
         if (!STATE.filters.distKm) STATE.filters.distKm = 20;
         applyFilters(); renderDistChips(); renderPetChip(); renderCatTiles(); toast(t('geoOk'));
+        if (STATE.dhc && STATE.dhc.open) renderHubCard(STATE.dhc.district);
+        if (STATE.detailId && !$('#detailModal').hidden) paintDetailDirLinks(STATE.detailId);
         if (STATE.dhc && STATE.dhc.open) paintHubEta(true);
       }, function () { toast(t('geoDenied')); }, { timeout: 6000, maximumAge: 300000 });
     });
@@ -3355,6 +3653,7 @@
       if (act === 'partner') { replaceModal('menuModal', 'partnerModal'); openPartner(); return; }
       if (act === 'inquiry') { replaceModal('menuModal', 'inquiryModal'); openInquiry(); return; }
       if (act === 'admin') { replaceModal('menuModal', 'adminModal'); openAdmin(); return; }
+      if (act === 'transit') { renderTransitGuide(); replaceModal('menuModal', 'transitModal'); return; }
       closeModal('menuModal');
       if (act === 'hub') backToHub();
       else if (act === 'calc') { if (STATE.region) scrollToEl('#calcCard'); }
@@ -3378,7 +3677,7 @@
     window.addEventListener('popstate', function () {
       modalPushed = false;
       if (activeModal) { hideModal(activeModal); activeModal = null; return; }
-      ['detailModal', 'partnerModal', 'adminModal', 'inquiryModal', 'myTripModal', 'menuModal'].forEach(function (id) {
+      ['detailModal', 'partnerModal', 'adminModal', 'inquiryModal', 'myTripModal', 'menuModal', 'transitModal'].forEach(function (id) {
         var m = $('#' + id); if (m && !m.hidden) hideModal(id);
       });
     });
@@ -3595,7 +3894,8 @@
     fetchRegionJson: fetchRegionJson, prefetchRegion: prefetchRegion, paintLargeLabels: paintLargeLabels, updateAreaFade: updateAreaFade,
     toggleRouteDraw: toggleRouteDraw, mapMode: mapMode, paintStatus: paintStatus, repaintStatusWeather: function () { paintStatusWeather(true); },
     applyRouteDraw: function (on) { STATE.routeDraw = !!on; if (STATE.region) renderMap(); paintRouteDrawUI(); updateState({}); },
-    toggleHubRoute: toggleHubRoute, togglePlaceRoute: togglePlaceRoute, openDistrictFromMap: openDistrictFromMap, reloadCurrent: reloadCurrent
+    toggleHubRoute: toggleHubRoute, togglePlaceRoute: togglePlaceRoute, openDistrictFromMap: openDistrictFromMap, reloadCurrent: reloadCurrent,
+    openTransitGuide: openTransitGuide, requestTransitGeo: requestTransitGeo, transitUrls: transitUrls, renderTransitGuide: renderTransitGuide
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();

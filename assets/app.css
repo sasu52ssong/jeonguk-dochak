@@ -1127,3 +1127,58 @@ html[data-theme="dark"] .qbtn[aria-current="true"] { background: var(--teal); co
   .status-strip { font-size: 11.5px; }
   .status-strip-in { gap: 4px; }
 }
+
+/* ═══════════ v4h: 외국인 친화 대중교통 가이드 · 거점 대중교통 요약 · 현위치 출발 길찾기 ═══════════ */
+.transit-card { margin-top: 8px; border: 1px solid color-mix(in srgb, var(--teal) 42%, var(--line)); border-radius: 16px; background: color-mix(in srgb, var(--sea) 22%, var(--card)); padding: 10px 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; min-width: 0; }
+.transit-card-tx { flex: 1 1 200px; min-width: 0; }
+.transit-card-t { font-family: var(--round); font-weight: 400; font-size: 15px; line-height: 1.3; color: var(--ink); display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.transit-card-d { font-size: 12px; line-height: 1.45; color: var(--ink-2); margin-top: 2px; overflow-wrap: anywhere; }
+.transit-card-btn { flex: 0 0 auto; }
+.region-transit-btn { flex: 0 0 auto; }
+.dhc-transit-sum { font-size: 12.5px; line-height: 1.45; color: var(--ink); overflow-wrap: anywhere; }
+.dhc-transit-links { display: flex; flex-wrap: wrap; gap: 5px 8px; align-items: center; min-width: 0; }
+.dhc-book-link { display: inline-flex; align-items: center; min-height: 30px; padding: 2px 9px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--teal) 45%, var(--line-2)); background: var(--card); color: var(--ink); text-decoration: none; font-family: var(--round); font-size: 11.5px; line-height: 1.2; }
+.dhc-book-link:hover { border-color: var(--teal); }
+.dhc-guide-btn { min-height: 30px; padding: 3px 9px; font-size: 11.5px; }
+.dhc-transit-note { font-size: 11px; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
+.dhc-dirs .dir-transit-label { flex: 1 1 100%; font-size: 11.5px; line-height: 1.3; color: var(--muted); }
+.dhc-geo-row { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px; min-width: 0; }
+.dhc-geo-state { flex: 1 1 140px; min-width: 0; font-size: 11.5px; line-height: 1.35; color: var(--ink-2); overflow-wrap: anywhere; }
+.dhc-geo-state[data-geo="1"] { color: var(--ink); }
+.dhc-geo-btn { min-height: 30px; padding: 3px 9px; font-size: 11.5px; }
+
+.transit-body { display: grid; gap: 12px; margin-top: 8px; min-width: 0; }
+.tg-sub { font-size: 13px; line-height: 1.5; color: var(--ink-2); overflow-wrap: anywhere; }
+.tg-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.tg-badge { display: inline-flex; align-items: center; font-size: 11.5px; line-height: 1.3; padding: 4px 9px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--card); overflow-wrap: anywhere; }
+.tg-badge.ok { border-color: color-mix(in srgb, var(--teal) 50%, var(--line-2)); background: color-mix(in srgb, var(--teal) 14%, var(--card)); }
+.tg-badge.soon { border-color: color-mix(in srgb, var(--gold) 55%, var(--line-2)); background: color-mix(in srgb, var(--gold) 14%, var(--card)); }
+.tg-note { font-size: 12px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
+.tg-sec { border: 1px solid var(--line); border-radius: 14px; background: var(--paper); padding: 10px 12px; display: grid; gap: 8px; min-width: 0; }
+.tg-sec h3 { font-family: var(--round); font-weight: 400; font-size: 15px; line-height: 1.3; color: var(--ink); overflow-wrap: anywhere; }
+.tg-list { display: grid; gap: 7px; }
+.tg-list li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 8px; padding-bottom: 7px; border-bottom: 1px dashed var(--line); min-width: 0; }
+.tg-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+.tg-row-tx { flex: 1 1 180px; min-width: 0; display: grid; gap: 1px; }
+.tg-row-tx b { font-weight: 400; font-size: 13px; line-height: 1.35; color: var(--ink); overflow-wrap: anywhere; }
+.tg-row-tx span { font-size: 12px; line-height: 1.4; color: var(--ink-2); overflow-wrap: anywhere; }
+.tg-a { display: inline-flex; align-items: center; gap: 3px; min-height: 32px; padding: 4px 10px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--teal) 45%, var(--line-2)); background: var(--card); color: var(--ink); text-decoration: none; font-family: var(--round); font-size: 11.5px; line-height: 1.2; white-space: nowrap; }
+.tg-a:hover { border-color: var(--teal); }
+.tg-small { font-size: 11.5px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
+.tg-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 6px; }
+.tg-card { border: 1px solid var(--line); border-radius: 12px; background: var(--card); padding: 8px 9px; display: grid; gap: 4px; min-width: 0; }
+.tg-card-h { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 6px; min-width: 0; }
+.tg-card-h b { font-weight: 400; font-size: 13px; line-height: 1.3; }
+.tg-card p { font-size: 11.5px; line-height: 1.45; color: var(--ink-2); overflow-wrap: anywhere; }
+.tg-links { display: flex; flex-wrap: wrap; gap: 5px; }
+.tg-link { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--card); color: var(--ink); text-decoration: none; font-family: var(--round); font-size: 11.5px; line-height: 1.2; overflow-wrap: anywhere; }
+.tg-link:hover { border-color: var(--teal); }
+.tg-tips { display: grid; gap: 6px; }
+.tg-tips li { display: grid; gap: 1px; font-size: 12px; line-height: 1.45; color: var(--ink-2); overflow-wrap: anywhere; }
+.tg-tips b { font-weight: 400; font-size: 12.5px; color: var(--ink); }
+.tg-foot { font-size: 11.5px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
+body.jd-lg-touch .dhc-book-link, body.jd-lg-touch .tg-a, body.jd-lg-touch .tg-link { min-height: 40px; }
+@media (max-width: 420px) {
+  .dhc-transit-links .dhc-guide-btn { width: 100%; justify-content: center; }
+  .transit-card-btn { width: 100%; justify-content: center; }
+}

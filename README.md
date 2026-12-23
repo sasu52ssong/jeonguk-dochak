@@ -1,4 +1,4 @@
-# 전국도착 (Jeonguk Dochak) — 대한민국 17개 시·도 통합 여행 허브 v4g
+# 전국도착 (Jeonguk Dochak) — 대한민국 17개 시·도 통합 여행 허브 v4h
 
 **대한민국 17개 시·도 여행을 한곳에서** — `강원도착` 수준으로 풀 상세화한 2.0 버전(v2)을 v3·v4로 다듬고, **v4b에서 전국 17개 시·도 데이터 로딩 안정성을 대수술**했습니다. 17개 시·도·**182개 시·군·구 전부에 '겉바속초' 감성 말장난 별칭**을 붙이고, 지역 첫 화면의 시·군 네이밍 칩 바 · 랜덤 히어로 실사진 · TOP 6 카드 레이아웃 수정 · 9개 시·도 Google Maps 실정보 보강을 반영했습니다. 17개 시·도 **7,538곳**(강원 892 · 제주 241 · 15개 시·도 6,405)을 시·도별 JSON으로 비동기 로딩합니다.
 
@@ -7,6 +7,24 @@
 - 브랜드: 전국도착 · Jeonguk Dochak · 全国到着 · 全国到达
 - 다국어: 한국어 / English / 日本語 / 中文 (EN·日·中 전환 시 한글 잔여 0건)
 - 디자인: 소나무·한지·금빛·청록(#00C4B4) 토큰, 다크/라이트, 모바일·PC 반응형 · **전체 타이포 주아체(Jua) 통일**(v4c)
+
+## v4h 주요 변경 — 외국인 친화 대중교통 가이드 · 거점 대중교통 안내 · 현위치 출발 길찾기 3종(transit)
+
+현진님이 "대중교통 기반도 자세히 만들어줘 / 외국인 관광객 유치에 도움이 될거야"라고 요청해, 외국인 관광객이 바로 쓸 수 있는 대중교통 안내를 전국 182개 거점과 장소 상세에 붙였습니다.
+
+- **거점 카드(#districtHubCard) 대중교통 안내 강화**: 거점 유형(`ktx`·`rail`·`bus`·`air`·`ferry`)과 시·도에 맞춘 4개 언어 요약(`#dhcTransitSum`) · 유형별 공식 예매처 바로가기(`#dhcBookLink`: KORAIL·KOBUS·한국공항공사/인천공항·KSA 여객선 예매) · 정직한 안내 `⏱ 실시간 운임·시간표는 공식 예매처에서 확인 · 실시간 도착·환승 정보 API는 3.0 예정`(`#dhcTransitNote`). 확인되지 않은 운임·소요시간은 표기하지 않았습니다.
+- **길찾기 3종 = 모두 대중교통(transit)**: 거점 카드(`#dhcDirNv`·`#dhcDirKk`·`#dhcDirGg`)와 장소 목록 카드·장소 상세 모달(`#detailDirNv`·`#detailDirKk`·`#detailDirGg`)의 네이버지도 · 카카오맵 · Google Maps 버튼을 모두 대중교통 길찾기로 연결했습니다.
+  - 네이버: `https://map.naver.com/p/directions/{출발}/{도착}/-/transit`(좌표 경도,위도 순), 카카오: `https://m.map.kakao.com/scheme/route?sp=..&ep=..&by=publictransit`, Google: `https://www.google.com/maps/dir/?api=1&origin=..&destination=..&travelmode=transit`.
+  - **GPS 현위치 출발**: 위치를 허용하면 실제 현위치 좌표가 출발지로 들어가고(`📍 출발지: 현위치`), 허용 전에는 목적지 기준(`-` 출발/`ep`만/`origin` 없음)으로 동작합니다. `📍 현위치 다시 잡기`(`#dhcGeoBtn`·`#detailGeoBtn`·`#dhcLocBtn`) 버튼을 누르면 위치를 다시 잡아 모든 길찾기 버튼에 즉시 반영합니다. 로드 시 자동으로 위치를 묻지 않습니다.
+- **외국인 친화 `🚆 대중교통 가이드` 모달(`#transitModal`) 신설 — KO/EN/JA/ZH 완역**:
+  - 허브 첫 화면 가이드 카드(`#hubTransitCard` → `#hubTransitBtn`), 시·도 화면 상단 칩(`#regionTransitBtn`), 전체 메뉴(`[data-menu="transit"]`), 거점 카드의 `🚆 대중교통 가이드` 버튼(`#dhcTransitGuideBtn`)에서 바로 열립니다.
+  - **공항 → 전국 핵심 도시**: 인천공항(ICN)·김포공항(GMP) → 서울(AREX·공항버스), 부산·경주·대구(KTX), 강릉(KTX-이음), 전주(공항버스·KTX), 제주(국내선) + 공식 예매처 링크.
+  - **교통카드·외국인 패스**: T-money · WOWPASS · 기후동행카드(서울 단기권, 외국인 구매 가능) · KORAIL Pass 비교 요약 + 공식 사이트 링크.
+  - **공식 예매·호출**: KORAIL(Let's Korail 영문 지원) · SRT · KOBUS 고속버스 · 티머니 시외버스 · 카카오 T · Uber · KSA 여객선 예매.
+  - **한국 대중교통 꿀팁**: 승·하차 태그 환승 / 현금 없는 버스(거스름돈 없음) / 길찾기 앱 선택(네이버·카카오 지도가 한국 대중교통 경로에 강함, Google Maps는 영문 UI) / 승강장·정류장 확인.
+  - **실시간 구분 배지**: `✅ 공식 예매·길찾기 연동 운영 중` · `⏳ 실시간 버스·지하철 도착시간·환승 API는 3.0 예정` · `실시간 운임·시간표는 공식 예매처에서 확인`을 정직하게 표기.
+- **버전**: 서비스워커 캐시 `jeonguk-dochak-v4h`(`assets/app.css?v=4h`·`assets/app.js?v=4h`), 푸터·메타·README `전국도착 v4h`.
+- **검증**: `work_jeonguk/verify_v4h.py` — 로컬·라이브 4뷰포트(390-dark·360-dark·390-light·1440-dark)에서 가이드 열기/닫기·EN/JA/ZH 한글 0·거점 카드 transit 3종 딥링크(무위치/현위치 GPS 목 조합)·장소 상세 transit 링크·유형 5종(ktx/rail/bus/air/ferry) 요약·공식 예매처·가로 넘침 0·콘솔 오류 0 + v4g 지도 스크롤 우선·`?sido` 딥링크 회귀 0.
 
 ## v4g 주요 변경 — 모바일 스크롤 시 지도 끌림 수정 · ?sido 딥링크 점검 · 정적 기본값 정리
 

@@ -58,7 +58,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
-<link rel="stylesheet" href="assets/app.css?v=4g">
+<link rel="stylesheet" href="assets/app.css?v=4h">
 <script type="application/ld+json" id="jd-jsonld">{"@context":"https://schema.org","@type":"WebApplication","name":"전국도착","alternateName":"Jeonguk Dochak","url":"https://sasu52ssong.github.io/jeonguk-dochak/","description":"대한민국 17개 시·도 여행을 한곳에서 — 지도 핀, 시군구·카테고리 필터, OSRM 도로 동선, 맞춤 일정, 경비 계산기.","applicationCategory":"TravelApplication","operatingSystem":"Web","inLanguage":["ko","en","ja","zh"]}</script>
 </head>
 <body>
@@ -168,6 +168,14 @@
           <button id="hubStartMap" class="start-btn" type="button"><span aria-hidden="true">🗺️</span> <b data-i18n="quickMap">지도에서 코스 그리기</b></button>
           <button id="hubStartItin" class="start-btn cta" type="button"><span aria-hidden="true">✨</span> <b data-i18n="quickItin">맞춤 일정 만들기</b></button>
         </div>
+        <!-- v4h: 외국인 친화 대중교통 가이드 카드 -->
+        <section class="transit-card" id="hubTransitCard" aria-labelledby="hubTransitCardTitle">
+          <div class="transit-card-tx">
+            <h2 class="transit-card-t" id="hubTransitCardTitle"><span aria-hidden="true">🚆</span> <span data-i18n="transitCardTitle">외국인 친화 대중교통 가이드</span></h2>
+            <p class="transit-card-d" data-i18n="transitCardDesc">공항에서 전국 핵심 도시로 가는 법 · 교통카드·패스 · 공식 예매처 · 한국 대중교통 꿀팁을 한곳에서 확인하세요.</p>
+          </div>
+          <button id="hubTransitBtn" class="btn cta sm transit-card-btn" type="button"><span data-i18n="transitOpenBtn">가이드 열기</span> →</button>
+        </section>
         <!-- 17개 시·도 네이밍 칩 바 (강원도착의 시·군 네이밍 칩 바와 같은 위치·모양) -->
         <section class="area-naming hub-naming" id="hubNaming" aria-labelledby="hubNamingTitle">
           <div class="area-nh">
@@ -208,6 +216,7 @@
   <section id="region" class="region" hidden aria-live="polite">
     <div class="region-bar">
       <button id="backHub" class="btn ghost sm">← <span data-i18n="backHub">17개 시·도 선택</span></button>
+      <button id="regionTransitBtn" class="btn ghost sm region-transit-btn" type="button" data-i18n="transitGuideBtn">🚆 대중교통 가이드</button>
       <div class="sido-quick" id="sidoQuick" aria-label="시·도 바로가기"></div>
     </div>
 
@@ -285,12 +294,23 @@
           <div class="dhc-hub-main"><span class="dhc-hub-ico" id="dhcHubIco" aria-hidden="true">🚉</span><b class="dhc-hub-name" id="dhcHubName"></b></div>
           <div class="dhc-eta"><span class="dhc-eta-tx" id="dhcEtaTx"></span><button class="btn ghost sm dhc-loc-btn" id="dhcLocBtn" type="button" hidden>📍 내 위치로 거리 보기</button></div>
           <p class="dhc-eta-note" id="dhcEtaNote"></p>
+          <p class="dhc-transit-sum" id="dhcTransitSum"></p>
+          <div class="dhc-transit-links">
+            <a class="dhc-book-link" id="dhcBookLink" target="_blank" rel="noopener"></a>
+            <button class="btn ghost sm dhc-guide-btn" id="dhcTransitGuideBtn" type="button" data-i18n="transitGuideBtn">🚆 대중교통 가이드</button>
+          </div>
+          <p class="dhc-transit-note" id="dhcTransitNote"></p>
         </div>
         <div class="dhc-dirs">
-          <a class="dir-link nv" id="dhcDirNv" target="_blank" rel="noopener" aria-label="네이버 지도">네이버</a>
-          <a class="dir-link kk" id="dhcDirKk" target="_blank" rel="noopener" aria-label="카카오 길찾기">카카오</a>
-          <a class="dir-link gg" id="dhcDirGg" target="_blank" rel="noopener" aria-label="구글 지도">구글</a>
+          <span class="dir-transit-label" data-i18n="dirTransitLabel">🚌 대중교통 길찾기</span>
+          <a class="dir-link nv" id="dhcDirNv" target="_blank" rel="noopener" aria-label="네이버 대중교통 길찾기" data-mode="transit">네이버</a>
+          <a class="dir-link kk" id="dhcDirKk" target="_blank" rel="noopener" aria-label="카카오 대중교통 길찾기" data-mode="transit">카카오</a>
+          <a class="dir-link gg" id="dhcDirGg" target="_blank" rel="noopener" aria-label="Google Maps 대중교통 길찾기" data-mode="transit">구글</a>
           <button class="btn cta sm dhc-route-btn" id="dhcAddRoute" type="button">＋ 거점 동선 담기</button>
+        </div>
+        <div class="dhc-geo-row">
+          <span class="dhc-geo-state" id="dhcGeoState"></span>
+          <button class="btn ghost sm dhc-geo-btn" id="dhcGeoBtn" type="button">📍 현위치 다시 잡기</button>
         </div>
         <div class="dhc-tabs" id="dhcTabs" role="group" aria-label="소속 카테고리 필터"></div>
       </section>
@@ -519,7 +539,7 @@
       <button id="partnerOpen" class="btn ghost sm" type="button"><span aria-hidden="true">🏢</span> <span data-i18n="partnerBtn">입점·제휴 신청</span></button>
     </div>
     <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다.</p>
-    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4g · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
+    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4h · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
   </div>
 </footer>
 
@@ -672,6 +692,7 @@
         <div class="row">
           <button type="button" class="btn ghost sm" data-menu="partner" data-i18n="tilePartner">🏢 업체 입점·제휴</button>
           <button type="button" class="btn ghost sm" data-menu="inquiry" data-i18n="cardEdit">✏️ 정보 수정·폐업 제보</button>
+          <button type="button" class="btn ghost sm" data-menu="transit" id="menuTransitBtn" data-i18n="transitGuideBtn">🚆 대중교통 가이드</button>
           <button type="button" class="btn ghost sm" data-menu="hub" data-i18n="backHub">17개 시·도 선택</button>
           <button type="button" class="btn ghost sm" data-menu="admin" id="adminBtn" data-i18n="adminTitle">🔒 관리자 잠금</button>
         </div>
@@ -680,9 +701,19 @@
   </div>
 </div>
 
+<!-- v4h: 외국인 친화 대중교통 가이드 모달 -->
+<div id="transitModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="transitTitle">
+  <div class="modal-back" data-close="transitModal"></div>
+  <div class="modal-panel transit-panel">
+    <button class="modal-x" type="button" data-close="transitModal" aria-label="닫기">✕</button>
+    <h2 id="transitTitle" class="modal-h"><span aria-hidden="true">🚆</span> <span id="transitTitleTx" data-i18n="transitGuideText">대중교통 가이드</span></h2>
+    <div id="transitBody" class="transit-body"></div>
+  </div>
+</div>
+
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <button id="toTop" class="to-top" type="button" aria-label="맨 위로" hidden>↑</button>
 
-<script src="assets/app.js?v=4g"></script>
+<script src="assets/app.js?v=4h"></script>
 </body>
 </html>
