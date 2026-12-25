@@ -428,7 +428,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v4j · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4j · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4j・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4j · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 2026.12'],
+    footMeta: ['전국도착 v4k · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4k · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4k・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4k · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 2026.12'],
     /* ── v4e: 강원도착 v47처럼 맞춘 첫 화면·지도·동선·상태 스트립·글씨 크기 ── */
     stepSearch: ['통합 검색 & 여행 시작', 'Integrated search & trip start', '統合検索＆旅のスタート', '综合搜索 & 开始旅行'],
     hubSearchPh: ['시·도·지역·별칭 검색', 'Search regions · cities · nicknames', '市・道・地域・ニックネーム検索', '搜索市·道·地区·昵称'],
@@ -621,7 +621,9 @@
     v4jEdPick: ['편집자 추천', 'Editor pick', '編集部おすすめ', '编辑推荐'],
     v4jWiki: ['위키백과·위키데이터', 'Wikipedia · Wikidata', 'ウィキペディア・ウィキデータ', '维基百科·维基数据'],
     v4jSrcPublic: ['공개 관광 자료', 'Public tourism data', '公開観光資料', '公开旅游资料'],
-    v4jSearchDialog: ['검색 제안과 최근 검색어', 'Search suggestions and recent searches', '検索候補と最近の検索', '搜索建议与最近搜索']
+    v4jSearchDialog: ['검색 제안과 최근 검색어', 'Search suggestions and recent searches', '検索候補と最近の検索', '搜索建议与最近搜索'],
+    /* ── v4k: 제보·입점 폼 스팸 방지(쿨다운 안내) ── */
+    v4kCooldown: ['잠시 후 다시 보내 주세요 — {0}초 후에 보낼 수 있어요.', 'Please wait a moment — you can send again in {0}s.', 'しばらくしてからもう一度送信してください — {0}秒後に送信できます。', '请稍候 — {0}秒后可再次提交。']
   };
   function t(key) {
     var row = T[key];
@@ -3151,17 +3153,54 @@
     }).join('');
     if (cur) sel.value = cur;
   }
+  /* ═══════════ 17c. v4k: 제보·입점 폼 스팸 방지 — 허니팟 · 중복 제출 잠금 · 연속 제출 쿨다운(0원, 클라이언트 범위) ═══════════ */
+  var V4K_COOLDOWN_MS = 30000;
+  var V4K_BUSY = {};
+  function v4kHoneypotFilled(form) {
+    if (!form) return false;
+    var hp = form.querySelector('.hp-field input');
+    return !!(hp && String(hp.value || '').trim());
+  }
+  function v4kCooldownLeft(key) {
+    var t0 = Number(LS.get(key, 0)) || 0;
+    var left = t0 + V4K_COOLDOWN_MS - Date.now();
+    return left > 0 ? Math.ceil(left / 1000) : 0;
+  }
+  function v4kMarkSubmit(key) { LS.set(key, Date.now()); }
+  function v4kSetBusy(form, key, on) {
+    V4K_BUSY[key] = !!on;
+    var b = form ? form.querySelector('button[type="submit"]') : null;
+    if (b) b.disabled = !!on;
+    if (form) form.setAttribute('aria-busy', on ? 'true' : 'false');
+  }
+  function v4kBlockCooldown(key, statusEl) {
+    var left = v4kCooldownLeft(key);
+    if (left > 0) {
+      var msg = t('v4kCooldown', left);
+      if (statusEl) statusEl.textContent = msg;
+      toast(msg);
+      return true;
+    }
+    return false;
+  }
   function openPartner() {
     showModal('partnerModal');
     $('#partnerDone').hidden = true;
     $('#partnerForm').hidden = false;
+    v4kSetBusy($('#partnerForm'), 'partner', false);
     paintPartnerSelect();
     setTimeout(function () { var el = $('#pName'); if (el) el.focus(); }, 50);
   }
   function submitPartner(e) {
     e.preventDefault();
+    var form = $('#partnerForm');
+    if (v4kHoneypotFilled(form)) return;                 // 봇이 숨은 칸을 채우면 조용히 차단(저장·전송 없음)
+    if (V4K_BUSY.partner) return;                        // 전송 중 중복 클릭 무시
+    if (v4kBlockCooldown('jd.v4k.cd.partner', $('#partnerStatus'))) return;
     var name = ($('#pName').value || '').trim();
     if (!name) { $('#partnerStatus').textContent = t('pNeedName'); $('#pName').focus(); return; }
+    v4kSetBusy(form, 'partner', true);
+    v4kMarkSubmit('jd.v4k.cd.partner');
     var now = new Date();
     var stamp = now.getFullYear() + pad2(now.getMonth() + 1) + pad2(now.getDate());
     var rnd = String(Math.floor(1000 + Math.random() * 9000));
@@ -3179,6 +3218,7 @@
     var statusEl = $('#partnerStatus'); statusEl.textContent = t('pStatusSend');
     var url = webhookUrl();
     var done = function (sent) {
+      v4kSetBusy(form, 'partner', false);
       statusEl.textContent = '';
       $('#partnerForm').hidden = true;
       var box = $('#partnerDone'); box.hidden = false;
@@ -3251,7 +3291,16 @@
     var si = $('#searchInput');
     var onSearch = debounce(function () { STATE.filters.q = si.value || ''; applyFilters(); $('#searchClear').hidden = !si.value; }, 110);
     si.addEventListener('input', onSearch);
-    $('#searchClear').addEventListener('click', function () { si.value = ''; STATE.filters.q = ''; $('#searchClear').hidden = true; applyFilters(); si.focus(); });
+    // v4k: 지우기 버튼 — 커스텀 ✕ 1개만 · 클릭 시 검색어 초기화 + 자동완성 닫힘 + 포커스 유지(최근 검색어 재팝업 없음)
+    var scClr = $('#searchClear');
+    if (scClr) {
+      scClr.addEventListener('mousedown', function (e) { e.preventDefault(); });
+      scClr.addEventListener('click', function () {
+        si.value = ''; STATE.filters.q = ''; scClr.hidden = true;
+        v4jKeepFocus(si); try { v4jCloseDd(); } catch (e4k) {}
+        applyFilters();
+      });
+    }
     $('#sortSel').addEventListener('change', function (e) { STATE.filters.sort = e.target.value; applyFilters(); });
     // 첫 화면 시·군 네이밍 칩 바 — 누르면 해당 시·군으로 즉시 필터 + 결과 위치로 스크롤
     var areaChipsEl = $('#areaChips');
@@ -3346,10 +3395,16 @@
       hsIn.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); hubSearchGo(); } });
     }
     var hsClr = $('#hubSearchClear');
-    if (hsClr) hsClr.addEventListener('click', function () {
-      var inp = $('#hubSearchInput'); if (inp) { inp.value = ''; inp.focus(); }
-      STATE.hub.q = ''; hsClr.hidden = true; renderSidoGrid();
-    });
+    if (hsClr) {
+      hsClr.addEventListener('mousedown', function (e) { e.preventDefault(); });
+      hsClr.addEventListener('click', function () {
+        var inp = $('#hubSearchInput');
+        STATE.hub.q = ''; hsClr.hidden = true;
+        if (inp) { inp.value = ''; v4jKeepFocus(inp); }
+        try { v4jCloseDd(); } catch (e4k) {}
+        renderSidoGrid();
+      });
+    }
     var hsGo = $('#hubSearchGo');
     if (hsGo) hsGo.addEventListener('click', hubSearchGo);
     var hsChips = $('#hubSidoChips');
@@ -3780,6 +3835,7 @@
     var p = placeId ? SIDO_PLACE(placeId) : null;
     $('#inquiryDone').hidden = true;
     $('#inquiryForm').hidden = false;
+    v4kSetBusy($('#inquiryForm'), 'inquiry', false);
     $('#inquiryStatus').textContent = '';
     $('#inqPlace').value = p ? nameOf(p) : '';
     $('#inquiryModal').setAttribute('data-place', placeId || '');
@@ -3788,9 +3844,15 @@
   }
   function submitInquiry(e) {
     e.preventDefault();
+    var form = $('#inquiryForm');
+    if (v4kHoneypotFilled(form)) return;                 // 봇이 숨은 칸을 채우면 조용히 차단(저장 없음)
+    if (V4K_BUSY.inquiry) return;                        // 중복 제출 잠금
+    if (v4kBlockCooldown('jd.v4k.cd.inquiry', $('#inquiryStatus'))) return;
     var place = ($('#inqPlace').value || '').trim(), msg = ($('#inqMsg').value || '').trim();
     if (!place) { $('#inquiryStatus').textContent = t('inquiryNeedPlace'); $('#inqPlace').focus(); return; }
     if (!msg) { $('#inquiryStatus').textContent = t('inquiryNeedMsg'); $('#inqMsg').focus(); return; }
+    v4kSetBusy(form, 'inquiry', true);
+    v4kMarkSubmit('jd.v4k.cd.inquiry');
     var now = new Date();
     var no = 'JK-I-' + now.getFullYear() + pad2(now.getMonth() + 1) + pad2(now.getDate()) + '-' + String(Math.floor(1000 + Math.random() * 9000));
     var rec = { no: no, at: now.toISOString().slice(0, 16).replace('T', ' '), place: place, type: $('#inqType').value, msg: msg,
@@ -3800,6 +3862,7 @@
     var box = $('#inquiryDone'); box.hidden = false;
     box.innerHTML = '<b>' + esc(t('inquiryDone')) + '</b><div>' + esc(t('inquiryDoneBody', no)) + '</div><button class="btn ghost sm" type="button" data-close="inquiryModal">' + esc(t('close')) + '</button>';
     toast(t('inquiryDone'));
+    setTimeout(function () { v4kSetBusy(form, 'inquiry', false); }, 600);
   }
   function openMyTrip() {
     var body = $('#myTripBody'); if (!body) return;
@@ -4593,6 +4656,11 @@
     d.style.top = Math.round(r.bottom + 6) + 'px';
     d.style.maxHeight = Math.round(Math.max(180, Math.min(420, window.innerHeight - r.bottom - 16))) + 'px';
   }
+  function v4jKeepFocus(inp) {
+    // v4k: 지우기 버튼으로 비운 직후에는 입력에 포커스를 남기되 최근 검색어 패널을 다시 열지 않는다
+    if (inp) V4J.noFocusOpenUntil = Date.now() + 600;
+    try { if (inp) inp.focus(); } catch (e) {}
+  }
   function v4jCloseDd() {
     if (V4J.dd) { V4J.dd.hidden = true; V4J.dd.style.display = ''; }
     V4J.open = null; V4J.active = -1; V4J.items = [];
@@ -4701,6 +4769,7 @@
       if (!inp) return;
       inp.addEventListener('focus', function () {
         V4J.ctx = ctx; V4J.active = -1;
+        if (V4J.noFocusOpenUntil && Date.now() < V4J.noFocusOpenUntil) return;
         if (!inp.value.trim()) setTimeout(function () { if (document.activeElement === inp) v4jOpenRecents(); }, 20);
         else setTimeout(function () { if (document.activeElement === inp) v4jOpenSug(inp.value); }, 20);
       });
@@ -4880,7 +4949,7 @@
   function v4jBuildIcs(kind) {
     var stops = v4jStops(kind); if (!stops.length) return '';
     var base = v4jBaseDate();
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4j//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4k//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
       'X-WR-CALNAME:' + v4jIcsEsc(t('v4jIcsCal', base)), 'X-WR-TIMEZONE:Asia/Seoul',
       'BEGIN:VTIMEZONE', 'TZID:Asia/Seoul', 'BEGIN:STANDARD', 'DTSTART:19700101T000000', 'TZOFFSETFROM:+0900', 'TZOFFSETTO:+0900', 'TZNAME:KST', 'END:STANDARD', 'END:VTIMEZONE'];
     var stamp = v4jStamp(), n = 0;
