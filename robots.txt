@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sasu52ssong.github.io/jeonguk-dochak/sitemap.xml

@@ -40,8 +40,8 @@
   h.classList.toggle('text-small', size === 'small');
 })();
 </script>
-<title>전국도착 — 대한민국 17개 시·도 여행 지도·맞춤 일정</title>
-<meta name="description" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서. 강원 892곳·제주 241곳·15개 시·도 6,405곳(전국 7,538곳, 182개 시·군·구 교통 거점·캐릭터)의 지도, 시군구·카테고리 필터, OSRM 실제 도로 동선, 맞춤 일정, 경비 계산기, 한/영/일/중 언어 지원.">
+<title>전국도착 — 대한민국 17개 시·도 여행 지도·맛집·숙소·맞춤 일정</title>
+<meta name="description" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서. 전국 7,538곳(182개 시·군·구) 여행지·맛집·숙소 지도, 초성·자동완성 검색, 실제 도로 동선, 맞춤 일정과 캘린더(.ics) 내보내기, 경비 계산기, 한/영/일/중 지원.">
 <meta name="keywords" content="전국도착, 전국 여행, 강원도착, 제주도착, 17개 시도, 대한민국 여행 지도, 맞춤 일정, 여행 경비 계산기">
 <link rel="canonical" href="https://sasu52ssong.github.io/jeonguk-dochak/">
 <meta property="og:type" content="website">
@@ -50,16 +50,31 @@
 <meta property="og:description" content="17개 시·도를 고르면 캐릭터 핀 지도·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 7,538곳 · 182개 시·군·구 캐릭터.">
 <meta property="og:url" content="https://sasu52ssong.github.io/jeonguk-dochak/">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://sasu52ssong.github.io/jeonguk-dochak/icons/icon-512.png">
+<meta property="og:image:alt" content="전국도착 앱 아이콘">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="전국도착 — 대한민국 17개 시·도 여행을 한곳에서">
 <meta name="twitter:description" content="17개 시·도 통합 여행 허브 — 지도·동선·맞춤 일정·경비 계산기.">
+<meta name="twitter:image" content="https://sasu52ssong.github.io/jeonguk-dochak/icons/icon-512.png">
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
-<link rel="stylesheet" href="assets/app.css?v=4i">
+<link rel="stylesheet" href="assets/app.css?v=4j">
 <script type="application/ld+json" id="jd-jsonld">{"@context":"https://schema.org","@type":"WebApplication","name":"전국도착","alternateName":"Jeonguk Dochak","url":"https://sasu52ssong.github.io/jeonguk-dochak/","description":"대한민국 17개 시·도 여행을 한곳에서 — 지도 핀, 시군구·카테고리 필터, OSRM 도로 동선, 맞춤 일정, 경비 계산기.","applicationCategory":"TravelApplication","operatingSystem":"Web","inLanguage":["ko","en","ja","zh"]}</script>
+<meta name="naver-site-verification" content="">
+<meta name="google-site-verification" content="">
+<!-- v4j:GA4 start -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-75JMC6HYLZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-75JMC6HYLZ');
+</script>
+<!-- v4j:GA4 end -->
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
@@ -569,8 +584,8 @@
       <a class="sns-btn" data-sns="instagram" id="footIg" href="https://www.instagram.com/explore/tags/%EC%A0%84%EA%B5%AD%EB%8F%84%EC%B0%A9/" target="_blank" rel="noopener"><svg class="sns-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-ig"/></svg><span data-i18n="snsIg">인스타그램</span></a>
       <button id="partnerOpen" class="btn ghost sm" type="button"><span aria-hidden="true">🏢</span> <span data-i18n="partnerBtn">입점·제휴 신청</span></button>
     </div>
-    <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다.</p>
-    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4i · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
+    <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다. 방문 통계는 Google Analytics 익명 통계로만 수집됩니다.</p>
+    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4j · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12</p>
   </div>
 </footer>
 
@@ -745,6 +760,6 @@
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <button id="toTop" class="to-top" type="button" aria-label="맨 위로" data-i18n-aria="toTopAria" hidden>↑</button>
 
-<script src="assets/app.js?v=4i"></script>
+<script src="assets/app.js?v=4j"></script>
 </body>
 </html>

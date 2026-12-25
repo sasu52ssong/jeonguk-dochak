@@ -1,4 +1,4 @@
-# 전국도착 (Jeonguk Dochak) — 대한민국 17개 시·도 통합 여행 허브 v4i
+# 전국도착 (Jeonguk Dochak) — 대한민국 17개 시·도 통합 여행 허브 v4j
 
 **대한민국 17개 시·도 여행을 한곳에서** — `강원도착` 수준으로 풀 상세화한 2.0 버전(v2)을 v3·v4로 다듬고, **v4b에서 전국 17개 시·도 데이터 로딩 안정성을 대수술**했습니다. 17개 시·도·**182개 시·군·구 전부에 '겉바속초' 감성 말장난 별칭**을 붙이고, 지역 첫 화면의 시·군 네이밍 칩 바 · 랜덤 히어로 실사진 · TOP 6 카드 레이아웃 수정 · 9개 시·도 Google Maps 실정보 보강을 반영했습니다. 17개 시·도 **7,538곳**(강원 892 · 제주 241 · 15개 시·도 6,405)을 시·도별 JSON으로 비동기 로딩합니다.
 
@@ -7,6 +7,18 @@
 - 브랜드: 전국도착 · Jeonguk Dochak · 全国到着 · 全国到达
 - 다국어: 한국어 / English / 日本語 / 中文 (EN·日·中 전환 시 한글 잔여 0건)
 - 디자인: 소나무·한지·금빛·청록(#00C4B4) 토큰, 다크/라이트, 모바일·PC 반응형 · **전체 타이포 주아체(Jua) 통일**(v4c)
+
+## v4j 주요 변경 — 강원도착 v49o~v49p 이식 (통합 검색 · .ics/카톡 공유 · 데이터 출처 · SEO/GA4 · 접근성 대비 마감)
+
+강원도착 v49o~v49p의 마무리 기능을 전국도착 구조에 맞게 이식했습니다.
+
+- **① 통합 검색 다듬기**: 허브(`#hubSearchInput`)·시·도(`#searchInput`) 검색창에 **초성 검색**(표준 초성 19자 — `ㅅㅊ`→속초시, `ㅂㅅ`→부산, `ㄱㅈ`→광주/경주시), **자동완성 드롭다운**(최대 8개: 시·도 17, 시·군·구 182(별칭·행정명), 현재 시·도 장소명, 카테고리), **최근 검색어**(`localStorage jd.v4j.recent` 최대 8개, 개별 ✕·전체 삭제), **공백 무시·자모 편집거리 1 오타 보정**(결과가 적을 때만, `이렇게 찾았어요: …` 표시)을 추가했습니다. 키보드 `↑↓ Enter Esc`, 항목 최소 높이 48px(터치 44px 이상), EN/JA/ZH 번역. 시·도 JSON 지연 로드 구조는 그대로 두고, 182개 시·군·구는 가벼운 정적 인덱스(약 21KB)로만 미리 들고 있습니다. 시·군·구 제안을 고르면 그 시·도가 열리며 해당 시·군·구 필터가 바로 적용됩니다.
+- **② 일정 `.ics` 캘린더 내보내기 + 카카오톡 공유**: 맞춤 일정 결과(`#itinOut`)와 내 동선 결과(`#routeSum`)에 `📅 캘린더에 추가 (.ics)`·`💬 카카오톡 공유` 버튼을 추가했습니다. `.ics`는 RFC 5545(VCALENDAR·VTIMEZONE `Asia/Seoul`·VEVENT, `DTSTART/DTEND;TZID=Asia/Seoul`, SUMMARY·LOCATION·GEO·DESCRIPTION·URL, 75옥텟 폴딩·CRLF·이스케이프)로 만들어 `jeonguk-dochak-{시도}-YYYYMMDD.ics` 파일로 내려받습니다. 카카오톡 공유는 `navigator.share` 우선 → 미지원/실패 시 `clipboard.writeText`(→ textarea 폴백) + 토스트 `일정을 복사했어요 — 카카오톡을 열어 붙여넣기 하세요.` (가짜 SDK·`kakaotalk://` 없음).
+- **③ 데이터 출처 표기 + 사실/추천 구분**: 장소 카드(`.pcard`)와 상세 모달(`#detailPanel`)에 실제 데이터의 `source`·`verifiedAt` 필드만 조합한 `📎 출처: … · 최종 확인 2026.12` 줄을 표시합니다(없는 출처 창작 없음). 사실 정보(주소·운영시간·요금·주차·종류)에는 `사실 정보 · 요금·주차·영업시간·주소` 라벨, 요약·팁 문구에는 `✨ 편집자 추천` 배지를 붙였습니다. EN/JA/ZH 번역.
+- **④ SEO·GA4**: `<meta name="naver-site-verification" content="">`·`<meta name="google-site-verification" content="">` 자리 추가, HTML `<title>`·description 보강, `og:image`·`twitter:card=summary_large_image` 추가, `robots.txt`·`sitemap.xml`(허브 + `?sido=…` 17개 = 18 URL) 생성. **GA4 `G-75JMC6HYLZ`** `gtag.js` 를 웹 `index.html` `<head>` 에 삽입(미니앱 빌드에서는 제거). 푸터 안내에 익명 통계 문구 추가. 절차 문서 `work_jeonguk/seo_console_setup.md`.
+- **⑤ 접근성·대비 마감**: 라이트 `--muted` #667269(4.42)→#55605A, 텍스트용 `--teal-tx`(#00736A)·`--gold-tx`(#8A5A12) 분리, 라이트 신뢰도 점 색, 다크 `.foot-brand`·식사 스톱 번호 배지, `.route-draw-btn` 배경(#B8431F), `.badge.cat` 배경(72% 혼합) 보정 → 계산 스타일 대비 실패 0. `:focus-visible`, `prefers-reduced-motion`, 보이는 `h1` 1개·제목 단계 점검·빈 aria-label 0 확인.
+- **버전**: 서비스워커 캐시 `jeonguk-dochak-v4j`(`assets/app.css?v=4j`·`assets/app.js?v=4j`), 푸터·메타·README `전국도착 v4j`.
+- **검증**: `work_jeonguk/verify_v4j.py` — 로컬·라이브 4뷰포트(390-dark·360-dark·390-light·1440-dark)에서 초성·자동완성·최근 검색어·오타 보정, `.ics` 실제 다운로드 파일 내용, 카톡 공유(share/복사 폴백), 출처·사실/추천 표시, robots/sitemap 200, GA4 스니펫, 대비·제목·aria, 기존 v4g~v4i 회귀, 가로 넘침 0·콘솔 오류 0.
 
 ## v4i 주요 변경 — 여행 혜택·업체 제휴 · 거리 4단계 상태 · 이동 수단 3종 · EN/JA/ZH 보강
 

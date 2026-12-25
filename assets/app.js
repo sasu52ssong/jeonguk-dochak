@@ -208,7 +208,7 @@
     pStatusSend: ['전송 중…', 'Sending…', '送信中…', '发送中…'],
     snsYt: ['유튜브', 'YouTube', 'YouTube', 'YouTube'],
     snsIg: ['인스타그램', 'Instagram', 'Instagram', 'Instagram'],
-    footNote: ['관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다.', 'Details may change — please double-check hours, fees and closures before visiting. Coordinates and summaries come from public/official sources; road routes are from OSRM (no live traffic).', '観光情報は変更されることがあります。訪問前に営業時間・料金・休館日をもう一度ご確認ください。道路ルートはOSRM（リアルタイム交通未反映）基準です。', '旅游信息可能变动，访问前请再次确认营业时间、费用与休息日。道路路线基于OSRM（不含实时路况）。'],
+    footNote: ['관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다. 방문 통계는 Google Analytics 익명 통계로만 수집됩니다.', 'Details may change — please double-check hours, fees and closures before visiting. Coordinates and summaries come from public/official sources; road routes are from OSRM (no live traffic). Visits are counted only with anonymous Google Analytics statistics.', '観光情報は変更されることがあります。訪問前に営業時間・料金・休館日をもう一度ご確認ください。道路ルートはOSRM（リアルタイム交通未反映）基準です。訪問統計はGoogle Analyticsの匿名統計のみで収集されます。', '旅游信息可能变动，访问前请再次确认营业时间、费用与休息日。道路路线基于OSRM（不含实时路况）。访问统计仅以 Google Analytics 匿名统计方式收集。'],
     adminTitle: ['관리자 잠금', 'Admin lock', '管理者ロック', '管理员锁定'],
     adminLockDesc: ['관리자 메뉴는 비밀번호로 잠겨 있습니다. 비밀번호는 저장되지 않고 SHA-256 해시로만 비교합니다.', 'The admin menu is locked. The password is never stored and is checked only as a SHA-256 hash.', '管理者メニューはパスワードで保護されています。パスワードは保存せずSHA-256ハッシュのみで照合します。', '管理菜单已锁定。密码不会保存，仅以SHA-256哈希比对。'],
     unlock: ['열기', 'Unlock', '開く', '解锁'],
@@ -428,7 +428,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v4i · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4i · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4i・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4i · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 2026.12'],
+    footMeta: ['전국도착 v4j · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4j · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4j・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4j · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 2026.12'],
     /* ── v4e: 강원도착 v47처럼 맞춘 첫 화면·지도·동선·상태 스트립·글씨 크기 ── */
     stepSearch: ['통합 검색 & 여행 시작', 'Integrated search & trip start', '統合検索＆旅のスタート', '综合搜索 & 开始旅行'],
     hubSearchPh: ['시·도·지역·별칭 검색', 'Search regions · cities · nicknames', '市・道・地域・ニックネーム検索', '搜索市·道·地区·昵称'],
@@ -590,7 +590,38 @@
     pKindPh: ['숙소·맛집·카페·체험', 'Stay · restaurant · café · activity', '宿泊・飲食・カフェ・体験', '住宿·餐饮·咖啡·体验'],
     pProductPh: ['입점·추천 노출·배너·축제 홍보', 'Listing · featured placement · banner · festival promo', '掲載・おすすめ表示・バナー・祭りPR', '入驻·推荐展示·横幅·节庆宣传'],
     sidoCardAria: ['{0} · {1}', '{0} · {1}', '{0} · {1}', '{0} · {1}'],
-    modalCloseAria: ['닫기', 'Close', '閉じる', '关闭']
+    modalCloseAria: ['닫기', 'Close', '閉じる', '关闭'],
+    /* ── v4j: 통합 검색(초성·자동완성·최근 검색어·오타 보정) · .ics 캘린더 · 카카오톡 공유 · 데이터 출처 · 사실/편집자 추천 ── */
+    v4jSug: ['검색 제안', 'Suggestions', '検索候補', '搜索建议'],
+    v4jChoRes: ['초성 검색 결과', 'Consonant search results', '初声検索の結果', '初声搜索结果'],
+    v4jRecent: ['최근 검색어', 'Recent searches', '最近の検索', '最近搜索'],
+    v4jRecentClearAll: ['전체 삭제', 'Clear all', 'すべて削除', '全部删除'],
+    v4jRecentEmpty: ['최근 검색어가 없어요 — 찾는 곳을 입력해 보세요.', 'No recent searches — type where you want to go.', '最近の検索はありません — 行き先を入力してみてください。', '暂无最近搜索 — 请输入想去的地方。'],
+    v4jChoHint: ['초성으로 찾기 — 예: ㅅㅊ → 속초', 'Search by initial consonants — type only the first consonants of a place name, e.g. Sokcho', '初声で検索 — 地名の初声だけを入力（例：束草）', '按初声搜索 — 只输入地名的初声（例：束草）'],
+    v4jFixTpl: ['이렇게 찾았어요: {0}', 'Did you mean: {0}?', 'もしかして：{0}', '你是不是要找：{0}'],
+    v4jRecentRemoved: ['최근 검색어에서 지웠어요', 'Removed from recent searches', '最近の検索から削除しました', '已从最近搜索中删除'],
+    v4jRecentCleared: ['최근 검색어를 모두 지웠어요', 'Cleared recent searches', '最近の検索をすべて削除しました', '已清空最近搜索'],
+    v4jRecentDelAria: ['최근 검색어 삭제', 'Remove recent search', '最近の検索を削除', '删除最近搜索'],
+    v4jUnit: ['곳', ' places', 'か所', '处'],
+    v4jCatCount: ['카테고리 · {0}곳', 'Category · {0} places', 'カテゴリー・{0}か所', '分类 · {0}处'],
+    v4jIcsBtn: ['📅 캘린더에 추가 (.ics)', '📅 Add to calendar (.ics)', '📅 カレンダーに追加 (.ics)', '📅 添加到日历 (.ics)'],
+    v4jShareBtn: ['💬 카카오톡 공유', '💬 Share via KakaoTalk', '💬 カカオトークで共有', '💬 通过 KakaoTalk 分享'],
+    v4jIcsTitle: ['전국도착 여행 일정', 'Jeonguk Dochak trip itinerary', '全国到着 旅行日程', '全国到达 旅行行程'],
+    v4jIcsSaved: ['일정을 .ics 파일로 저장했어요 — 캘린더 앱에서 열어 추가하세요.', 'Saved your itinerary as an .ics file — open it in your calendar app to add it.', '日程を.icsファイルで保存しました — カレンダーアプリで開いて追加してください。', '已将行程保存为 .ics 文件 — 请在日历应用中打开并添加。'],
+    v4jIcsEmpty: ['공유할 일정이 없어요 — 먼저 일정을 만들어 주세요.', 'There is no itinerary to share — build one first.', '共有できる日程がありません — 先に日程を作ってください。', '没有可分享的行程 — 请先生成行程。'],
+    v4jIcsFail: ['저장하지 못했어요 — 잠시 후 다시 시도해 주세요.', 'Could not save — please try again in a moment.', '保存できませんでした — しばらくしてから再試行してください。', '保存失败 — 请稍后重试。'],
+    v4jShareCopied: ['일정을 복사했어요 — 카카오톡을 열어 붙여넣기 하세요.', 'Itinerary copied — open KakaoTalk and paste it.', '日程をコピーしました — カカオトークを開いて貼り付けてください。', '已复制行程 — 请打开 KakaoTalk 粘贴。'],
+    v4jShareCopyFail: ['복사가 막혀 있어요 — 길게 눌러 복사해 주세요.', 'Copy was blocked — press and hold to copy.', 'コピーができません — 長押しでコピーしてください。', '复制被阻止 — 请长按复制。'],
+    v4jIcsCal: ['전국도착 여행 일정 {0}', 'Jeonguk Dochak trip itinerary {0}', '全国到着 旅行日程 {0}', '全国到达 旅行行程 {0}'],
+    v4jStopLabel: ['일정 장소', 'Itinerary stop', '日程スポット', '行程地点'],
+    v4jReturn: ['출발지로 복귀', 'Back to start', '出発地に戻る', '返回出发地'],
+    v4jChecked: ['최종 확인', 'Last checked', '最終確認', '最后确认'],
+    v4jFacts: ['사실 정보', 'Facts', '事実情報', '事实信息'],
+    v4jFactsSub: ['요금·주차·영업시간·주소', 'Fees · parking · hours · address', '料金・駐車場・営業時間・住所', '费用·停车·营业时间·地址'],
+    v4jEdPick: ['편집자 추천', 'Editor pick', '編集部おすすめ', '编辑推荐'],
+    v4jWiki: ['위키백과·위키데이터', 'Wikipedia · Wikidata', 'ウィキペディア・ウィキデータ', '维基百科·维基数据'],
+    v4jSrcPublic: ['공개 관광 자료', 'Public tourism data', '公開観光資料', '公开旅游资料'],
+    v4jSearchDialog: ['검색 제안과 최근 검색어', 'Search suggestions and recent searches', '検索候補と最近の検索', '搜索建议与最近搜索']
   };
   function t(key) {
     var row = T[key];
@@ -1011,7 +1042,7 @@
   var SITE_URL = 'https://sasu52ssong.github.io/jeonguk-dochak/';
   var BRAND = { ko: '전국도착', en: 'Jeonguk Dochak', ja: '全国到着', zh: '全国到达' };
   var TITLE = {
-    ko: '전국도착 — 대한민국 17개 시·도 여행 지도·맞춤 일정',
+    ko: '전국도착 — 대한민국 17개 시·도 여행 지도·맛집·숙소·맞춤 일정',
     en: 'Jeonguk Dochak — All 17 regions of Korea trip map & itinerary',
     ja: '全国到着 — 大韓民国17市・道の旅行マップ・日程',
     zh: '全国到达 — 韩国17个市·道旅行地图·定制行程'
@@ -1047,7 +1078,8 @@
       if (old === null) return 'mid';
       return (old === false || old === 0 || old === '0' || old === 'false') ? 'small' : 'big';
     })(), large: true, activeTab: 'home',
-    hubPins: true, dhc: { open: false, district: null, eta: null, seq: 0, tabs: null }
+    hubPins: true, dhc: { open: false, district: null, eta: null, seq: 0, tabs: null },
+    pendingDistrict: null
   };
   STATE.large = STATE.textSize !== 'small';
   if (LANGS.indexOf(STATE.lang) < 0) STATE.lang = 'ko';
@@ -1501,6 +1533,8 @@
       paintStatus();
       document.title = brandOf(meta) + ' · ' + (region.name[STATE.lang] || region.name.ko) + ' — ' + BRAND[STATE.lang];
       updateState({ regionId: id, count: region.count });
+      var pendD = STATE.pendingDistrict; STATE.pendingDistrict = null;
+      if (pendD && pendD.sido === id) { try { selectHubDistrict(pendD.did, false); } catch (ePend) {} }
       if (placeId) {
         setTimeout(function () { openDetail(placeId); }, 120);
       }
@@ -2550,8 +2584,10 @@
         '<div class="pcard-meta"><span class="trust-dot ' + trust + '" title="' + esc(trustLabel(trust)) + '"></span><span class="trust-emoji" aria-hidden="true">' + TRUST[trust].emoji + '</span><span>' + esc(trustLabel(trust)) + '</span>' +
           '<span class="sep">·</span><span>' + esc(dlabel) + '</span>' +
           (rating ? '<span class="sep">·</span><span>' + esc(rating) + '</span>' : '') + '</div>' +
-        '<p class="pcard-sum">' + esc(sum) + '</p>' +
+        '<p class="pcard-sum">' + v4jRecBadgeHTML() + esc(sum) + '</p>' +
+        (facts.length ? v4jFactLabelHTML() : '') +
         '<div class="pcard-facts">' + facts.map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + '</div>' +
+        (v4jSrcLine(p) ? '<p class="pcard-src v4j-src">' + esc(v4jSrcLine(p)) + '</p>' : '') +
         '<div class="pcard-eta" data-leg="1" data-eta-state="unset" data-eta-mode="car" aria-live="polite"></div>' +
         parkHtml +
         '<div class="pcard-actions">' +
@@ -2685,7 +2721,8 @@
         var rmode = rd.mode || 'car';
         var rsrc = rd.src === 'osrm' ? t('routeSourceOSRM') : (rmode === 'bus' ? t('routeSourceBus') : (rmode === 'walk' ? t('routeSourceWalk') : t('routeSourceEst')));
         sum.innerHTML = '<div><b>' + esc(tmodeLabel(rmode) + ' · ' + t('routeSummary', rd.km.toFixed(1), durTxt(rd.min), STATE.route.length)) + '</b></div>' + legsHtml +
-          '<div class="route-src">' + esc(rsrc) + '</div>';
+          '<div class="route-src">' + esc(rsrc) + '</div>' +
+          '<div class="v4j-share-row row">' + v4jShareBtns('route') + '</div>';
       }
     } else { sum.hidden = true; sum.innerHTML = ''; }
     paintMapRouteUI();
@@ -2866,7 +2903,7 @@
       });
       html += '</div>';
     });
-    html += '<div class="row"><button class="btn ghost sm" type="button" id="itinToRoute">' + esc(t('itinAddRoute')) + '</button></div>';
+    html += '<div class="row"><button class="btn ghost sm" type="button" id="itinToRoute">' + esc(t('itinAddRoute')) + '</button>' + v4jShareBtns('itin') + '</div>';
     var out = $('#itinOut'); out.hidden = false; out.innerHTML = html;
     updateState({ itinLen: flat.length });
     renderMap();
@@ -2923,8 +2960,6 @@
     if (p.stayMin) fact(t('dStay'), p.stayMin + ' ' + t('dMin'));
     fact(t('dPhone'), p.phone);
     if (typeof p.rating === 'number') fact(t('dRating'), '★ ' + p.rating + ' · ' + t('dReviews') + ' ' + fmtNum(p.reviews));
-    fact(t('dSource'), sourceText(p));
-    fact(t('dVerified'), p.verifiedAt);
     var ytQ = encodeURIComponent(p.name + (STATE.region ? ' ' + STATE.region.name.ko : '') + ' 여행');
     var igQ = encodeURIComponent(p.name.replace(/\s+/g, ''));
     var inRoute = STATE.route.indexOf(id) >= 0;
@@ -2941,8 +2976,10 @@
         '<span class="badge">' + esc(districtLabelID(p.district)) + '</span>' +
         (typeof p.rating === 'number' ? '<span class="badge">★ ' + p.rating + ' · ' + fmtNum(p.reviews) + '</span>' : '') +
         (STATE.region ? '<span class="badge">' + esc(STATE.region.brand[l] || STATE.region.brand.ko) + '</span>' : '') + '</div>' +
-      '<p class="detail-sum">' + esc(summaryOf(p)) + '</p>' +
+      '<p class="detail-sum">' + v4jRecBadgeHTML() + esc(summaryOf(p)) + '</p>' +
+      (facts.length ? v4jFactLabelHTML() : '') +
       '<dl class="detail-facts">' + facts.join('') + '</dl>' +
+      (v4jSrcLine(p) ? '<p class="detail-src-line v4j-src">' + esc(v4jSrcLine(p)) + '</p>' : '') +
       '<p class="detail-trust">' + TRUST[trust].emoji + ' ' + esc(trust === 'green' ? t('trustGreenD') : trust === 'yellow' ? t('trustYellowD') : t('trustWhiteD')) + '</p>' +
       '<div class="detail-dirbox">' +
         '<div class="detail-dirhead"><span class="dir-mode-label" id="detailModeLabel">' + esc(t('dirModeLabel_' + tmv)) + '</span>' + dModeSeg + '</div>' +
@@ -3074,6 +3111,7 @@
     paintStatus();
     // 언어를 바꾸면 글꼴 기준이 달라지므로 현재 글씨 배율을 다시 계산
     if (curScale !== 1) setTimeout(function () { rescanSizeScale(); if (STATE.region && !$('#regionBody').hidden) { try { renderMap(); } catch (e) {} } }, 30);
+    try { v4jOnLang(); } catch (e4j) {}
     updateState({});
   }
 
@@ -4176,10 +4214,800 @@
     });
   }
 
+  /* ═══════════ 18e. v4j — 통합 검색(초성·자동완성·최근 검색어·오타 보정) · 일정 .ics/카톡 공유 · 데이터 출처 · 사실/편집자 추천 ═══════════ */
+  var V4J_RECENT_KEY = 'jd.v4j.recent';
+  var V4J_CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+  var V4J_JUNG = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ';
+  var V4J_JONG = ' ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ';
+  var V4J = { dd: null, open: null, ctx: null, items: [], active: -1, idx: null, idxKey: '' };
+  /* 182개 시·군·구 인덱스 — [시·도id, 시군구id, ko, full, brand, en, ja, zh, brandEn, brandJa, brandZh] (data/regions/*.json에서 생성) */
+  var V4J_DIST = [
+  ["seoul", "jung-gu", "중", "중구", "중구난방", "Jung-gu", "中区てんやわんや", "中区热闹翻天", "Jung-gu Mayhem", "中区てんやわんや", "中区热闹翻天", 58],
+  ["seoul", "jongno-gu", "종로", "종로구", "종로워", "Jongno-gu", "鐘路をぶらり", "钟路溜达", "Jongno Stroll", "鐘路をぶらり", "钟路溜达", 71],
+  ["seoul", "seongbuk-gu", "성북", "성북구", "성북둥둥", "Seongbuk-gu", "城北どんどこ", "城北咚咚锵", "Seongbuk Drumbeat", "城北どんどこ", "城北咚咚锵", 43],
+  ["seoul", "seongdong-gu", "성동", "성동구", "성동그라미", "Seongdong-gu", "城東まる", "城东圆圈圈", "Seongdong Circle", "城東まる", "城东圆圈圈", 44],
+  ["seoul", "gangbuk-gu", "강북", "강북구", "강북한산", "Gangbuk-gu", "江北北漢山", "江北北汉山", "Gangbuk Bukhansan", "江北北漢山", "江北北汉山", 42],
+  ["seoul", "dongjak-gu", "동작", "동작구", "동작그만", "Dongjak-gu", "銅雀やめ", "铜雀打住", "Dongjak, Stop!", "銅雀やめ", "铜雀打住", 41],
+  ["seoul", "seocho-gu", "서초", "서초구", "서초딩", "Seocho-gu", "瑞草っ子", "瑞草小学生", "Seocho Kid", "瑞草っ子", "瑞草小学生", 40],
+  ["seoul", "seodaemun-gu", "서대문", "서대문구", "서대문만세", "Seodaemun-gu", "西大門万歳", "西大门万岁", "Seodaemun Hurrah", "西大門万歳", "西大门万岁", 42],
+  ["seoul", "mapo-gu", "마포", "마포구", "마포텐", "Mapo-gu", "麻浦テンション", "麻浦嗨起来", "Mapo Tension", "麻浦テンション", "麻浦嗨起来", 41],
+  ["seoul", "gangnam-gu", "강남", "강남구", "강남스타일", "Gangnam-gu", "江南スタイル", "江南Style", "Gangnam Style", "江南スタイル", "江南Style", 46],
+  ["seoul", "songpa-gu", "송파", "송파구", "송파라다이스", "Songpa-gu", "松坡パラダイス", "松坡天堂", "Songpa Paradise", "松坡パラダイス", "松坡天堂", 45],
+  ["seoul", "dongdaemun-gu", "동대문", "동대문구", "동대문어", "Dongdaemun-gu", "東大門タコ", "东大门章鱼", "Dongdaemun Octopus", "東大門タコ", "东大门章鱼", 40],
+  ["seoul", "yangcheon-gu", "양천", "양천구", "양천만사", "Yangcheon-gu", "陽川万事", "阳川万事", "Yangcheon Everyway", "陽川万事", "阳川万事", 41],
+  ["seoul", "gangdong-gu", "강동", "강동구", "강동네", "Gangdong-gu", "江東の町", "江东邻里", "Gangdong Town", "江東の町", "江东邻里", 43],
+  ["incheon", "yeongjong-gu", "영종", "영종구", "영종착", "Yeongjong-gu", "永宗終着", "永宗终点", "Yeongjong Terminal", "永宗終着", "永宗终点", 45],
+  ["incheon", "jung-gu", "중", "중구", "중구짜장", "Jung-gu", "中区チャジャン", "中区炸酱面", "Jung-gu Jjajang", "中区チャジャン", "中区炸酱面", 11],
+  ["incheon", "yeonsu-gu", "연수", "연수구", "연수영", "Yeonsu-gu", "延寿水泳", "延寿游泳", "Yeonsu Swim", "延寿水泳", "延寿游泳", 48],
+  ["incheon", "ganghwa-gun", "강화", "강화군", "강화이팅", "Ganghwa-gun", "江華ファイト", "江华加油", "Ganghwa Fighting", "江華ファイト", "江华加油", 67],
+  ["incheon", "ongjin-gun", "옹진", "옹진군", "옹진심", "Ongjin-gun", "甕津マジ", "瓮津真心", "Ongjin Sincerely", "甕津マジ", "瓮津真心", 56],
+  ["incheon", "jemulpo-gu", "제물포", "제물포구", "제물포차", "Jemulpo-gu", "済物浦ポチャ", "济物浦大排档", "Jemulpo Pocha", "済物浦ポチャ", "济物浦大排档", 35],
+  ["incheon", "michuhol-gu", "미추홀", "미추홀구", "미추홀릭", "Michuhol-gu", "弥鄒忽ホリック", "弥邹忽迷", "Michuhol-ic", "弥鄒忽ホリック", "弥邹忽迷", 36],
+  ["incheon", "namdong-gu", "남동", "남동구", "남동생", "Namdong-gu", "南洞の弟", "南洞弟弟", "Namdong Bro", "南洞の弟", "南洞弟弟", 45],
+  ["incheon", "bupyeong-gu", "부평", "부평구", "부평생", "Bupyeong-gu", "富平一生", "富平一生", "Bupyeong Forever", "富平一生", "富平一生", 38],
+  ["incheon", "gyeyang-gu", "계양", "계양구", "계양궁", "Gyeyang-gu", "桂陽弓", "桂阳射箭", "Gyeyang Archery", "桂陽弓", "桂阳射箭", 35],
+  ["incheon", "dong-gu", "동", "동구", "동구배", "Dong-gu", "東区の船", "东区小船", "Dong-gu Boat", "東区の船", "东区小船", 9],
+  ["gyeonggi", "suwon-si", "수원", "수원시", "수원해", "Suwon-si", "水原が欲しい", "水原想要", "Suwon Wanted", "水原が欲しい", "水原想要", 42],
+  ["gyeonggi", "gimpo-si", "김포", "김포시", "김포근", "Gimpo-si", "金浦ぽかぽか", "金浦暖融融", "Gimpo Cozy", "金浦ぽかぽか", "金浦暖融融", 36],
+  ["gyeonggi", "gwacheon-si", "과천", "과천시", "과천재", "Gwacheon-si", "果川天才", "果川天才", "Gwacheon Genius", "果川天才", "果川天才", 30],
+  ["gyeonggi", "yongin-si", "용인", "용인시", "용인정", "Yongin-si", "龍仁認定", "龙仁认可", "Yongin Approved", "龍仁認定", "龙仁认可", 37],
+  ["gyeonggi", "guri-si", "구리", "구리시", "구리면", "Guri-si", "九里麺", "九里面条", "Guri-myeon Noodles", "九里麺", "九里面条", 34],
+  ["gyeonggi", "seongnam-si", "성남", "성남시", "성남대로", "Seongnam-si", "城南大路", "城南大路", "Seongnam Boulevard", "城南大路", "城南大路", 37],
+  ["gyeonggi", "goyang-si", "고양", "고양시", "고양냥", "Goyang-si", "高陽にゃん", "高阳喵", "Goyang Meow", "高陽にゃん", "高阳喵", 36],
+  ["gyeonggi", "namyangju-si", "남양주", "남양주시", "남양주머니", "Namyangju-si", "南楊州ポケット", "南杨州口袋", "Namyangju Pocket", "南楊州ポケット", "南杨州口袋", 38],
+  ["gyeonggi", "hanam-si", "하남", "하남시", "하남달라", "Hanam-si", "河南違う", "河南不同", "Hanam Different", "河南違う", "河南不同", 39],
+  ["gyeonggi", "paju-si", "파주", "파주시", "파주말에", "Paju-si", "坡州週末に", "坡州周末见", "Paju Weekend", "坡州週末に", "坡州周末见", 35],
+  ["gyeonggi", "icheon-si", "이천", "이천시", "이천원", "Icheon-si", "利川2000ウォン", "利川两千韩元", "Icheon 2000 Won", "利川2000ウォン", "利川两千韩元", 35],
+  ["gyeonggi", "uijeongbu-si", "의정부", "의정부시", "의정부럽네", "Uijeongbu-si", "議政府うらやましい", "议政府好羡慕", "Uijeongbu Envy", "議政府うらやましい", "议政府好羡慕", 35],
+  ["gyeonggi", "bucheon-si", "부천", "부천시", "부천사", "Bucheon-si", "富川天使", "富川天使", "Bucheon Angel", "富川天使", "富川天使", 45],
+  ["gyeonggi", "pyeongtaek-si", "평택", "평택시", "평택시", "Pyeongtaek-si", "平沢タクシー", "平泽出租车", "Pyeongtaek Taxi", "平沢タクシー", "平泽出租车", 37],
+  ["gyeonggi", "dongducheon-si", "동두천", "동두천시", "동두천지", "Dongducheon-si", "東豆川天地", "东豆川天地", "Dongducheon World", "東豆川天地", "东豆川天地", 35],
+  ["gyeonggi", "ansan-si", "안산", "안산시", "안산성", "Ansan-si", "安山城", "安山城", "Ansan Fortress", "安山城", "安山城", 57],
+  ["gyeonggi", "osan-si", "오산", "오산시", "오산길", "Osan-si", "烏山の道", "乌山山路", "Osan Trail", "烏山の道", "乌山山路", 37],
+  ["gyeonggi", "siheung-si", "시흥", "시흥시", "시흥미", "Siheung-si", "始興興味", "始兴兴味", "Siheung Fun", "始興興味", "始兴兴味", 36],
+  ["gyeonggi", "uiwang-si", "의왕", "의왕시", "의왕님", "Uiwang-si", "義王様", "义王殿下", "King Uiwang", "義王様", "义王殿下", 36],
+  ["gyeonggi", "yangju-si", "양주", "양주시", "양주스", "Yangju-si", "楊州ジュース", "杨州果汁", "Yangju Juice", "楊州ジュース", "杨州果汁", 34],
+  ["gyeonggi", "gapyeong-gun", "가평", "가평군", "가평화", "Gapyeong-gun", "加平平和", "加平和平", "Gapyeong Peace", "加平平和", "加平和平", 39],
+  ["gyeonggi", "yangpyeong-gun", "양평", "양평군", "양평온", "Yangpyeong-gun", "楊平穏やか", "杨平温和", "Yangpyeong Calm", "楊平穏やか", "杨平温和", 34],
+  ["gangwon", "sokcho", "속초", "속초시", "겉바속초", "Sokcho", "外カリ中ふわ束草", "外酥里嫩束草", "Geotba Sokcho", "外カリ中ふわ束草", "外酥里嫩束草", 61],
+  ["gangwon", "inje", "인제", "인제군", "인제가자", "Inje", "麟蹄へ行こう", "麟蹄走起", "Inje, Let's Go", "麟蹄へ行こう", "麟蹄走起", 53],
+  ["gangwon", "goseong", "고성", "고성군", "고성방가", "Goseong", "高城で歌おう", "高城欢歌", "Goseong Singalong", "高城で歌おう", "高城欢歌", 43],
+  ["gangwon", "yangyang", "양양", "양양군", "의기양양", "Yangyang", "襄陽意気揚々", "襄阳意气扬扬", "Yangyang High Spirits", "襄陽意気揚々", "襄阳意气扬扬", 50],
+  ["gangwon", "gangneung", "강릉", "강릉시", "강릉해", "Gangneung", "江陵の海", "江陵之海", "Gangneung Sea", "江陵の海", "江陵之海", 66],
+  ["gangwon", "donghae", "동해", "동해시", "동해번쩍", "Donghae", "東海きらり", "东海闪耀", "Donghae Sparkle", "東海きらり", "东海闪耀", 49],
+  ["gangwon", "jeongseon", "정선", "정선군", "정선넘네", "Jeongseon", "旌善を越えて", "旌善超越", "Jeongseon Beyond", "旌善を越えて", "旌善超越", 47],
+  ["gangwon", "samcheok", "삼척", "삼척시", "삼척동자", "Samcheok", "三陟の探検者", "三陟小探员", "Samcheok Explorer", "三陟の探検者", "三陟小探员", 45],
+  ["gangwon", "wonju", "원주", "원주시", "원주율", "Wonju", "原州レート", "原州律动", "Wonju Rate", "原州レート", "原州律动", 54],
+  ["gangwon", "hongcheon", "홍천", "홍천군", "홍천만별", "Hongcheon", "洪川万の星", "洪川万星", "Hongcheon Starry", "洪川万の星", "洪川万星", 57],
+  ["gangwon", "hoengseong", "횡성", "횡성군", "횡성수설", "Hoengseong", "横城うわさ話", "横城趣谈", "Hoengseong Tales", "横城うわさ話", "横城趣谈", 44],
+  ["gangwon", "yeongwol", "영월", "영월군", "세월영월", "Yeongwol", "寧越の歳月", "宁越岁月", "Yeongwol Time", "寧越の歳月", "宁越岁月", 40],
+  ["gangwon", "cheorwon", "철원", "철원군", "철두철원", "Cheorwon", "鉄原鉄の意志", "铁原铁汉", "Cheorwon Iron Will", "鉄原鉄の意志", "铁原铁汉", 39],
+  ["gangwon", "hwacheon", "화천", "화천군", "화천만개", "Hwacheon", "華川満開", "华川满开", "Hwacheon in Bloom", "華川満開", "华川满开", 39],
+  ["gangwon", "yanggu", "양구", "양구군", "양구만족", "Yanggu", "楊口満点", "杨口满意", "Yanggu Full Score", "楊口満点", "杨口满意", 37],
+  ["gangwon", "pyeongchang", "평창", "평창군", "앞날평창", "Pyeongchang", "平昌明るい未来", "平昌前程", "Pyeongchang Bright", "平昌明るい未来", "平昌前程", 64],
+  ["gangwon", "chuncheon", "춘천", "춘천시", "춘천천히", "Chuncheon", "春川ゆっくり", "春川慢慢", "Chuncheon Slow", "春川ゆっくり", "春川慢慢", 63],
+  ["gangwon", "taebaek", "태백", "태백시", "태백점", "Taebaek", "太白頂点", "太白顶点", "Taebaek Summit", "太白頂点", "太白顶点", 41],
+  ["daejeon", "seo-gu", "서", "서구", "서구미", "Seo-gu", "西区うま味", "西区风味", "Seo-gu Flavor", "西区うま味", "西区风味", 65],
+  ["daejeon", "yuseong-gu", "유성", "유성구", "유성있게", "Yuseong-gu", "儒城らしく", "儒城有型", "Yuseong Style", "儒城らしく", "儒城有型", 72],
+  ["daejeon", "dong-gu", "동", "동구", "동구대청", "Dong-gu", "東区大清", "东区大清", "Dong-gu Daecheong", "東区大清", "东区大清", 60],
+  ["daejeon", "jung-gu", "중", "중구", "중구빵빵", "Jung-gu", "中区パンパン", "中区面包香", "Jung-gu Bakery", "中区パンパン", "中区面包香", 56],
+  ["daejeon", "daedeok-gu", "대덕", "대덕구", "대덕박사", "Daedeok-gu", "大徳博士", "大德博士", "Daedeok Doctor", "大徳博士", "大德博士", 44],
+  ["sejong", "sejong-si", "세종", "세종시", "세종일", "Sejong-si", "世宗一日中", "世宗一整天", "Sejong All Day", "世宗一日中", "世宗一整天", 220],
+  ["chungbuk", "cheongju-si", "청주", "청주시", "청주세요", "Cheongju-si", "清州ください", "请给清州", "Cheongju Please", "清州ください", "请给清州", 71],
+  ["chungbuk", "chungju-si", "충주", "충주시", "충주말에", "Chungju-si", "忠州週末に", "忠州周末见", "Chungju Weekend", "忠州週末に", "忠州周末见", 41],
+  ["chungbuk", "jecheon-si", "제천", "제천시", "제천오세요", "Jecheon-si", "堤川おいでやす", "堤川请来吧", "Welcome to Jecheon", "堤川おいでやす", "堤川请来吧", 36],
+  ["chungbuk", "danyang-gun", "단양", "단양군", "단양도담", "Danyang-gun", "丹陽島潭", "丹阳岛潭", "Danyang Dodam", "丹陽島潭", "丹阳岛潭", 38],
+  ["chungbuk", "boeun-gun", "보은", "보은군", "보은혜", "Boeun-gun", "報恩の恵み", "报恩恩惠", "Boeun Grace", "報恩の恵み", "报恩恩惠", 28],
+  ["chungbuk", "okcheon-gun", "옥천", "옥천군", "옥천향수", "Okcheon-gun", "沃川の香水", "沃川香水", "Okcheon Perfume", "沃川の香水", "沃川香水", 31],
+  ["chungbuk", "yeongdong-gun", "영동", "영동군", "영동네", "Yeongdong-gun", "永同の町", "永同邻里", "Yeongdong Town", "永同の町", "永同邻里", 32],
+  ["chungbuk", "jeungpyeong-gun", "증평", "증평군", "증평화", "Jeungpyeong-gun", "曽坪平和", "曾坪和平", "Jeungpyeong Peace", "曽坪平和", "曾坪和平", 29],
+  ["chungbuk", "jincheon-gun", "진천", "진천군", "진천당", "Jincheon-gun", "鎮川天国", "镇川天堂", "Jincheon Heaven", "鎮川天国", "镇川天堂", 24],
+  ["chungbuk", "goesan-gun", "괴산", "괴산군", "괴산소풍", "Goesan-gun", "槐山ピクニック", "槐山郊游", "Goesan Picnic", "槐山ピクニック", "槐山郊游", 33],
+  ["chungnam", "cheonan-si", "천안", "천안시", "천안녕", "Cheonan-si", "天安こんにちは", "天安你好", "Cheonan Hello", "天安こんにちは", "天安你好", 46],
+  ["chungnam", "gongju-si", "공주", "공주시", "공주님", "Gongju-si", "公州姫", "公州公主", "Gongju Princess", "公州姫", "公州公主", 35],
+  ["chungnam", "taean-gun", "태안", "태안군", "태안해", "Taean-gun", "泰安の海", "泰安之海", "Taean Sea", "泰安の海", "泰安之海", 67],
+  ["chungnam", "asan-si", "아산", "아산시", "아산책", "Asan-si", "牙山さんぽ", "牙山散步", "Asan Stroll", "牙山さんぽ", "牙山散步", 34],
+  ["chungnam", "seosan-si", "서산", "서산시", "서산대사", "Seosan-si", "瑞山大師", "瑞山大师", "Seosan Master", "瑞山大師", "瑞山大师", 38],
+  ["chungnam", "buyeo-gun", "부여", "부여군", "부여기", "Buyeo-gun", "扶余ここ", "扶余这里", "Buyeo Here", "扶余ここ", "扶余这里", 24],
+  ["chungnam", "nonsan-si", "논산", "논산시", "논산들", "Nonsan-si", "論山の野", "论山田野", "Nonsan Fields", "論山の野", "论山田野", 26],
+  ["chungnam", "gyeryong-si", "계룡", "계룡시", "계룡이", "Gyeryong-si", "鶏龍ちゃん", "鸡龙小可爱", "Gyeryong-i", "鶏龍ちゃん", "鸡龙小可爱", 30],
+  ["chungnam", "geumsan-gun", "금산", "금산군", "금산삼", "Geumsan-gun", "錦山人参", "锦山人参", "Geumsan Ginseng", "錦山人参", "锦山人参", 19],
+  ["chungnam", "boryeong-si", "보령", "보령시", "보령해", "Boryeong-si", "保寧の海", "保宁之海", "Boryeong Sea", "保寧の海", "保宁之海", 34],
+  ["chungnam", "dangjin-si", "당진", "당진시", "당진짜", "Dangjin-si", "唐津ほんと", "唐津真的", "Dangjin Really", "唐津ほんと", "唐津真的", 32],
+  ["chungnam", "hongseong-gun", "홍성", "홍성군", "홍성공", "Hongseong-gun", "洪城成功", "洪城成功", "Hongseong Success", "洪城成功", "洪城成功", 32],
+  ["gwangju", "buk-gu", "북", "북구", "북구등산", "Buk-gu", "北区ハイキング", "北区登山", "Buk-gu Hike", "北区ハイキング", "北区登山", 67],
+  ["gwangju", "dong-gu", "동", "동구", "동구만세", "Dong-gu", "東区万歳", "东区万岁", "Dong-gu Hurray", "東区万歳", "东区万岁", 55],
+  ["gwangju", "seo-gu", "서", "서구", "서구고", "Seo-gu", "西区ゴー", "西区冲", "Seo-gu Go", "西区ゴー", "西区冲", 55],
+  ["gwangju", "gwangsan-gu", "광산", "광산구", "광산빛", "Gwangsan-gu", "光山の光", "光山之光", "Gwangsan Light", "光山の光", "光山之光", 67],
+  ["gwangju", "nam-gu", "남", "남구", "남구경", "Nam-gu", "南区見物", "南区逛逛", "Nam-gu Peek", "南区見物", "南区逛逛", 53],
+  ["jeonbuk", "jeonju-si", "전주", "전주시", "전주인공", "Jeonju-si", "全州主人公", "全州主人公", "Jeonju Star", "全州主人公", "全州主人公", 58],
+  ["jeonbuk", "buan-gun", "부안", "부안군", "부안해", "Buan-gun", "扶安の海", "扶安之海", "Buan Sea", "扶安の海", "扶安之海", 37],
+  ["jeonbuk", "namwon-si", "남원", "남원시", "남원해", "Namwon-si", "南原が欲しい", "南原想要", "Namwon Wanted", "南原が欲しい", "南原想要", 40],
+  ["jeonbuk", "gunsan-si", "군산", "군산시", "군산빵", "Gunsan-si", "群山パン", "群山面包", "Gunsan Bread", "群山パン", "群山面包", 41],
+  ["jeonbuk", "muju-gun", "무주", "무주군", "무주공산", "Muju-gun", "茂朱公山", "茂朱公山", "Muju Mountain", "茂朱公山", "茂朱公山", 32],
+  ["jeonbuk", "iksan-si", "익산", "익산시", "익산왕", "Iksan-si", "益山王", "益山王", "Iksan King", "益山王", "益山王", 31],
+  ["jeonbuk", "jeongeup-si", "정읍", "정읍시", "정읍내", "Jeongeup-si", "井邑の町", "井邑邻里", "Jeongeup Town", "井邑の町", "井邑邻里", 22],
+  ["jeonbuk", "gochang-gun", "고창", "고창군", "고창공", "Gochang-gun", "高敞の空", "高敞天空", "Gochang Sky", "高敞の空", "高敞天空", 34],
+  ["jeonbuk", "gimje-si", "김제", "김제시", "김제일", "Gimje-si", "金堤第一", "金堤第一", "Gimje Best", "金堤第一", "金堤第一", 27],
+  ["jeonbuk", "wanju-gun", "완주", "완주군", "완주해", "Wanju-gun", "完州完走", "完州完走", "Wanju Finish", "完州完走", "完州完走", 30],
+  ["jeonbuk", "jinan-gun", "진안", "진안군", "진안마이", "Jinan-gun", "鎮安たくさん", "镇安多多", "Jinan Plenty", "鎮安たくさん", "镇安多多", 18],
+  ["jeonbuk", "imsil-gun", "임실", "임실군", "임실력", "Imsil-gun", "任実の実力", "任实实力", "Imsil Power", "任実の実力", "任实实力", 29],
+  ["jeonbuk", "sunchang-gun", "순창", "순창군", "순창장", "Sunchang-gun", "淳昌コチュジャン", "淳昌辣椒酱", "Sunchang Paste", "淳昌コチュジャン", "淳昌辣椒酱", 22],
+  ["jeonnam", "yeosu-si", "여수", "여수시", "여수롭다", "Yeosu-si", "麗水らしい", "丽水真好", "Yeosu Lovely", "麗水らしい", "丽水真好", 51],
+  ["jeonnam", "suncheon-si", "순천", "순천시", "순천만", "Suncheon-si", "順天湾", "顺天湾", "Suncheon Bay", "順天湾", "顺天湾", 41],
+  ["jeonnam", "damyang-gun", "담양", "담양군", "담양반", "Damyang-gun", "潭陽両班", "潭阳两班", "Damyang Noble", "潭陽両班", "潭阳两班", 32],
+  ["jeonnam", "mokpo-si", "목포", "목포시", "목포인트", "Mokpo-si", "木浦ポイント", "木浦亮点", "Mokpo Point", "木浦ポイント", "木浦亮点", 31],
+  ["jeonnam", "goheung-gun", "고흥", "고흥군", "고흥분", "Goheung-gun", "高興ワクワク", "高兴兴奋", "Goheung Excited", "高興ワクワク", "高兴兴奋", 29],
+  ["jeonnam", "gurye-gun", "구례", "구례군", "구례뻐", "Gurye-gun", "求礼きれい", "求礼漂亮", "Gurye Pretty", "求礼きれい", "求礼漂亮", 29],
+  ["jeonnam", "haenam-gun", "해남", "해남군", "해남쪽", "Haenam-gun", "海南の方", "海南那边", "Haenam South", "海南の方", "海南那边", 29],
+  ["jeonnam", "wando-gun", "완도", "완도군", "완도시락", "Wando-gun", "莞島お弁当", "莞岛便当", "Wando Lunchbox", "莞島お弁当", "莞岛便当", 27],
+  ["jeonnam", "naju-si", "나주", "나주시", "나주배", "Naju-si", "羅州梨", "罗州梨", "Naju Pear", "羅州梨", "罗州梨", 30],
+  ["jeonnam", "gwangyang-si", "광양", "광양시", "광양쪽", "Gwangyang-si", "光陽の方", "光阳那边", "Gwangyang Side", "光陽の方", "光阳那边", 29],
+  ["jeonnam", "gokseong-gun", "곡성", "곡성군", "곡성큼", "Gokseong-gun", "谷城大きく", "谷城大步", "Gokseong Stride", "谷城大きく", "谷城大步", 30],
+  ["jeonnam", "boseong-gun", "보성", "보성군", "보성차차", "Boseong-gun", "宝城お茶", "宝城茶茶", "Boseong Tea", "宝城お茶", "宝城茶茶", 31],
+  ["jeonnam", "yeongam-gun", "영암", "영암군", "영암고", "Yeongam-gun", "霊岩ゴー", "灵岩冲", "Yeongam Go", "霊岩ゴー", "灵岩冲", 28],
+  ["jeonnam", "muan-gun", "무안", "무안군", "무안돼", "Muan-gun", "務安ダメ", "务安不行", "Muan No Way", "務安ダメ", "务安不行", 27],
+  ["jeonnam", "jindo-gun", "진도", "진도군", "진돌이", "Jindo-gun", "珍島わんこ", "珍岛狗狗", "Jindol-ie", "珍島わんこ", "珍岛狗狗", 32],
+  ["busan", "haeundae-gu", "해운대", "해운대구", "해운대박", "Haeundae-gu", "海雲台大当たり", "海云台大爆", "Haeundae Hit", "海雲台大当たり", "海云台大爆", 54],
+  ["busan", "jung-gu", "중", "중구", "중구시장", "Jung-gu", "中区市場", "中区市场", "Jung-gu Market", "中区市場", "中区市场", 44],
+  ["busan", "suyeong-gu", "수영", "수영구", "수영하러", "Suyeong-gu", "水営泳ぎに行こう", "去水营游泳", "Let's Swim Suyeong", "水営泳ぎに行こう", "去水营游泳", 40],
+  ["busan", "seo-gu", "서", "서구", "서구름", "Seo-gu", "西区の雲", "西区云朵", "Seo-gu Cloud", "西区の雲", "西区云朵", 28],
+  ["busan", "yeongdo-gu", "영도", "영도구", "영도높이", "Yeongdo-gu", "影島高く", "影岛高高", "Yeongdo High", "影島高く", "影岛高高", 31],
+  ["busan", "geumjeong-gu", "금정", "금정구", "금정산책", "Geumjeong-gu", "金井さんぽ", "金井漫步", "Geumjeong Stroll", "金井さんぽ", "金井漫步", 35],
+  ["busan", "busanjin-gu", "부산진", "부산진구", "부산진심", "Busanjin-gu", "釜山鎮マジ", "釜山镇真心", "Busanjin Sincerely", "釜山鎮マジ", "釜山镇真心", 55],
+  ["busan", "nam-gu", "남", "남구", "남구나", "Nam-gu", "南区だね", "是南区呀", "It's Nam-gu!", "南区だね", "是南区呀", 38],
+  ["busan", "dong-gu", "동", "동구", "동구경", "Dong-gu", "東区見物", "东区逛逛", "Dong-gu Peek", "東区見物", "东区逛逛", 37],
+  ["busan", "dongnae-gu", "동래", "동래구", "동래요", "Dongnae-gu", "東莱おいで", "东莱来呀", "Come to Dongnae", "東莱おいで", "东莱来呀", 66],
+  ["busan", "buk-gu", "북", "북구", "북구쪽", "Buk-gu", "北区の方へ", "北区那边", "Northward Buk-gu", "北区の方へ", "北区那边", 37],
+  ["busan", "saha-gu", "사하", "사하구", "사하니까", "Saha-gu", "沙下だから", "因为沙下", "Since It's Saha", "沙下だから", "因为沙下", 26],
+  ["daegu", "dong-gu", "동", "동구", "동구촌", "Dong-gu", "東区村", "东区村", "Dong-gu Village", "東区村", "东区村", 61],
+  ["daegu", "nam-gu", "남", "남구", "남구알지", "Nam-gu", "南区わかる", "南区懂吧", "Nam-gu Know?", "南区わかる", "南区懂吧", 35],
+  ["daegu", "jung-gu", "중", "중구", "중구녕", "Jung-gu", "中区の穴", "中区洞洞", "Jung-gu Hole", "中区の穴", "中区洞洞", 63],
+  ["daegu", "seo-gu", "서", "서구", "서구야시장", "Seo-gu", "西区夜市", "西区夜市", "Seo-gu Night Market", "西区夜市", "西区夜市", 26],
+  ["daegu", "dalseo-gu", "달서", "달서구", "달서봐", "Dalseo-gu", "達西見て", "达西看看", "Look Dalseo", "達西見て", "达西看看", 48],
+  ["daegu", "dalseong-gun", "달성", "달성군", "달성완료", "Dalseong-gun", "達城達成", "达城达成", "Dalseong Complete", "達城達成", "达城达成", 59],
+  ["daegu", "suseong-gu", "수성", "수성구", "수성못", "Suseong-gu", "寿城できない", "寿城不行", "Suseong Can't", "寿城できない", "寿城不行", 61],
+  ["ulsan", "nam-gu", "남", "남구", "남구출", "Nam-gu", "南区救出", "南区救援", "Nam-gu Rescue", "南区救出", "南区救援", 63],
+  ["ulsan", "buk-gu", "북", "북구", "북구석", "Buk-gu", "北区の隅", "北区角落", "Buk-gu Corner", "北区の隅", "北区角落", 56],
+  ["ulsan", "dong-gu", "동", "동구", "동구대왕", "Dong-gu", "東区大王", "东区大王", "Dong-gu Great King", "東区大王", "东区大王", 61],
+  ["ulsan", "ulju-gun", "울주", "울주군", "울주력", "Ulju-gun", "蔚州主力", "蔚州主力", "Ulju Power", "蔚州主力", "蔚州主力", 67],
+  ["ulsan", "jung-gu", "중", "중구", "중구름", "Jung-gu", "中区の雲", "中区云朵", "Jung-gu Cloud", "中区の雲", "中区云朵", 58],
+  ["gyeongbuk", "gyeongju-si", "경주", "경주시", "경주마", "Gyeongju-si", "慶州走ろう", "庆州快马", "Gyeongju Giddy-up", "慶州走ろう", "庆州快马", 74],
+  ["gyeongbuk", "pohang-si", "포항", "포항시", "포항해", "Pohang-si", "浦項航海", "浦项航行", "Pohang Sail", "浦項航海", "浦项航行", 64],
+  ["gyeongbuk", "andong-si", "안동", "안동시", "안동안", "Andong-si", "安東しばらく", "安东一会儿", "Andong Awhile", "安東しばらく", "安东一会儿", 68],
+  ["gyeongbuk", "ulleung-gun", "울릉", "울릉군", "울릉울렁", "Ulleung-gun", "鬱陵ゆらり", "郁陵晃悠悠", "Ulleung Wobble", "鬱陵ゆらり", "郁陵晃悠悠", 22],
+  ["gyeongbuk", "mungyeong-si", "문경", "문경시", "문경치", "Mungyeong-si", "聞慶の景色", "闻庆风景", "Mungyeong View", "聞慶の景色", "闻庆风景", 36],
+  ["gyeongbuk", "goryeong-gun", "고령", "고령군", "고령화", "Goryeong-gun", "高霊開花", "高灵花开", "Goryeong Bloom", "高霊開花", "高灵花开", 22],
+  ["gyeongbuk", "yecheon-gun", "예천", "예천군", "예천국", "Yecheon-gun", "醴泉天国", "醴泉天国", "Yecheon Heaven", "醴泉天国", "醴泉天国", 37],
+  ["gyeongbuk", "bonghwa-gun", "봉화", "봉화군", "봉화창", "Bonghwa-gun", "奉化うらら", "奉化晴朗", "Bonghwa Sunny", "奉化うらら", "奉化晴朗", 24],
+  ["gyeongbuk", "gyeongsan-si", "경산", "경산시", "경산책", "Gyeongsan-si", "慶山さんぽ", "庆山漫步", "Gyeongsan Stroll", "慶山さんぽ", "庆山漫步", 36],
+  ["gyeongbuk", "cheongsong-gun", "청송", "청송군", "청송송이", "Cheongsong-gun", "青松松茸", "青松松茸", "Cheongsong Songi", "青松松茸", "青松松茸", 19],
+  ["gyeongbuk", "yeongdeok-gun", "영덕", "영덕군", "영덕분", "Yeongdeok-gun", "盈徳のおかげ", "盈德多亏", "Yeongdeok Thanks", "盈徳のおかげ", "盈德多亏", 22],
+  ["gyeongbuk", "cheongdo-gun", "청도", "청도군", "청도착", "Cheongdo-gun", "清道到着", "清道到达", "Cheongdo Arrived", "清道到着", "清道到达", 43],
+  ["gyeongnam", "geoje-si", "거제", "거제시", "거제대로", "Geoje-si", "巨済きっちり", "巨济正正好", "Geoje Properly", "巨済きっちり", "巨济正正好", 48],
+  ["gyeongnam", "tongyeong-si", "통영", "통영시", "통영웅", "Tongyeong-si", "統営の英雄", "统营英雄", "Tongyeong Hero", "統営の英雄", "统营英雄", 39],
+  ["gyeongnam", "gimhae-si", "김해", "김해시", "김해요", "Gimhae-si", "金海だよ", "金海呀", "Gimhae Hey", "金海だよ", "金海呀", 44],
+  ["gyeongnam", "changwon-si", "창원", "창원시", "창원더풀", "Changwon-si", "昌原ワンダフル", "昌原真棒", "Changwon Wonderful", "昌原ワンダフル", "昌原真棒", 43],
+  ["gyeongnam", "jinju-si", "진주", "진주시", "진주전자", "Jinju-si", "晋州電気", "晋州电子", "Jinju Kettle", "晋州電気", "晋州电子", 37],
+  ["gyeongnam", "namhae-gun", "남해", "남해군", "남해안", "Namhae-gun", "南海の海", "南海之海", "Namhae Coast", "南海の海", "南海之海", 30],
+  ["gyeongnam", "hadong-gun", "하동", "하동군", "하동행", "Hadong-gun", "河東行き", "河东前往", "Hadong Bound", "河東行き", "河东前往", 35],
+  ["gyeongnam", "hamyang-gun", "함양", "함양군", "함양껏", "Hamyang-gun", "咸陽たっぷり", "咸阳尽情", "Hamyang Fully", "咸陽たっぷり", "咸阳尽情", 43],
+  ["gyeongnam", "changnyeong-gun", "창녕", "창녕군", "창녕안녕", "Changnyeong-gun", "昌寧こんにちは", "昌宁你好", "Changnyeong Hello", "昌寧こんにちは", "昌宁你好", 33],
+  ["gyeongnam", "sancheong-gun", "산청", "산청군", "산청춘", "Sancheong-gun", "山清青春", "山清青春", "Sancheong Youth", "山清青春", "山清青春", 23],
+  ["gyeongnam", "miryang-si", "밀양", "밀양시", "밀양념", "Miryang-si", "密陽味付け", "密阳调味", "Miryang Seasoned", "密陽味付け", "密阳调味", 37],
+  ["jeju", "jeju", "제주시·용담", "제주시·용담", "제주목", "Jeju City · Yongdam", "済州牧", "济州牧", "Jeju Mok", "済州牧", "济州牧", 32],
+  ["jeju", "aewol", "애월·한림", "애월·한림", "애월래요", "Aewol · Hallim", "涯月おいで", "涯月来呀", "Aewol Come On", "涯月おいで", "涯月来呀", 27],
+  ["jeju", "daejeong", "한경·대정", "한경·대정", "한경치", "Hankyeong · Daejeong", "翰京の景色", "翰京风景", "Hankyeong View", "翰京の景色", "翰京风景", 26],
+  ["jeju", "jungmun", "중문·안덕", "중문·안덕", "중문어", "Jungmun · Andeok", "中文タコ", "中文章鱼", "Jungmun Octopus", "中文タコ", "中文章鱼", 26],
+  ["jeju", "seogwipo", "서귀포시", "서귀포시", "서귀포근", "Seogwipo City", "西帰浦ぽかぽか", "西归浦暖融融", "Seogwipo Cozy", "西帰浦ぽかぽか", "西归浦暖融融", 26],
+  ["jeju", "pyoseon", "남원·표선", "남원·표선", "표선물", "Namwon · Pyoseon", "表善プレゼント", "表善礼物", "Pyoseon Gift", "表善プレゼント", "表善礼物", 25],
+  ["jeju", "seongsan", "성산·우도", "성산·우도", "성산해", "Seongsan · Udo", "城山の海", "城山之海", "Seongsan Sea", "城山の海", "城山之海", 26],
+  ["jeju", "gujwa", "구좌·조천", "구좌·조천", "구좌표", "Gujwa · Jocheon", "旧左の座標", "旧左坐标", "Gujwa Coordinates", "旧左の座標", "旧左坐标", 28],
+  ["jeju", "hallasan", "한라산·중산간", "한라산·중산간", "한라봉봉", "Hallasan · Jungsangan", "漢拏峰ポン", "汉拏峰橘", "Hallabong Bong", "漢拏峰ポン", "汉拏峰橘", 25]
+];
+  var V4J_SYN = { spot: ['명소', '관광지', '볼거리'], eat: ['맛집', '카페'], stay: ['숙소', '숙박', '호텔'], market: ['시장', '전통시장'], park: ['주차', '주차장', '공영주차'], act: ['액티비티', '체험'], festival: ['축제'], fuel: ['주유', '휴게소'], mart: ['마트'], rental: ['렌터카'] };
+
+  function v4jNorm(s) { return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, ''); }
+  function v4jChoOf(str) {
+    var out = '';
+    for (var i = 0; i < str.length; i++) {
+      var c = str.charCodeAt(i);
+      if (c >= 0xAC00 && c <= 0xD7A3) out += V4J_CHO[Math.floor((c - 0xAC00) / 588)];
+      else out += str.charAt(i);
+    }
+    return out;
+  }
+  function v4jIsJamo(s) { return /^[ㄱ-ㅎ]+$/.test(s); }
+  function v4jJamo(str) {
+    var out = '';
+    for (var i = 0; i < str.length; i++) {
+      var code = str.charCodeAt(i);
+      if (code >= 0xAC00 && code <= 0xD7A3) {
+        var n = code - 0xAC00;
+        out += V4J_CHO[Math.floor(n / 588)] + V4J_JUNG[Math.floor((n % 588) / 28)] + (n % 28 ? V4J_JONG[n % 28] : '');
+      } else out += str.charAt(i);
+    }
+    return out;
+  }
+  function v4jLev1(a, b) {
+    if (a === b) return true;
+    var la = a.length, lb = b.length;
+    if (Math.abs(la - lb) > 1) return false;
+    if (la === lb) {
+      var d = 0;
+      for (var i = 0; i < la; i++) if (a.charAt(i) !== b.charAt(i)) { d++; if (d > 1) return false; }
+      return d === 1;
+    }
+    var s = la < lb ? a : b, l = la < lb ? b : a, i2 = 0, j2 = 0, sk = 0;
+    while (i2 < s.length && j2 < l.length) {
+      if (s.charAt(i2) === l.charAt(j2)) { i2++; j2++; } else { sk++; if (sk > 1) return false; j2++; }
+    }
+    return true;
+  }
+  function v4jBuildIdx() {
+    var l = STATE.lang;
+    var key = (STATE.regionId || 'hub') + '|' + l + '|' + (STATE.region ? STATE.region.places.length : 0) + '|' + (STATE.sidos || []).length;
+    if (V4J.idx && V4J.idxKey === key) return V4J.idx;
+    var ix = { sido: [], dist: [], place: [], cat: [] };
+    function mkKeys(arr) {
+      var k = arr.filter(function (x) { return !!x; }).map(v4jNorm);
+      return { nsk: k, csk: k.map(v4jChoOf), jak: k.map(v4jJamo) };
+    }
+    (STATE.sidos || []).forEach(function (s) {
+      var kk = mkKeys([s.ko, s.short, s.en, s.ja, s.zh, s.brand, s.brandEn, s.brandJa, s.brandZh]);
+      ix.sido.push({ kind: 'sido', id: s.id, label: sidoName(s), sub: brandOf(s) + ' · ' + fmtNum(s.count) + t('v4jUnit'), q: sidoName(s), nsk: kk.nsk, csk: kk.csk, jak: kk.jak });
+    });
+    V4J_DIST.forEach(function (d) {
+      var sm = (STATE.sidos || []).filter(function (x) { return x.id === d[0]; })[0];
+      var sname = sm ? sidoName(sm) : d[0];
+      var label, sub, keys;
+      if (l === 'ko') { label = d[3] || d[2]; sub = (d[4] || d[2]) + ' · ' + sname; keys = [d[2], d[3], d[4]]; }
+      else if (l === 'en') { label = d[5] || d[2]; sub = (d[8] ? d[8] + ' · ' : '') + sname; keys = [d[5], d[8], d[2], d[3]]; }
+      else if (l === 'ja') { label = d[6] || d[2]; sub = sname; keys = [d[6], d[9], d[2], d[5]]; }
+      else { label = d[7] || d[2]; sub = sname; keys = [d[7], d[10], d[2], d[5]]; }
+      var kk = mkKeys(keys);
+      ix.dist.push({ kind: 'district', sido: d[0], did: d[1], label: label, sub: sub, q: label, nsk: kk.nsk, csk: kk.csk, jak: kk.jak, rc: d[11] || 0 });
+    });
+    if (STATE.region) {
+      var counts = {};
+      STATE.region.places.forEach(function (p) {
+        counts[p.cat] = (counts[p.cat] || 0) + 1;
+        var keys = [p.name];
+        if (p.nameTr) keys.push(p.nameTr.en, p.nameTr.ja, p.nameTr.zh);
+        if (p.addr) keys.push(p.addr);
+        var kk = mkKeys(keys);
+        var dd = districtOf(p.district);
+        ix.place.push({ kind: 'place', pid: p.id, label: nameOf(p), sub: (dd ? districtLabel(dd) : '') + ' · ' + catLabel(p.cat), q: p.name, nsk: kk.nsk, csk: kk.csk, jak: kk.jak, rc: p.reviews || 0 });
+      });
+      CAT_ORDER.forEach(function (c) {
+        if (!counts[c] || !CATS[c]) return;
+        var lbl = CATS[c].emoji + ' ' + catLabel(c);
+        var keys = [catLabel(c), CATS[c].ko, CATS[c].en, CATS[c].ja, CATS[c].zh].concat(V4J_SYN[c] || []);
+        var kk = mkKeys(keys);
+        ix.cat.push({ kind: 'cat', cat: c, label: lbl, sub: t('v4jCatCount', counts[c]), q: catLabel(c), nsk: kk.nsk, csk: kk.csk, jak: kk.jak, rc: 0 });
+      });
+    }
+    V4J.idx = ix; V4J.idxKey = key;
+    return ix;
+  }
+  function v4jSuggest(q, ctx) {
+    var ix = v4jBuildIdx();
+    var raw = String(q || '').trim();
+    if (!raw) return [];
+    var qn = v4jNorm(raw);
+    if (!qn) return [];
+    var cho = v4jIsJamo(qn);
+    var out = [], seen = {};
+    function add(e, score, fix) {
+      var k = e.kind + '|' + e.label + '|' + (e.did || e.pid || e.cat || e.id || '');
+      if (seen[k]) return; seen[k] = 1;
+      out.push({ kind: e.kind, label: e.label, sub: e.sub, q: e.q, id: e.id || null, sido: e.sido || null, did: e.did || null, pid: e.pid || null, cat: e.cat || null, rc: e.rc || 0, score: score, fix: !!fix });
+    }
+    function bestOf(ks, exact, pre, mid) {
+      var b = 0;
+      for (var i = 0; i < ks.length; i++) {
+        var v = ks[i];
+        var s = v === qn ? exact : (v.indexOf(qn) === 0 ? pre : ((qn.length >= 2 && v.indexOf(qn) > 0) ? mid : 0));
+        if (s > b) b = s;
+      }
+      return b;
+    }
+    var sidoArr = ix.sido.filter(function (s) { return ctx !== 'region' || s.id !== STATE.regionId; });
+    var distArr = ix.dist.filter(function (d) { return ctx !== 'region' || d.sido === STATE.regionId; });
+    var s2;
+    if (cho) {
+      sidoArr.forEach(function (e) { s2 = bestOf(e.csk, 100, 96, 0); if (s2) add(e, s2); });
+      distArr.forEach(function (e) { s2 = bestOf(e.csk, 98, 94, 0); if (s2) add(e, s2); });
+      if (ctx === 'region') {
+        ix.place.forEach(function (e) { var b = Math.min(6, Math.floor((e.rc || 0) / 3000)); s2 = bestOf(e.csk, 86 + b, 82 + b, 60 + b); if (s2) add(e, s2); });
+        ix.cat.forEach(function (e) { s2 = bestOf(e.csk, 76, 76, 0); if (s2) add(e, s2); });
+      }
+    } else {
+      sidoArr.forEach(function (e) { s2 = bestOf(e.nsk, 100, 92, 70); if (s2) add(e, s2); });
+      distArr.forEach(function (e) { s2 = bestOf(e.nsk, 96, 88, 64); if (s2) add(e, s2); });
+      if (ctx === 'region') {
+        ix.place.forEach(function (e) { var b = Math.min(6, Math.floor((e.rc || 0) / 3000)); s2 = bestOf(e.nsk, 84 + b, 80 + b, 62 + b); if (s2) add(e, s2); });
+        ix.cat.forEach(function (e) { s2 = bestOf(e.nsk, 82, 74, 58); if (s2) add(e, s2); });
+      }
+      /* 흔한 오타·띄어쓰기 보정 — 결과가 적을 때만, 자모 1자 차이(과하지 않게 제안만) */
+      if (qn.length >= 2 && out.length < 3) {
+        var jq = v4jJamo(qn), fixes = 0;
+        distArr.forEach(function (e) {
+          if (fixes >= 2) return;
+          for (var i = 0; i < e.nsk.length; i++) {
+            if (Math.abs(e.nsk[i].length - qn.length) > 1) continue;
+            if (v4jLev1(jq, e.jak[i])) { add(e, 52, true); fixes++; break; }
+          }
+        });
+        if (!fixes) {
+          ix.place.forEach(function (e) {
+            if (fixes >= 2) return;
+            for (var i = 0; i < e.nsk.length; i++) {
+              if (e.nsk[i].length < 2 || e.nsk[i].length !== qn.length) continue;
+              if (v4jLev1(jq, e.jak[i])) { add(e, 40, true); fixes++; break; }
+            }
+          });
+        }
+      }
+    }
+    out.sort(function (a, b) { return b.score - a.score || (b.rc || 0) - (a.rc || 0) || a.label.length - b.label.length; });
+    return out.slice(0, 8);
+  }
+
+  /* ── 최근 검색어 ── */
+  function v4jGetRecent() {
+    var a = LS.get(V4J_RECENT_KEY, []);
+    return Array.isArray(a) ? a.filter(function (x) { return typeof x === 'string' && x.trim(); }).slice(0, 8) : [];
+  }
+  function v4jSetRecent(a) { LS.set(V4J_RECENT_KEY, (a || []).slice(0, 8)); }
+  function v4jAddRecent(q) {
+    q = String(q || '').replace(/\s+/g, ' ').trim();
+    if (!q || q.length > 60) return;
+    var a = v4jGetRecent().filter(function (x) { return x.toLowerCase() !== q.toLowerCase(); });
+    a.unshift(q); v4jSetRecent(a);
+  }
+  function v4jDelRecent(q) { v4jSetRecent(v4jGetRecent().filter(function (x) { return x !== q; })); }
+  function v4jClearRecent() { v4jSetRecent([]); }
+
+  function v4jActiveInput() { return V4J.ctx === 'hub' ? $('#hubSearchInput') : (V4J.ctx === 'region' ? $('#searchInput') : null); }
+  function v4jDdEl() {
+    if (V4J.dd) return V4J.dd;
+    var d = document.createElement('div');
+    d.id = 'v4jDd'; d.className = 'v4j-dd'; d.hidden = true; d.setAttribute('role', 'listbox');
+    document.body.appendChild(d);
+    V4J.dd = d;
+    return d;
+  }
+  function v4jPlaceDd() {
+    var d = V4J.dd, inp = v4jActiveInput();
+    if (!d || d.hidden || !inp) return;
+    var box = inp.closest ? (inp.closest('.search-box') || inp) : inp;
+    var r = box.getBoundingClientRect();
+    if (r.bottom < 60 || r.top > window.innerHeight - 24) { d.style.display = 'none'; return; }
+    d.style.display = '';
+    var vw = document.documentElement.clientWidth || window.innerWidth;
+    var w = Math.min(Math.round(r.width), vw - 16);
+    var left = Math.max(8, Math.min(Math.round(r.left), vw - w - 8));
+    d.style.width = w + 'px';
+    d.style.left = left + 'px';
+    d.style.top = Math.round(r.bottom + 6) + 'px';
+    d.style.maxHeight = Math.round(Math.max(180, Math.min(420, window.innerHeight - r.bottom - 16))) + 'px';
+  }
+  function v4jCloseDd() {
+    if (V4J.dd) { V4J.dd.hidden = true; V4J.dd.style.display = ''; }
+    V4J.open = null; V4J.active = -1; V4J.items = [];
+  }
+  function v4jOpenRecents() {
+    var inp = v4jActiveInput(); if (!inp) return;
+    var arr = v4jGetRecent();
+    var h = '<div class="v4j-dd-h"><b>' + esc(t('v4jRecent')) + '</b>' + (arr.length ? '<button type="button" class="v4j-dd-clr" data-v4j-recall="1">' + esc(t('v4jRecentClearAll')) + '</button>' : '') + '</div>';
+    if (!arr.length) h += '<p class="v4j-dd-empty">' + esc(t('v4jRecentEmpty')) + '<br><small>' + esc(t('v4jChoHint')) + '</small></p>';
+    else arr.forEach(function (q) {
+      h += '<div class="v4j-dd-rec"><button type="button" class="v4j-dd-it" role="option" data-v4j-recent="' + esc(q) + '"><span class="v4j-dd-bd" aria-hidden="true">🕘</span><span class="v4j-dd-tx"><b>' + esc(q) + '</b></span></button>' +
+        '<button type="button" class="v4j-dd-del" data-v4j-recdel="' + esc(q) + '" aria-label="' + esc(t('v4jRecentDelAria') + ': ' + q) + '">✕</button></div>';
+    });
+    var d = v4jDdEl();
+    d.innerHTML = h; d.setAttribute('aria-label', t('v4jRecent')); d.hidden = false; d.style.display = '';
+    V4J.open = 'recent'; V4J.active = -1; V4J.items = [];
+    v4jPlaceDd();
+  }
+  function v4jOpenSug(q) {
+    var ctx = V4J.ctx;
+    var items = v4jSuggest(q, ctx);
+    V4J.items = items;
+    if (V4J.active >= items.length) V4J.active = items.length - 1;
+    var d = v4jDdEl();
+    if (!items.length) { d.hidden = true; V4J.open = null; return; }
+    var isCho = v4jIsJamo(v4jNorm(q));
+    var h = '<div class="v4j-dd-h"><b>' + esc(t('v4jSug')) + '</b>' + (isCho ? '<small>' + esc(t('v4jChoRes')) + '</small>' : '') + '</div>';
+    items.forEach(function (s, i) {
+      var badge = s.kind === 'sido' ? '🏙️' : s.kind === 'district' ? '🗺️' : s.kind === 'place' ? '📍' : '🏷️';
+      var sub = s.fix ? t('v4jFixTpl', s.label) : (s.sub || '');
+      h += '<button type="button" role="option" class="v4j-dd-it' + (i === V4J.active ? ' on' : '') + '" data-v4j-sug="' + i + '" aria-selected="' + (i === V4J.active ? 'true' : 'false') + '">' +
+        '<span class="v4j-dd-bd" aria-hidden="true">' + badge + '</span>' +
+        '<span class="v4j-dd-tx"><b>' + esc(s.label) + '</b>' + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</span>' +
+        '<span class="v4j-dd-go" aria-hidden="true">→</span></button>';
+    });
+    d.innerHTML = h; d.setAttribute('aria-label', t('v4jSug')); d.hidden = false; d.style.display = '';
+    V4J.open = 'sug';
+    v4jPlaceDd();
+    var on = d.querySelector('.v4j-dd-it.on');
+    if (on && on.scrollIntoView) { try { on.scrollIntoView({ block: 'nearest' }); } catch (e) {} }
+  }
+  function v4jPickSug(s) {
+    if (!s) return;
+    var ctx = V4J.ctx;
+    var hubInp = $('#hubSearchInput'), regInp = $('#searchInput');
+    v4jAddRecent(s.kind === 'place' ? (s.q || s.label) : (s.kind === 'cat' ? s.q : s.label));
+    if (s.kind === 'sido') {
+      if (ctx === 'region' && s.id && s.id !== STATE.regionId) { v4jCloseDd(); openSido(s.id); return; }
+      if (hubInp) hubInp.value = s.label;
+      STATE.hub.q = s.label;
+      v4jCloseDd();
+      renderSidoGrid();
+      hubSearchGo();
+      return;
+    }
+    if (ctx === 'hub') {
+      if (s.kind === 'district') {
+        STATE.pendingDistrict = { sido: s.sido, did: s.did };
+        if (hubInp) hubInp.value = s.label;
+        STATE.hub.q = '';
+        var clr = $('#hubSearchClear'); if (clr) clr.hidden = true;
+        v4jCloseDd();
+        openSido(s.sido);
+        return;
+      }
+      return;
+    }
+    if (s.kind === 'district') {
+      if (regInp) regInp.value = '';
+      STATE.filters.q = ''; STATE.limit = 24;
+      var clr2 = $('#searchClear'); if (clr2) clr2.hidden = true;
+      v4jCloseDd();
+      selectHubDistrict(s.did, false);
+      return;
+    }
+    if (s.kind === 'cat') {
+      if (regInp) regInp.value = '';
+      STATE.filters.q = ''; STATE.limit = 24;
+      var clr3 = $('#searchClear'); if (clr3) clr3.hidden = true;
+      STATE.filters.cat = s.cat; STATE.filters.pet = false;
+      v4jCloseDd();
+      applyFilters(); renderCatTiles(); renderPetChip();
+      return;
+    }
+    if (regInp) regInp.value = s.q || s.label;
+    STATE.filters.q = s.q || s.label; STATE.limit = 24;
+    var clr4 = $('#searchClear'); if (clr4) clr4.hidden = false;
+    v4jCloseDd();
+    applyFilters();
+  }
+  function v4jApplyRecent(q) {
+    var ctx = V4J.ctx, inp = v4jActiveInput();
+    if (!inp) return;
+    inp.value = q;
+    var items = v4jSuggest(q, ctx);
+    if (items.length && (items[0].score >= 90 || v4jIsJamo(v4jNorm(q)))) { v4jPickSug(items[0]); return; }
+    v4jCloseDd();
+    v4jAddRecent(q);
+    if (ctx === 'hub') { STATE.hub.q = inp.value; renderSidoGrid(); hubSearchGo(); return; }
+    STATE.filters.q = inp.value; STATE.limit = 24;
+    var clr = $('#searchClear'); if (clr) clr.hidden = false;
+    applyFilters();
+  }
+  function v4jBindSearch() {
+    function bind(inp, ctx) {
+      if (!inp) return;
+      inp.addEventListener('focus', function () {
+        V4J.ctx = ctx; V4J.active = -1;
+        if (!inp.value.trim()) setTimeout(function () { if (document.activeElement === inp) v4jOpenRecents(); }, 20);
+        else setTimeout(function () { if (document.activeElement === inp) v4jOpenSug(inp.value); }, 20);
+      });
+      inp.addEventListener('click', function () {
+        if (!inp.value.trim() && V4J.open !== 'recent') { V4J.ctx = ctx; setTimeout(function () { if (document.activeElement === inp && !inp.value.trim()) v4jOpenRecents(); }, 10); }
+      });
+      inp.addEventListener('input', function () {
+        V4J.ctx = ctx; V4J.active = -1;
+        var q = inp.value.trim();
+        if (!q) { V4J.items = []; setTimeout(function () { if (document.activeElement === inp && !inp.value.trim()) v4jOpenRecents(); }, 90); return; }
+        setTimeout(function () { if (document.activeElement === inp && inp.value.trim() === q) v4jOpenSug(q); }, 90);
+      });
+    }
+    bind($('#hubSearchInput'), 'hub');
+    bind($('#searchInput'), 'region');
+    window.addEventListener('scroll', v4jPlaceDd, { passive: true });
+    window.addEventListener('resize', v4jPlaceDd);
+    document.addEventListener('focusin', function (ev) {
+      if (!V4J.open) return;
+      var inp2 = v4jActiveInput();
+      if (ev.target !== inp2 && !(V4J.dd && V4J.dd.contains(ev.target))) v4jCloseDd();
+    });
+    document.addEventListener('keydown', function (ev) {
+      var inp = ev.target;
+      if (!inp || (inp.id !== 'hubSearchInput' && inp.id !== 'searchInput')) return;
+      var q = inp.value.trim();
+      if (ev.key === 'ArrowDown') {
+        if (V4J.open === 'sug' && V4J.items.length) {
+          ev.preventDefault(); ev.stopPropagation();
+          V4J.active = V4J.active < 0 ? 0 : Math.min(V4J.items.length - 1, V4J.active + 1);
+          v4jOpenSug(q);
+        }
+      } else if (ev.key === 'ArrowUp') {
+        if (V4J.open === 'sug' && V4J.items.length && V4J.active >= 0) {
+          ev.preventDefault(); ev.stopPropagation();
+          V4J.active = V4J.active - 1;
+          v4jOpenSug(q);
+        }
+      } else if (ev.key === 'Enter') {
+        if (V4J.open === 'sug' && V4J.items.length) {
+          var pickIdx = V4J.active >= 0 ? V4J.active : 0;
+          if (V4J.items[pickIdx]) { ev.preventDefault(); ev.stopPropagation(); v4jPickSug(V4J.items[pickIdx]); return; }
+        }
+        if (q) v4jAddRecent(q);
+        v4jCloseDd();
+      } else if (ev.key === 'Escape') {
+        ev.preventDefault(); ev.stopPropagation(); v4jCloseDd();
+      }
+    }, true);
+    document.addEventListener('click', function (ev) {
+      var tg = ev.target; if (!tg || !tg.closest) return;
+      var si = tg.closest('[data-v4j-sug]');
+      if (si) {
+        ev.preventDefault(); ev.stopPropagation();
+        var i = +si.getAttribute('data-v4j-sug');
+        if (V4J.items[i]) v4jPickSug(V4J.items[i]);
+        return;
+      }
+      var rc = tg.closest('[data-v4j-recent]');
+      if (rc) { ev.preventDefault(); ev.stopPropagation(); v4jApplyRecent(rc.getAttribute('data-v4j-recent') || ''); return; }
+      var rd = tg.closest('[data-v4j-recdel]');
+      if (rd) { ev.preventDefault(); ev.stopPropagation(); v4jDelRecent(rd.getAttribute('data-v4j-recdel') || ''); v4jOpenRecents(); toast(t('v4jRecentRemoved')); return; }
+      var ra = tg.closest('[data-v4j-recall]');
+      if (ra) { ev.preventDefault(); ev.stopPropagation(); v4jClearRecent(); v4jOpenRecents(); toast(t('v4jRecentCleared')); return; }
+      if (tg.closest('#hubSearchGo')) { var hi = $('#hubSearchInput'); if (hi) v4jAddRecent(hi.value); v4jCloseDd(); }
+      if (tg.closest('#searchClear')) v4jCloseDd();
+      if (V4J.open && !tg.closest('#v4jDd') && !tg.closest('#hubSearchBox') && !tg.closest('.search-row')) v4jCloseDd();
+    }, true);
+  }
+  function v4jOnLang() { V4J.idx = null; V4J.idxKey = ''; v4jCloseDd(); }
+
+  /* ── 데이터 출처 표기 · 사실 정보 / 편집자 추천 구분 ── */
+  function v4jSrcBase(p) {
+    var s = String((p && p.source) || '').trim();
+    if (!s) return '';
+    var m = /\(?\s*\d{4}\.\d{1,2}(?:\.\d{1,2})?\s*\)?\s*$/.exec(s);
+    var base = m ? s.slice(0, m.index) : s;
+    base = base.replace(/[\s·]+$/, '').trim();
+    if (!base) return '';
+    if (STATE.lang === 'ko') return base;
+    var out = [];
+    base.split(/\s*·\s*/).forEach(function (tok) {
+      tok = tok.replace(/\s*\(.*?\)\s*/g, '').trim();
+      if (!tok) return;
+      var v;
+      if (/google/i.test(tok)) v = 'Google Maps';
+      else if (/kakao/i.test(tok)) v = 'Kakao Map';
+      else if (/naver/i.test(tok)) v = 'Naver Place';
+      else if (/openstreetmap/i.test(tok)) v = 'OpenStreetMap';
+      else if (/위키/.test(tok)) v = t('v4jWiki');
+      else if (/[\uAC00-\uD7A3]/.test(tok)) v = t('v4jSrcPublic');
+      else v = tok;
+      if (out.indexOf(v) < 0) out.push(v);
+    });
+    return out.join(' · ');
+  }
+  function v4jSrcLine(p) {
+    if (!p) return '';
+    var base = v4jSrcBase(p);
+    var bits = [];
+    if (base) bits.push(base);
+    if (p.verifiedAt) bits.push(t('v4jChecked') + ' ' + p.verifiedAt);
+    if (!bits.length) return '';
+    return '📎 ' + t('dSource') + ': ' + bits.join(' · ');
+  }
+  function v4jFactLabelHTML() {
+    return '<p class="v4j-flabel"><span class="v4j-tag-fact">' + esc(t('v4jFacts')) + '</span><span class="v4j-flabel-s">' + esc(t('v4jFactsSub')) + '</span></p>';
+  }
+  function v4jRecBadgeHTML() {
+    return '<span class="v4j-rec"><span aria-hidden="true">✨</span> ' + esc(t('v4jEdPick')) + '</span>';
+  }
+
+  /* ── 일정 .ics (RFC 5545) + 카카오톡 공유 (navigator.share → 복사 폴백) ── */
+  function v4jPad2(n) { return (n < 10 ? '0' : '') + n; }
+  function v4jToday() { var d = new Date(); return d.getFullYear() + '-' + v4jPad2(d.getMonth() + 1) + '-' + v4jPad2(d.getDate()); }
+  function v4jBaseDate() { return (window.__V4J_DATE__ && /^\d{4}-\d{2}-\d{2}$/.test(window.__V4J_DATE__)) ? window.__V4J_DATE__ : v4jToday(); }
+  function v4jAddDays(ymd, n) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(ymd || '');
+    if (!m) return v4jToday().replace(/-/g, '');
+    var d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3] + (n || 0)));
+    return '' + d.getUTCFullYear() + v4jPad2(d.getUTCMonth() + 1) + v4jPad2(d.getUTCDate());
+  }
+  function v4jIcsEsc(s) {
+    return String(s == null ? '' : s).replace(/\\/g, '\\\\').replace(/\r\n|\r|\n/g, '\\n').replace(/;/g, '\\;').replace(/,/g, '\\,');
+  }
+  function v4jUtf8Len(ch) {
+    try { if (window.TextEncoder) return new TextEncoder().encode(ch).length; } catch (e) {}
+    var c = ch.codePointAt ? ch.codePointAt(0) : ch.charCodeAt(0);
+    return c < 0x80 ? 1 : (c < 0x800 ? 2 : (c < 0x10000 ? 3 : 4));
+  }
+  function v4jFold(line) {
+    if (line.length <= 60 && /^[\x00-\x7f]*$/.test(line)) return line;
+    var out = [], cur = '', bytes = 0, arr = Array.from ? Array.from(line) : line.split('');
+    for (var i = 0; i < arr.length; i++) {
+      var ch = arr[i];
+      if (/[\r\n]/.test(ch)) continue;
+      var b = v4jUtf8Len(ch);
+      if (bytes + b > 75) { out.push(cur); cur = ' ' + ch; bytes = 1 + b; }
+      else { cur += ch; bytes += b; }
+    }
+    if (cur) out.push(cur);
+    return out.join('\r\n');
+  }
+  function v4jStamp() {
+    var d = new Date();
+    return '' + d.getUTCFullYear() + v4jPad2(d.getUTCMonth() + 1) + v4jPad2(d.getUTCDate()) + 'T' + v4jPad2(d.getUTCHours()) + v4jPad2(d.getUTCMinutes()) + v4jPad2(d.getUTCSeconds()) + 'Z';
+  }
+  function v4jItinStops() {
+    var d = STATE.itinData; if (!d || !d.days || !d.days.length) return [];
+    var out = [];
+    d.days.forEach(function (day, di) {
+      (day.stops || []).forEach(function (s) {
+        if (!s || !s.p) return;
+        out.push({ day: di, name: nameOf(s.p), p: s.p, start: Math.round(s.arrive), end: Math.round(s.depart), kind: catLabel(s.p.cat) + (s.kind === 'meal' ? ' · ' + t('itinLunch') : '') + ' · ' + t('v4jStopLabel'), addr: s.p.addr || '', lat: s.p.lat, lng: s.p.lng, id: s.p.id });
+      });
+    });
+    return out;
+  }
+  function v4jRouteStops() {
+    if (!STATE.route || STATE.route.length < 2) return [];
+    var rd = STATE.routeData, legs = (rd && rd.legs) || [];
+    var t0 = 9 * 60, out = [];
+    for (var i = 0; i < STATE.route.length; i++) {
+      var p = SIDO_PLACE(STATE.route[i]); if (!p) continue;
+      var stay = 60, arrive = t0;
+      out.push({ day: 0, name: nameOf(p), p: p, start: arrive, end: arrive + stay, kind: (p._hub ? (p.kind || '') : catLabel(p.cat || 'spot')) + ' · ' + t('v4jStopLabel'), addr: p.addr || '', lat: p.lat, lng: p.lng, id: p.id });
+      var lg = legs[i];
+      if (!lg && i < STATE.route.length - 1) {
+        var q = SIDO_PLACE(STATE.route[i + 1]);
+        if (q && p.lat != null && q.lat != null) { var e = legEstimates(haversine(p, q)); lg = rd && rd.mode === 'walk' ? { km: e.walkKm, min: e.walkMin } : (rd && rd.mode === 'bus' ? { km: e.busKm, min: e.busMin } : { km: e.carKm, min: e.carMin }); }
+      }
+      t0 = arrive + stay + (lg && lg.min ? lg.min : 30);
+    }
+    return out;
+  }
+  function v4jStops(kind) { return kind === 'route' ? v4jRouteStops() : v4jItinStops(); }
+  function v4jBuildIcs(kind) {
+    var stops = v4jStops(kind); if (!stops.length) return '';
+    var base = v4jBaseDate();
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4j//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+      'X-WR-CALNAME:' + v4jIcsEsc(t('v4jIcsCal', base)), 'X-WR-TIMEZONE:Asia/Seoul',
+      'BEGIN:VTIMEZONE', 'TZID:Asia/Seoul', 'BEGIN:STANDARD', 'DTSTART:19700101T000000', 'TZOFFSETFROM:+0900', 'TZOFFSETTO:+0900', 'TZNAME:KST', 'END:STANDARD', 'END:VTIMEZONE'];
+    var stamp = v4jStamp(), n = 0;
+    stops.forEach(function (s, i) {
+      var st = Math.round(s.start), en = Math.round(s.end);
+      if (!(en > st)) en = st + 60;
+      var sh = Math.floor(st / 1440), sm = st - sh * 1440;
+      var eh = Math.floor(en / 1440), em = en - eh * 1440;
+      var sd = v4jAddDays(base, (s.day || 0) + sh) + 'T' + v4jPad2(Math.floor(sm / 60)) + v4jPad2(sm % 60) + '00';
+      var ed = v4jAddDays(base, (s.day || 0) + eh) + 'T' + v4jPad2(Math.floor(em / 60)) + v4jPad2(em % 60) + '00';
+      var p = s.p || {};
+      var addr = s.addr || '';
+      var loc = s.name + (addr ? ', ' + addr : '');
+      var hasGeo = s.lat != null && s.lng != null && isFinite(Number(s.lat)) && isFinite(Number(s.lng));
+      var desc = [];
+      if (s.kind) desc.push(s.kind);
+      desc.push(t('v4jIcsTitle'));
+      if (hasGeo) desc.push('https://www.google.com/maps/search/?api=1&query=' + Number(s.lat) + ',' + Number(s.lng));
+      lines.push('BEGIN:VEVENT');
+      lines.push('UID:jd4j-' + base.replace(/-/g, '') + '-' + (n++) + '-' + i + '@jeonguk-dochak');
+      lines.push('DTSTAMP:' + stamp);
+      lines.push('DTSTART;TZID=Asia/Seoul:' + sd);
+      lines.push('DTEND;TZID=Asia/Seoul:' + ed);
+      lines.push('SUMMARY:' + v4jIcsEsc(s.name));
+      if (loc) lines.push('LOCATION:' + v4jIcsEsc(loc));
+      if (hasGeo) lines.push('GEO:' + Number(s.lat).toFixed(5) + ';' + Number(s.lng).toFixed(5));
+      lines.push('DESCRIPTION:' + v4jIcsEsc(desc.join('\n')));
+      if (s.id && !p._hub) lines.push('URL:' + SITE_URL + '?sido=' + encodeURIComponent(STATE.regionId || '') + '&place=' + encodeURIComponent(s.id));
+      lines.push('END:VEVENT');
+    });
+    lines.push('END:VCALENDAR');
+    return lines.map(v4jFold).join('\r\n') + '\r\n';
+  }
+  function v4jDownloadIcs(kind) {
+    var ics = v4jBuildIcs(kind);
+    if (!ics) { toast(t('v4jIcsEmpty')); return false; }
+    window.__v4jLastIcs = ics;
+    try {
+      var blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url; a.download = 'jeonguk-dochak-' + (STATE.regionId || 'trip') + '-' + v4jBaseDate().replace(/-/g, '') + '.ics';
+      a.style.display = 'none'; a.setAttribute('data-v4j-dl', '1');
+      document.body.appendChild(a); a.click();
+      setTimeout(function () { try { a.parentNode && a.parentNode.removeChild(a); URL.revokeObjectURL(url); } catch (e) {} }, 1800);
+    } catch (e2) { toast(t('v4jIcsFail')); return false; }
+    toast(t('v4jIcsSaved'));
+    return true;
+  }
+  function v4jShareText(kind) {
+    var stops = v4jStops(kind); if (!stops.length) return '';
+    var base = v4jBaseDate();
+    var head = '🧭 ' + t('v4jIcsTitle') + ' · ' + base;
+    if (kind === 'route' && STATE.routeData) {
+      var rd = STATE.routeData;
+      head += ' · ' + tmodePlain(rd.mode || tmodeNow()) + ' ' + rd.km.toFixed(1) + 'km · ' + durTxt(rd.min);
+    }
+    var lines = [head];
+    var hasDays = stops.some(function (x) { return (x.day || 0) > 0; });
+    stops.forEach(function (s) {
+      var dayP = hasDays ? ('DAY ' + ((s.day || 0) + 1) + ' ') : '';
+      lines.push(dayP + hhmm(Math.round(s.start)) + ' ' + s.name);
+    });
+    lines.push(SITE_URL + (STATE.regionId ? '?sido=' + encodeURIComponent(STATE.regionId) : ''));
+    return lines.join('\n');
+  }
+  function v4jFallbackCopy(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.left = '-9999px'; ta.style.top = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e2) { return false; }
+  }
+  function v4jShareByCopy(text) {
+    function done(ok) { toast(ok ? t('v4jShareCopied') : t('v4jShareCopyFail')); }
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(v4jFallbackCopy(text)); });
+        return;
+      }
+    } catch (e) {}
+    done(v4jFallbackCopy(text));
+  }
+  function v4jShare(kind) {
+    var text = v4jShareText(kind);
+    if (!text) { toast(t('v4jIcsEmpty')); return ''; }
+    window.__v4jLastShare = text;
+    if (navigator.share) {
+      try {
+        var pr = navigator.share({ title: t('v4jIcsTitle'), text: text });
+        if (pr && pr.catch) pr.catch(function (err) {
+          if (err && (err.name === 'AbortError' || err.name === 'NotAllowedError')) return;
+          v4jShareByCopy(text);
+        });
+        return text;
+      } catch (e) {}
+    }
+    v4jShareByCopy(text);
+    return text;
+  }
+  function v4jShareBtns(kind) {
+    return '<button class="btn ghost sm js-v4j-ics" type="button" data-kind="' + kind + '">' + esc(t('v4jIcsBtn')) + '</button>' +
+      '<button class="btn ghost sm js-v4j-share" type="button" data-kind="' + kind + '">' + esc(t('v4jShareBtn')) + '</button>';
+  }
+  function v4jBindShare() {
+    document.addEventListener('click', function (ev) {
+      var tg = ev.target; if (!tg || !tg.closest) return;
+      var a = tg.closest('.js-v4j-ics');
+      if (a) { ev.preventDefault(); v4jDownloadIcs(a.getAttribute('data-kind') || 'itin'); return; }
+      var b = tg.closest('.js-v4j-share');
+      if (b) { ev.preventDefault(); v4jShare(b.getAttribute('data-kind') || 'itin'); return; }
+    });
+  }
+  function v4jBind() {
+    try { v4jBindSearch(); } catch (e1) {}
+    try { v4jBindShare(); } catch (e2) {}
+  }
+
   /* ═══════════ 19. 부팅 ═══════════ */
   function boot() {
     paintThemeBtn();
     bind();
+    try { v4jBind(); } catch (e4j) {}
     paintStatus();
     if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
       document.fonts.ready.then(function () { if (STATE.region && !$('#regionBody').hidden) { try { renderMap(); } catch (e) {} } });
@@ -4232,7 +5060,8 @@
     toggleRouteDraw: toggleRouteDraw, mapMode: mapMode, paintStatus: paintStatus, repaintStatusWeather: function () { paintStatusWeather(true); },
     applyRouteDraw: function (on) { STATE.routeDraw = !!on; if (STATE.region) renderMap(); paintRouteDrawUI(); updateState({}); },
     toggleHubRoute: toggleHubRoute, togglePlaceRoute: togglePlaceRoute, openDistrictFromMap: openDistrictFromMap, reloadCurrent: reloadCurrent,
-    openTransitGuide: openTransitGuide, requestTransitGeo: requestTransitGeo, transitUrls: transitUrls, renderTransitGuide: renderTransitGuide
+    openTransitGuide: openTransitGuide, requestTransitGeo: requestTransitGeo, transitUrls: transitUrls, renderTransitGuide: renderTransitGuide,
+    v4j: { suggest: v4jSuggest, recent: { get: v4jGetRecent, add: v4jAddRecent, del: v4jDelRecent, clear: v4jClearRecent }, stops: v4jStops, buildIcs: v4jBuildIcs, downloadIcs: v4jDownloadIcs, shareText: v4jShareText, share: v4jShare, srcLine: v4jSrcLine, close: v4jCloseDd }
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
