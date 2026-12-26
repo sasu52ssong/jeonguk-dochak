@@ -208,7 +208,7 @@
     pStatusSend: ['전송 중…', 'Sending…', '送信中…', '发送中…'],
     snsYt: ['유튜브', 'YouTube', 'YouTube', 'YouTube'],
     snsIg: ['인스타그램', 'Instagram', 'Instagram', 'Instagram'],
-    footNote: ['관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다. 방문 통계는 Google Analytics 익명 통계로만 수집됩니다.', 'Details may change — please double-check hours, fees and closures before visiting. Coordinates and summaries come from public/official sources; road routes are from OSRM (no live traffic). Visits are counted only with anonymous Google Analytics statistics.', '観光情報は変更されることがあります。訪問前に営業時間・料金・休館日をもう一度ご確認ください。道路ルートはOSRM（リアルタイム交通未反映）基準です。訪問統計はGoogle Analyticsの匿名統計のみで収集されます。', '旅游信息可能变动，访问前请再次确认营业时间、费用与休息日。道路路线基于OSRM（不含实时路况）。访问统计仅以 Google Analytics 匿名统计方式收集。'],
+    footNote: ['관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다. 방문 통계는 Google Analytics 익명 통계로만 수집됩니다. 회원 이메일·닉네임과 게시글·댓글·분실물·정보 오류 제보·저장 일정은 Supabase(서울 리전)에 보관되며, 비밀번호는 저장하지 않습니다.', 'Details may change — please double-check hours, fees and closures before visiting. Coordinates and summaries come from public/official sources; road routes are from OSRM (no live traffic). Visits are counted only with anonymous Google Analytics statistics. Member email and nickname, plus posts, comments, lost & found items, info error reports and saved plans, are stored in Supabase (Seoul region); passwords are never stored.', '観光情報は変更されることがあります。訪問前に営業時間・料金・休館日をもう一度ご確認ください。道路ルートはOSRM（リアルタイム交通未反映）基準です。訪問統計はGoogle Analyticsの匿名統計のみで収集されます。 会員のメール・ニックネーム、投稿・コメント・落とし物・情報誤り報告・保存した日程はSupabase（ソウル地域）に保管され、パスワードは保存しません。', '旅游信息可能变动，访问前请再次确认营业时间、费用与休息日。道路路线基于OSRM（不含实时路况）。访问统计仅以 Google Analytics 匿名统计方式收集。 会员邮箱与昵称、帖子、评论、失物招领、信息错误报告及保存的行程存放在 Supabase（首尔区域）；密码不会被保存。'],
     adminTitle: ['관리자 잠금', 'Admin lock', '管理者ロック', '管理员锁定'],
     adminLockDesc: ['관리자 메뉴는 비밀번호로 잠겨 있습니다. 비밀번호는 저장되지 않고 SHA-256 해시로만 비교합니다.', 'The admin menu is locked. The password is never stored and is checked only as a SHA-256 hash.', '管理者メニューはパスワードで保護されています。パスワードは保存せずSHA-256ハッシュのみで照合します。', '管理菜单已锁定。密码不会保存，仅以SHA-256哈希比对。'],
     unlock: ['열기', 'Unlock', '開く', '解锁'],
@@ -428,7 +428,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v4m · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12', 'Jeonguk Dochak v4m · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026', '全国到着 v4m・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12', '全国到达 v4m · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12'],
+    footMeta: ['전국도착 v4n · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase)', 'Jeonguk Dochak v4n · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026 · member sign-in · community · lost & found · info error reports · saved plans (Supabase)', '全国到着 v4n・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12 · 会員ログイン・コミュニティ・落とし物・情報誤り報告・日程保存（Supabase）', '全国到达 v4n · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12 · 会员登录·社区·失物招领·信息错误报告·行程保存(Supabase)'],
     /* ── v4e: 강원도착 v47처럼 맞춘 첫 화면·지도·동선·상태 스트립·글씨 크기 ── */
     stepSearch: ['통합 검색 & 여행 시작', 'Integrated search & trip start', '統合検索＆旅のスタート', '综合搜索 & 开始旅行'],
     hubSearchPh: ['시·도·지역·별칭 검색', 'Search regions · cities · nicknames', '市・道・地域・ニックネーム検索', '搜索市·道·地区·昵称'],
@@ -631,7 +631,235 @@
     v4lLicense: ['라이선스', 'License', 'ライセンス', '许可协议'],
     v4lOriginal: ['원본', 'Source', '元画像', '原图'],
     v4lModified: ['크롭·리사이즈 변경본', 'Cropped & resized', '切り抜き・リサイズ版', '裁剪·缩放版本'],
-    v4lCommons: ['위키미디어 공용', 'Wikimedia Commons', 'ウィキメディア・コモンズ', '维基共享资源']
+    v4lCommons: ['위키미디어 공용', 'Wikimedia Commons', 'ウィキメディア・コモンズ', '维基共享资源'],
+    /* ── v4n: 회원 로그인 · 방문자 커뮤니티 · 분실물 · 정보 오류 제보 · 일정 저장 (Supabase jk_*) ── */
+    v4nLogin: ['로그인', 'Sign in', 'ログイン', '登录'],
+    v4nSignup: ['회원가입', 'Sign up', '会員登録', '注册'],
+    v4nLogout: ['로그아웃', 'Sign out', 'ログアウト', '退出登录'],
+    v4nAuthTitle: ['👤 로그인 · 회원가입', '👤 Sign in · Sign up', '👤 ログイン・会員登録', '👤 登录 · 注册'],
+    v4nNickTitle: ['닉네임 변경', 'Change nickname', 'ニックネーム変更', '修改昵称'],
+    v4nRecTitle: ['🔑 새 비밀번호 설정', '🔑 Set a new password', '🔑 新しいパスワード設定', '🔑 设置新密码'],
+    v4nEmail: ['이메일', 'Email', 'メール', '邮箱'],
+    v4nPw: ['비밀번호', 'Password', 'パスワード', '密码'],
+    v4nPw8: ['비밀번호 (8자 이상)', 'Password (8+ characters)', 'パスワード（8文字以上）', '密码（8位以上）'],
+    v4nPwPh: ['8자 이상', '8+ characters', '8文字以上', '8位以上'],
+    v4nPw2: ['비밀번호 확인', 'Confirm password', 'パスワード確認', '确认密码'],
+    v4nNick: ['닉네임 (1~20자)', 'Nickname (1–20 chars)', 'ニックネーム（1〜20文字）', '昵称（1~20个字符）'],
+    v4nNickPh: ['게시판에 표시될 이름', 'Name shown on posts', '掲示板に表示される名前', '显示在帖子上的名字'],
+    v4nNewNick: ['새 닉네임 (1~20자)', 'New nickname (1–20 chars)', '新しいニックネーム（1〜20文字）', '新昵称（1~20个字符）'],
+    v4nKeep: ['로그인 상태 유지', 'Stay signed in', 'ログイン状態を保持', '保持登录状态'],
+    v4nKeepHint: ['체크 해제 시 브라우저를 닫으면 자동 로그아웃돼요 (비밀번호는 저장하지 않아요)', 'Uncheck to sign out when you close the browser (your password is never saved)', 'チェックを外すとブラウザを閉じたときに自動ログアウトします（パスワードは保存しません）', '取消勾选后关闭浏览器将自动退出（不会保存密码）'],
+    v4nForgot: ['비밀번호를 잊으셨어요?', 'Forgot your password?', 'パスワードをお忘れですか？', '忘记密码？'],
+    v4nAuthNote: ['이메일 로그인 운영 중 · 소셜 로그인(Google·카카오) 추가 예정', 'Email sign-in is live · social sign-in (Google · Kakao) planned', 'メールログイン運用中・ソーシャルログイン（Google・Kakao）追加予定', '邮箱登录已上线 · 社交登录(Google·Kakao)计划添加'],
+    v4nSignHint: ['가입 확인 이메일이 발송됩니다 — 메일의 링크를 누르면 가입이 완료돼요.', 'A confirmation email will be sent — tap the link in the email to finish signing up.', '確認メールが送信されます — メール内のリンクを押すと登録が完了します。', '将发送确认邮件 — 点击邮件中的链接即可完成注册。'],
+    v4nRecHint: ['새 비밀번호를 정해 주세요 — 8자 이상이면 돼요.', 'Choose a new password — 8 characters or more.', '新しいパスワードを設定してください — 8文字以上で大丈夫です。', '请设置新密码 — 8位以上即可。'],
+    v4nPwChange: ['비밀번호 변경', 'Change password', 'パスワード変更', '修改密码'],
+    v4nPwChanging: ['변경하는 중…', 'Changing…', '変更中…', '正在修改…'],
+    v4nAuthModesAria: ['로그인 또는 회원가입', 'Sign in or sign up', 'ログインまたは会員登録', '登录或注册'],
+    v4nMsgEmailNeed: ['이메일을 입력해 주세요.', 'Please enter your email.', 'メールアドレスを入力してください。', '请输入邮箱。'],
+    v4nMsgEmailBad: ['이메일 형식이 올바르지 않아요.', 'That email address looks invalid.', 'メールアドレスの形式が正しくありません。', '邮箱格式不正确。'],
+    v4nMsgPwNeed: ['비밀번호를 입력해 주세요.', 'Please enter your password.', 'パスワードを入力してください。', '请输入密码。'],
+    v4nMsgNickLen: ['닉네임은 1~20자로 정해 주세요.', 'Nickname must be 1–20 characters.', 'ニックネームは1〜20文字で設定してください。', '昵称请设为1~20个字符。'],
+    v4nMsgPwLen: ['비밀번호는 8자 이상으로 정해 주세요.', 'Password must be at least 8 characters.', 'パスワードは8文字以上にしてください。', '密码请设为8位以上。'],
+    v4nMsgPwDiff: ['비밀번호가 서로 달라요.', 'Passwords do not match.', 'パスワードが一致しません。', '两次输入的密码不一致。'],
+    v4nMsgBadCred: ['이메일 또는 비밀번호가 올바르지 않아요.', 'Email or password is incorrect.', 'メールアドレスまたはパスワードが正しくありません。', '邮箱或密码不正确。'],
+    v4nMsgNotConfirmed: ['이메일 확인이 아직 안 됐어요 — 받은 메일함의 확인 링크를 눌러 주세요.', 'Email not confirmed yet — tap the link in your inbox.', 'メール確認がまだです — 受信トレイの確認リンクを押してください。', '邮箱尚未确认 — 请点击收件箱中的确认链接。'],
+    v4nMsgExists: ['이미 가입된 이메일이에요 — 로그인하거나 비밀번호 재설정을 해 보세요.', 'This email is already registered — sign in or reset your password.', 'すでに登録済みのメールです — ログインするかパスワード再設定をお試しください。', '该邮箱已注册 — 请登录或重置密码。'],
+    v4nMsgRate: ['요청이 너무 잦아요 — 잠시 후 다시 시도해 주세요.', 'Too many requests — please try again shortly.', 'リクエストが多すぎます — しばらくしてから再試行してください。', '请求过于频繁 — 请稍后再试。'],
+    v4nMsgSignMail: ['✉️ 가입 확인 이메일을 보냈어요 — 메일의 확인 링크를 누르면 가입이 완료되고 로그인돼요.', '✉️ Confirmation email sent — tap the link to finish and sign in.', '✉️ 確認メールを送信しました — リンクを押すと登録が完了しログインします。', '✉️ 已发送确认邮件 — 点击链接即可完成注册并登录。'],
+    v4nMsgResetMail: ['✉️ 비밀번호 재설정 메일을 보냈어요 — 메일의 링크를 눌러 새 비밀번호를 정해 주세요.', '✉️ Password reset email sent — open the link to set a new password.', '✉️ パスワード再設定メールを送信しました — リンクから新しいパスワードを設定してください。', '✉️ 已发送密码重置邮件 — 请点击链接设置新密码。'],
+    v4nMsgLoginOk: ['로그인했어요 — {0}님 환영합니다!', 'Signed in — welcome, {0}!', 'ログインしました — {0}さん、ようこそ！', '已登录 — 欢迎 {0}！'],
+    v4nMsgLogoutOk: ['로그아웃했어요.', 'Signed out.', 'ログアウトしました。', '已退出登录。'],
+    v4nMsgNickOk: ['닉네임을 바꿨어요: {0}', 'Nickname changed: {0}', 'ニックネームを変更しました：{0}', '昵称已修改：{0}'],
+    v4nMsgPwOk: ['비밀번호를 바꿨어요 — 새 비밀번호로 로그인돼요.', 'Password changed — you are signed in with the new password.', 'パスワードを変更しました — 新しいパスワードでログイン中です。', '密码已修改 — 已使用新密码登录。'],
+    v4nErrSave: ['저장하지 못했어요 — 잠시 후 다시 시도해 주세요.', 'Couldn\'t save — please try again shortly.', '保存できませんでした — しばらくしてから再試行してください。', '保存失败 — 请稍后再试。'],
+    v4nErrLoad: ['불러오지 못했어요 — 잠시 후 다시 시도해 주세요.', 'Couldn\'t load — please try again shortly.', '読み込めませんでした — しばらくしてから再試行してください。', '加载失败 — 请稍后再试。'],
+    v4nOffline: ['지금은 서버에 연결할 수 없어요 — 오프라인(미니앱)에서는 보기만 가능하고, 로그인·커뮤니티·제보·저장은 웹에서 이용할 수 있어요.', 'Can\'t reach the server — offline (mini-app) is view-only; sign-in, community, reports and saved plans work on the web.', '現在サーバーに接続できません — オフライン（ミニアプリ）では閲覧のみ、ログイン・コミュニティ・報告・保存はウェブで利用できます。', '现在无法连接服务器 — 离线(迷你应用)仅可浏览，登录、社区、报告与保存请在本网页版使用。'],
+    v4nAuthLogged: ['👤 {0}님 로그인됨', '👤 Signed in as {0}', '👤 {0}さんでログイン中', '👤 已登录：{0}'],
+    v4nAdminBadge: ['🛡 관리자', '🛡 Admin', '🛡 管理者', '🛡 管理员'],
+    v4nAuthPrompt: ['로그인하면 글쓰기·댓글·분실물 신고·제보·일정 저장을 할 수 있어요.', 'Sign in to write posts and comments, report lost items or info errors, and save plans.', 'ログインすると投稿・コメント・落とし物報告・情報報告・日程保存ができます。', '登录后即可发帖、评论、报告失物或信息错误，并保存行程。'],
+    v4nLoginSignup: ['로그인 / 회원가입', 'Sign in / Sign up', 'ログイン / 会員登録', '登录 / 注册'],
+    v4nNeedLogin: ['로그인이 필요해요 — 로그인 후 다시 눌러 주세요.', 'Please sign in first and try again.', 'ログインが必要です — ログインしてもう一度押してください。', '需要登录 — 请登录后再试。'],
+    v4nLoginFirst: ['로그인 후 이용할 수 있어요.', 'Sign in to continue.', 'ログインすると利用できます。', '登录后即可使用。'],
+    v4nLoginAdmin: ['관리자 로그인', 'Admin sign in', '管理者ログイン', '管理员登录'],
+    v4nSecTitle: ['💬 방문자 커뮤니티 · 🧳 분실물 신고·습득', '💬 Visitor community · 🧳 Lost & found', '💬 訪問者コミュニティ・🧳 落とし物届・拾得', '💬 访客社区 · 🧳 失物招领'],
+    v4nSecSub: ['17개 시·도 여행 후기·질문·동행과 분실물 신고·습득을 나누는 게시판입니다.', 'Share trip reviews, questions, meet-ups and lost & found across all 17 regions.', '17市・道の旅行レビュー・質問・同行、落とし物の届け出・拾得を共有する掲示板です。', '分享17个市·道的旅行心得、提问、结伴与失物招领的公告板。'],
+    v4nLive: ['실제 운영', 'Live', '実運用中', '实际运营'],
+    v4nLiveNote: ['이메일 회원 로그인 · 커뮤니티 · 분실물 게시판 (소셜 로그인 추가 예정)', 'Email member sign-in · community · lost & found board (social sign-in planned)', 'メール会員ログイン・コミュニティ・落とし物掲示板（ソーシャルログイン追加予定）', '邮箱会员登录 · 社区 · 失物招领板（计划添加社交登录）'],
+    v4nTabsAria: ['커뮤니티 게시판 탭', 'Community board tabs', 'コミュニティ掲示板タブ', '社区公告板标签'],
+    v4nTabComm: ['방문자 커뮤니티', 'Visitor community', '訪問者コミュニティ', '访客社区'],
+    v4nTabLost: ['분실물 신고·습득', 'Lost & found', '落とし物届・拾得', '失物招领'],
+    v4nSido: ['시·도', 'Region', '市・道', '市·道'],
+    v4nCat: ['카테고리', 'Category', 'カテゴリ', '分类'],
+    v4nKind: ['구분', 'Type', '区分', '类型'],
+    v4nStatusL: ['상태', 'Status', '状態', '状态'],
+    v4nAll: ['전체', 'All', 'すべて', '全部'],
+    v4nSidoAria: ['시·도 거르기', 'Filter by region', '市・道で絞り込む', '按市·道筛选'],
+    v4nCatAria: ['카테고리 거르기', 'Filter by category', 'カテゴリで絞り込む', '按分类筛选'],
+    v4nSearchPh: ['제목·내용·닉네임 검색', 'Search title, text or nickname', 'タイトル・本文・ニックネーム検索', '搜索标题·内容·昵称'],
+    v4nWrite: ['✏️ 글쓰기', '✏️ Write', '✏️ 書き込む', '✏️ 发帖'],
+    v4nLostWrite: ['✏️ 분실·습득 글쓰기', '✏️ Post lost & found', '✏️ 落とし物・拾得を書く', '✏️ 发布失物招领'],
+    v4nCatReview: ['후기', 'Review', 'レビュー', '心得'],
+    v4nCatQ: ['질문', 'Question', '質問', '提问'],
+    v4nCatMeet: ['동행', 'Meet-up', '同行', '结伴'],
+    v4nCatTip: ['꿀팁', 'Tips', 'コツ', '攻略'],
+    v4nCatFree: ['자유', 'General', '自由', '闲聊'],
+    v4nLost: ['분실 신고', 'Lost', '落とし物届', '寻物'],
+    v4nFound: ['습득 신고', 'Found', '拾得届', '招领'],
+    v4nOpen: ['찾는 중·보관 중', 'Open', '探し中・保管中', '寻找中·保管中'],
+    v4nResolved: ['해결 완료', 'Resolved', '解決済み', '已解决'],
+    v4nLostSearchNote: ['🔒 전화번호·주민번호 등 민감한 개인정보는 글에 직접 적지 마세요. 연락은 오픈채팅·이메일 힌트처럼 공개해도 되는 방법만 적어 주세요.', '🔒 Do not post sensitive personal details such as phone or ID numbers. Share only public contact hints like an open chat or email hint.', '🔒 電話番号・住民番号などの個人情報は直接書かないでください。連絡はオープンチャット・メールのヒントなど公開してよい方法だけ書いてください。', '🔒 请勿在帖子中直接填写电话号码、身份证号等敏感个人信息，仅填写公开聊天或邮箱提示等可公开的联系方式。'],
+    v4nHidden: ['숨김', 'Hidden', '非表示', '已隐藏'],
+    v4nEmptyComm: ['아직 글이 없어요 — 첫 글을 남겨 보세요.', 'No posts yet — write the first one.', 'まだ投稿がありません — 最初の投稿を書いてみましょう。', '还没有帖子 — 来写第一篇吧。'],
+    v4nEmptyCommFilter: ['조건에 맞는 글이 없어요 — 필터를 바꿔 보세요.', 'No posts match these filters — try changing them.', '条件に合う投稿がありません — フィルターを変えてみてください。', '没有符合条件的帖子 — 请更改筛选条件。'],
+    v4nEmptyLost: ['아직 분실물 글이 없어요 — 분실·습득 신고를 남겨 보세요.', 'No lost & found posts yet — post one.', 'まだ落とし物の投稿がありません — 届け出・拾得を書き込んでみましょう。', '还没有失物招领帖 — 来发布一条吧。'],
+    v4nEmptyLostFilter: ['조건에 맞는 분실물 글이 없어요 — 필터를 바꿔 보세요.', 'No lost & found posts match these filters — try changing them.', '条件に合う落とし物の投稿がありません — フィルターを変えてみてください。', '没有符合条件的失物招领帖 — 请更改筛选条件。'],
+    v4nWriteComm: ['커뮤니티 글쓰기', 'Write a community post', 'コミュニティに投稿', '发布社区帖子'],
+    v4nWriteLost: ['분실·습득 글쓰기', 'Write a lost & found post', '落とし物・拾得を投稿', '发布失物招领帖'],
+    v4nEditComm: ['커뮤니티 글 수정', 'Edit community post', 'コミュニティ投稿を編集', '编辑社区帖子'],
+    v4nEditLost: ['분실·습득 글 수정', 'Edit lost & found post', '落とし物・拾得を編集', '编辑失物招领帖'],
+    v4nWriteNick: ['작성자로 표시될 닉네임: {0}', 'Shown as author: {0}', '投稿者として表示されるニックネーム：{0}', '显示为作者的昵称：{0}'],
+    v4nTitle: ['제목', 'Title', 'タイトル', '标题'],
+    v4nTitlePh: ['제목을 입력해 주세요 (1~120자)', 'Enter a title (1–120 chars)', 'タイトルを入力してください（1〜120文字）', '请输入标题（1~120个字符）'],
+    v4nBody: ['내용', 'Details', '内容', '内容'],
+    v4nBodyPh: ['내용을 입력해 주세요 (1~5000자)', 'Write the details (1–5000 chars)', '内容を入力してください（1〜5000文字）', '请输入内容（1~5000个字符）'],
+    v4nPlace: ['장소', 'Place', '場所', '地点'],
+    v4nPlacePh: ['예: 해운대해수욕장 벤치', 'e.g. Haeundae Beach bench', '例：海雲台海水浴場のベンチ', '例：海云台海水浴场长椅'],
+    v4nItem: ['물건 이름', 'Item', '品物の名前', '物品名称'],
+    v4nItemPh: ['예: 검은색 지갑', 'e.g. black wallet', '例：黒い財布', '例：黑色钱包'],
+    v4nDate: ['날짜 (선택)', 'Date (optional)', '日付（任意）', '日期（选填）'],
+    v4nDesc: ['상세 설명', 'Description', '詳細説明', '详细说明'],
+    v4nDescPh: ['잃어버린·주운 상황을 적어 주세요', 'Describe how it was lost or found', '失くした・拾った状況を書いてください', '请描述遗失或拾获的经过'],
+    v4nContact: ['연락 힌트 (선택 · 오픈채팅·이메일 등)', 'Contact hint (optional · open chat, email)', '連絡ヒント（任意・オープンチャット・メールなど）', '联系提示（选填 · 公开聊天·邮箱等）'],
+    v4nContactPh: ['예: 오픈채팅 \'v4n 분실물\' 검색', 'e.g. search open chat \'v4n lost\'', '例：オープンチャット「v4n 落とし物」を検索', '例：搜索公开聊天“v4n 失物”'],
+    v4nSaveBtn: ['등록', 'Post', '投稿', '发布'],
+    v4nSaveEdit: ['수정 저장', 'Save changes', '変更を保存', '保存修改'],
+    v4nSaving: ['저장 중…', 'Saving…', '保存中…', '保存中…'],
+    v4nErrTitle: ['제목을 입력해 주세요 (1~120자)', 'Enter a title (1–120 chars)', 'タイトルを入力してください（1〜120文字）', '请输入标题（1~120个字符）'],
+    v4nErrBody: ['내용을 입력해 주세요 (1~5000자)', 'Write the details (1–5000 chars)', '内容を入力してください（1〜5000文字）', '请输入内容（1~5000个字符）'],
+    v4nErrPlace: ['장소를 입력해 주세요 (1~120자)', 'Enter the place (1–120 chars)', '場所を入力してください（1〜120文字）', '请输入地点（1~120个字符）'],
+    v4nErrItem: ['물건 이름을 입력해 주세요', 'Enter the item name', '品物の名前を入力してください', '请输入物品名称'],
+    v4nErrDesc: ['상세 설명을 입력해 주세요', 'Enter a description', '詳細説明を入力してください', '请输入详细说明'],
+    v4nPosted: ['글을 저장했어요', 'Post saved', '投稿を保存しました', '帖子已保存'],
+    v4nEdited: ['글을 수정했어요', 'Post updated', '投稿を更新しました', '帖子已修改'],
+    v4nDetailComm: ['커뮤니티 글 상세', 'Community post', 'コミュニティ投稿の詳細', '社区帖子详情'],
+    v4nDetailLost: ['분실·습득 글 상세', 'Lost & found post', '落とし物・拾得の詳細', '失物招领帖详情'],
+    v4nNotFound: ['⚠️ 글을 찾지 못했어요', '⚠️ Post not found', '⚠️ 投稿が見つかりません', '⚠️ 未找到帖子'],
+    v4nEditedTag: ['수정됨', 'Edited', '編集済み', '已编辑'],
+    v4nEdit: ['수정', 'Edit', '編集', '修改'],
+    v4nDelete: ['삭제', 'Delete', '削除', '删除'],
+    v4nDeleteConfirm: ['삭제 확인', 'Confirm delete', '削除を確定', '确认删除'],
+    v4nCancel: ['취소', 'Cancel', 'キャンセル', '取消'],
+    v4nConfirmDel: ['정말 삭제할까요? 되돌릴 수 없어요.', 'Delete this? This cannot be undone.', '本当に削除しますか？元に戻せません。', '确定删除吗？删除后无法恢复。'],
+    v4nHide: ['숨김', 'Hide', '非表示', '隐藏'],
+    v4nRestore: ['복원', 'Restore', '復元', '恢复'],
+    v4nResolve: ['해결 완료로 표시', 'Mark as resolved', '解決済みにする', '标记为已解决'],
+    v4nReopen: ['찾는 중·보관 중으로 되돌리기', 'Reopen', '探し中・保管中に戻す', '恢复为寻找中·保管中'],
+    v4nDeleted: ['글을 삭제했어요', 'Post deleted', '投稿を削除しました', '帖子已删除'],
+    v4nStatusHidden: ['글을 숨김 처리했어요', 'Post hidden', '投稿を非表示にしました', '帖子已隐藏'],
+    v4nStatusRestored: ['글을 복원했어요', 'Post restored', '投稿を復元しました', '帖子已恢复'],
+    v4nStatusResolved: ['해결 완료로 표시했어요', 'Marked as resolved', '解決済みにしました', '已标记为已解决'],
+    v4nStatusReopened: ['찾는 중·보관 중으로 되돌렸어요', 'Reopened', '探し中・保管中に戻しました', '已恢复为寻找中·保管中'],
+    v4nComments: ['댓글', 'Comments', 'コメント', '评论'],
+    v4nCommentAdd: ['댓글 달기', 'Post comment', 'コメントを投稿', '发表评论'],
+    v4nCommentPh: ['댓글을 입력해 주세요', 'Write a comment', 'コメントを入力してください', '请输入评论'],
+    v4nCommentAria: ['댓글 입력', 'Comment input', 'コメント入力', '评论输入'],
+    v4nCommentLogin: ['댓글은 로그인한 방문자만 달 수 있어요.', 'Only signed-in visitors can comment.', 'コメントはログインした訪問者のみ投稿できます。', '仅登录的访客可以发表评论。'],
+    v4nCommentsNone: ['아직 댓글이 없어요 — 첫 댓글을 남겨 보세요.', 'No comments yet — add the first one.', 'まだコメントがありません — 最初のコメントを書いてみましょう。', '还没有评论 — 来写第一条吧。'],
+    v4nCommentNeed: ['댓글을 입력해 주세요', 'Please write a comment', 'コメントを入力してください', '请输入评论'],
+    v4nCommentOk: ['댓글을 등록했어요', 'Comment posted', 'コメントを投稿しました', '评论已发表'],
+    v4nCommentDel: ['댓글을 삭제했어요', 'Comment deleted', 'コメントを削除しました', '评论已删除'],
+    v4nLostDateL: ['날짜', 'Date', '日付', '日期'],
+    v4nLostContactL: ['연락 힌트', 'Contact hint', '連絡ヒント', '联系提示'],
+    v4nReportBtn: ['🚩 정보 오류 제보', '🚩 Report info error', '🚩 情報の誤りを報告', '🚩 报告信息错误'],
+    v4nReportTitle: ['🚩 정보 오류 제보', '🚩 Report info error', '🚩 情報の誤りを報告', '🚩 报告信息错误'],
+    v4nReportAsk: ['어떤 정보가 잘못됐나요?', 'What info is wrong?', 'どの情報が間違っていますか？', '哪项信息有误？'],
+    v4nCatHours: ['영업시간', 'Hours', '営業時間', '营业时间'],
+    v4nCatFee: ['요금', 'Fee', '料金', '费用'],
+    v4nCatParking: ['주차', 'Parking', '駐車', '停车'],
+    v4nCatTransit: ['대중교통', 'Transit', '公共交通', '公共交通'],
+    v4nCatPet: ['반려견', 'Pets', 'ペット', '宠物'],
+    v4nCatAddress: ['주소', 'Address', '住所', '地址'],
+    v4nCatClosed: ['휴무·폐업', 'Closed', '休業・廃業', '停业·闭店'],
+    v4nCatOther: ['기타', 'Other', 'その他', '其他'],
+    v4nReportCur: ['현재 표시된 내용', 'Currently shown', '現在の表示内容', '当前显示内容'],
+    v4nReportSuggest: ['수정 제안 내용 (필수 · 2~500자)', 'Suggested correction (required · 2–500 chars)', '修正案の内容（必須・2〜500文字）', '修改建议内容（必填·2~500字）'],
+    v4nReportSuggestPh: ['예: 평일 09:00~18:00, 월요일 휴무', 'e.g. Weekdays 09:00–18:00, closed Mondays', '例：平日 09:00〜18:00、月曜休み', '例：平日 09:00~18:00，周一休息'],
+    v4nReportSource: ['근거 링크 (선택 · 공식 홈페이지 등)', 'Source link (optional · official site)', '根拠リンク（任意・公式サイトなど）', '来源链接（选填·官方网站等）'],
+    v4nSubmit: ['제보 제출', 'Submit report', '報告を送信', '提交报告'],
+    v4nSubmitting: ['제보 접수 중…', 'Submitting…', '送信中…', '提交中…'],
+    v4nReportGate: ['로그인 후 제보할 수 있어요.', 'Sign in to report.', 'ログインすると報告できます。', '登录后即可报告。'],
+    v4nReportOk: ['제보를 접수했어요 — 관리자 확인 후 반영됩니다.', 'Report submitted — applied after admin review.', '報告を受け付けました — 管理者の確認後に反映されます。', '报告已提交 — 管理员确认后生效。'],
+    v4nReportErrLen: ['제보 내용을 2자 이상 500자 이하로 적어 주세요.', 'Enter between 2 and 500 characters.', '2文字以上500文字以内で入力してください。', '请输入2~500字的内容。'],
+    v4nReportErrUrl: ['근거 링크는 http:// 또는 https://로 시작해야 해요.', 'The source link must start with http:// or https://.', '根拠リンクは http:// または https:// で始まる必要があります。', '来源链接须以 http:// 或 https:// 开头。'],
+    v4nReportErr: ['제보를 접수하지 못했어요 — 잠시 후 다시 시도해 주세요.', 'Couldn\'t submit the report — please try again shortly.', '報告を送信できませんでした — しばらくしてから再度お試しください。', '报告提交失败 — 请稍后重试。'],
+    v4nDupReport: ['이미 같은 항목으로 대기 중인 제보가 있어요 — 검토 결과를 기다려 주세요.', 'You already have a pending report for this item — please wait for review.', '同じ項目で審査待ちの報告がすでにあります — 審査結果をお待ちください。', '您已提交过同一项目的待审核报告 — 请等待审核结果。'],
+    v4nApplied: ['✅ 제보 반영', '✅ Report applied', '✅ 報告反映済み', '✅ 已采纳报告'],
+    v4nAppliedCont: ['제보 반영 내용', 'Reported correction', '報告された修正内容', '报告修正内容'],
+    v4nMyReports: ['📋 내 정보 제보', '📋 My info reports', '📋 私の情報報告', '📋 我的信息报告'],
+    v4nMyReportsNone: ['아직 제보한 내역이 없어요.', 'You haven\'t reported any info errors yet.', 'まだ報告した内容はありません。', '还没有报告记录。'],
+    v4nPending: ['대기 중', 'Pending', '待機中', '待处理'],
+    v4nApproved: ['반영 완료', 'Applied', '反映済み', '已采纳'],
+    v4nRejected: ['반려', 'Rejected', '却下', '已驳回'],
+    v4nRejectedDone: ['반려했습니다.', 'Rejected.', '却下しました。', '已驳回。'],
+    v4nAdminNote: ['관리자 메모', 'Admin note', '管理者メモ', '管理员备注'],
+    v4nAdminNotePh: ['관리자 메모 (선택)', 'Admin note (optional)', '管理者メモ（任意）', '管理员备注（选填）'],
+    v4nAdminGate: ['관리자 계정으로 로그인해야 제보를 확인·승인할 수 있어요.', 'Sign in with an admin account to view and approve reports.', '管理者アカウントでログインすると報告を確認・承認できます。', '请使用管理员账号登录后查看和批准报告。'],
+    v4nAdminNotAdmin: ['현재 로그인한 계정은 관리자가 아니에요.', 'The signed-in account is not an admin.', '現在のアカウントは管理者ではありません。', '当前登录的账号不是管理员。'],
+    v4nApprove: ['승인 반영', 'Approve & apply', '承認して反映', '批准并采纳'],
+    v4nApproveOk: ['승인했습니다 — 관광지 카드에 바로 반영돼요.', 'Approved — applied to the place card right away.', '承認しました — 観光地カードにすぐ反映されます。', '已批准 — 将立即反映到景点卡片。'],
+    v4nApproveHint: ['승인하면 관광지 카드에 바로 반영돼요.', 'Approving applies it to the place card right away.', '承認すると観光地カードにすぐ反映されます。', '批准后会立即反映到景点卡片。'],
+    v4nNoReports: ['아직 접수된 제보가 없어요.', 'No reports received yet.', 'まだ受け付けた報告はありません。', '还没有收到的报告。'],
+    v4nNoReportsFilter: ['조건에 맞는 제보가 없어요.', 'No reports match this filter.', '条件に合う報告はありません。', '没有符合条件的报告。'],
+    v4nReviewed: ['검토일', 'Reviewed', '確認日', '审核日'],
+    v4nSource: ['근거', 'Source', '根拠', '来源'],
+    v4nCurrent: ['현재', 'Current', '現在', '当前'],
+    v4nOperating: ['운영 중', 'Operating', '営業中', '营业中'],
+    v4nNone: ['(해당 없음)', '(None)', '（該当なし）', '（无）'],
+    v4nReportCatAria: ['제보 항목', 'Report category', '報告項目', '报告项目'],
+    v4nAdminReports: ['정보 오류 제보 관리', 'Info error reports', '情報誤り報告の管理', '信息错误报告管理'],
+    v4nAdminNoteSub: ['관리자 잠금 + Supabase 관리자(role=admin) 이중 확인', 'Admin lock + Supabase admin role (doubly verified)', '管理者ロック＋Supabase管理者(role=admin)の二重確認', '管理员锁定 + Supabase 管理员(role=admin) 双重验证'],
+    v4nDelReport: ['🗑 제보 삭제', '🗑 Delete report', '🗑 報告を削除', '🗑 删除报告'],
+    v4nDelOnlyAdmin: ['관리자만 제보를 삭제할 수 있어요.', 'Only admins can delete reports.', '管理者のみ報告を削除できます。', '只有管理员可以删除报告。'],
+    v4nDelFailAdmin: ['삭제하지 못했어요 — 관리자 권한을 확인해 주세요.', 'Could not delete it — check your admin permission.', '削除できませんでした — 管理者権限を確認してください。', '删除失败 — 请确认管理员权限。'],
+    v4nReportDeleted: ['제보를 삭제했어요.', 'Report deleted.', '報告を削除しました。', '报告已删除。'],
+    v4nProcessErr: ['제보를 처리하지 못했어요 — 잠시 후 다시 시도해 주세요.', 'Couldn\'t process the report — please try again shortly.', '報告を処理できませんでした — しばらくしてから再度お試しください。', '处理报告失败 — 请稍后重试。'],
+    v4nSaveAcct: ['💾 내 계정에 저장', '💾 Save to my account', '💾 マイアカウントに保存', '💾 保存到我的账户'],
+    v4nSavedTitle: ['📂 내 저장 일정', '📂 My saved plans', '📂 保存した日程', '📂 我保存的行程'],
+    v4nMyRoute: ['내 동선', 'My route', 'マイコース', '我的路线'],
+    v4nSpanDay: ['당일치기', 'Day trip', '日帰り', '当天往返'],
+    v4nSpan1n: ['1박 2일', '1 night 2 days', '1泊2日', '2天1晚'],
+    v4nSpan2n: ['2박 3일', '2 nights 3 days', '2泊3日', '3天2晚'],
+    v4nPlanMeta: ['{0}곳 · {1}', '{0} places · {1}', '{0}か所・{1}', '{0}处 · {1}'],
+    v4nLoginToSave: ['로그인 후 내 계정에 저장할 수 있어요', 'Log in to save this plan to your account', 'ログインするとアカウントに保存できます', '登录后即可保存到我的账户'],
+    v4nNothingSave: ['저장할 일정이 없어요 — 먼저 일정을 만들어 주세요', 'Nothing to save — build an itinerary first', '保存する日程がありません — 先に日程を作成してください', '没有可保存的行程 — 请先生成行程'],
+    v4nSavedOk: ['내 계정에 저장했어요 — 📂 내 저장 일정에서 볼 수 있어요', 'Saved to your account — view it in 📂 My saved plans', 'アカウントに保存しました — 📂 保存した日程で確認できます', '已保存到您的账户 — 可在 📂 我保存的行程中查看'],
+    v4nSavedEmpty: ['📂 아직 저장한 일정이 없어요 — 맞춤 일정 결과에서 [💾 내 계정에 저장]을 눌러 보세요.', '📂 No saved plans yet — press [💾 Save to my account] on a plan result.', '📂 保存した日程はまだありません — おすすめ日程の結果で [💾 マイアカウントに保存] を押してください。', '📂 还没有保存的行程 — 请在定制行程结果中点击 [💾 保存到我的账户]。'],
+    v4nSavedLogin: ['로그인하고 내 저장 일정을 불러와 보세요', 'Sign in to see your saved plans', 'ログインして保存した日程を読み込みましょう', '登录后查看您保存的行程'],
+    v4nSavedCount: ['저장된 일정 {0}개', '{0} saved plans', '保存した日程 {0}件', '已保存行程 {0}个'],
+    v4nLoad: ['불러오기', 'Load', '読み込む', '加载'],
+    v4nRename: ['이름 수정', 'Rename', '名前を変更', '重命名'],
+    v4nRenameOk: ['이름을 바꿨어요', 'Renamed', '名前を変更しました', '已重命名'],
+    v4nDeleteOk: ['삭제했어요', 'Deleted', '削除しました', '已删除'],
+    v4nTitleNeed: ['제목이 비어 있어요 — 1~120자로 적어 주세요', 'Title is empty — enter 1–120 characters', 'タイトルが空です — 1〜120文字で入力してください', '标题为空 — 请输入1~120字符'],
+    v4nPlanLoaded: ['저장한 일정을 불러왔어요', 'Loaded the saved plan', '保存した日程を読み込みました', '已加载保存的行程'],
+    v4nPlanDeleted: ['삭제한 일정은 되돌릴 수 없어요.', 'Deleted plans cannot be restored.', '削除した日程は元に戻せません。', '删除的行程无法恢复。'],
+    v4nSavedNote: ['이 일정을 내 계정에 저장하면 다른 기기에서도 📂 내 저장 일정에서 불러올 수 있어요.', 'Save this plan to your account and load it on other devices from 📂 My saved plans.', 'この日程をアカウントに保存すると、他の端末でも 📂 保存した日程から読み込めます。', '将此行程保存到账户后，可在其他设备的 📂 我保存的行程中加载。'],
+    v4nSavedLoadErr: ['저장한 일정을 불러오지 못했어요 — 잠시 후 다시 시도해 주세요.', 'Couldn\'t load your saved plans — please try again shortly.', '保存した日程を読み込めませんでした — しばらくしてから再試行してください。', '无法加载已保存的行程 — 请稍后再试。'],
+    v4nSavedSaveErr: ['지금은 저장할 수 없어요 — 잠시 후 다시 시도해 주세요', 'Can\'t save right now — please try again shortly', '今は保存できません — しばらくしてから再試行してください', '现在无法保存 — 请稍后再试'],
+    v4nCooldown: ['너무 자주 등록하고 있어요 — {0}초 후에 다시 시도해 주세요.', 'You\'re posting too fast — try again in {0} seconds.', '投稿が続いています — {0}秒後にもう一度お試しください。', '提交太频繁了 — 请在 {0} 秒后重试。'],
+    v4nCooldownGeneric: ['너무 자주 등록하고 있어요 — 잠시 후 다시 시도해 주세요.', 'You\'re posting too fast — please try again shortly.', '投稿が続いています — しばらくしてから再度お試しください。', '提交太频繁了 — 请稍后再试。'],
+    v4nSending: ['전송 중이에요 — 잠시만 기다려 주세요.', 'Sending — please wait a moment.', '送信中です — 少しお待ちください。', '正在发送 — 请稍候。'],
+    v4nNoPerm: ['권한이 없어요 — 본인 또는 관리자만 할 수 있어요.', 'Permission denied — only the author or an admin can do this.', '権限がありません — 本人または管理者のみ可能です。', '没有权限 — 仅本人或管理员可以操作。'],
+    v4nAccount: ['👤 내 계정', '👤 My account', '👤 マイアカウント', '👤 我的账户'],
+    v4nRegionEntryT: ['이 시·도 여행 이야기 · 내 계정', 'Travel talk for this region · my account', 'この市・道の旅の話題・マイアカウント', '本地旅行话题 · 我的账户'],
+    v4nGoComm: ['💬 이 시·도 커뮤니티', '💬 Community for this region', '💬 この市・道のコミュニティ', '💬 本市·道社区'],
+    v4nGoLost: ['🧳 분실물 신고·습득', '🧳 Lost & found', '🧳 落とし物届・拾得', '🧳 失物招领'],
+    v4nMyTripAccount: ['계정', 'Account', 'アカウント', '账户'],
+    v4nCloseAria: ['닫기', 'Close', '閉じる', '关闭'],
+    v4nTabItinShort: ['맞춤 일정', 'Itinerary', 'おまかせ日程', '定制行程'],
+    v4nPwShow: ['비밀번호 보이기', 'Show password', 'パスワードを表示', '显示密码'],
+    v4nPwHide: ['비밀번호 숨기기', 'Hide password', 'パスワードを隠す', '隐藏密码']
   };
   function t(key) {
     var row = T[key];
@@ -2635,6 +2863,7 @@
     var lm = $('#listMeta');
     if (lm) lm.textContent = (STATE.lang === 'ko' ? slice.length + ' / ' + list.length + '곳' : STATE.lang === 'en' ? slice.length + ' of ' + list.length : STATE.lang === 'ja' ? slice.length + ' / ' + list.length + 'か所' : slice.length + ' / ' + list.length + '处');
     try { paintCardEtas(); } catch (e) {}
+    try { v4nDecorateCards(); } catch (e5n) {}
   }
   function lText(k, n) {
     var l = STATE.lang;
@@ -2734,7 +2963,7 @@
         var rsrc = rd.src === 'osrm' ? t('routeSourceOSRM') : (rmode === 'bus' ? t('routeSourceBus') : (rmode === 'walk' ? t('routeSourceWalk') : t('routeSourceEst')));
         sum.innerHTML = '<div><b>' + esc(tmodeLabel(rmode) + ' · ' + t('routeSummary', rd.km.toFixed(1), durTxt(rd.min), STATE.route.length)) + '</b></div>' + legsHtml +
           '<div class="route-src">' + esc(rsrc) + '</div>' +
-          '<div class="v4j-share-row row">' + v4jShareBtns('route') + '</div>';
+          '<div class="v4j-share-row row">' + v4jShareBtns('route') + v4nSaveBtnHTML('route') + '</div>';
       }
     } else { sum.hidden = true; sum.innerHTML = ''; }
     paintMapRouteUI();
@@ -2915,7 +3144,7 @@
       });
       html += '</div>';
     });
-    html += '<div class="row"><button class="btn ghost sm" type="button" id="itinToRoute">' + esc(t('itinAddRoute')) + '</button>' + v4jShareBtns('itin') + '</div>';
+    html += '<div class="row"><button class="btn ghost sm" type="button" id="itinToRoute">' + esc(t('itinAddRoute')) + '</button>' + v4jShareBtns('itin') + v4nSaveBtnHTML('itin') + '</div>';
     var out = $('#itinOut'); out.hidden = false; out.innerHTML = html;
     updateState({ itinLen: flat.length });
     renderMap();
@@ -3014,6 +3243,7 @@
       '</div>' +
       '</div>';
     $('#detailPanel').innerHTML = html;
+    try { v4nDetailExtra(p); } catch (e5n) {}
     showModal('detailModal');
     setUrl({ sido: STATE.regionId, place: id });
     try { var u = new URL(location.href); u.searchParams.set('place', id); history.replaceState(null, '', u.pathname + u.search); } catch (e) {}
@@ -3125,6 +3355,7 @@
     // 언어를 바꾸면 글꼴 기준이 달라지므로 현재 글씨 배율을 다시 계산
     if (curScale !== 1) setTimeout(function () { rescanSizeScale(); if (STATE.region && !$('#regionBody').hidden) { try { renderMap(); } catch (e) {} } }, 30);
     try { v4jOnLang(); } catch (e4j) {}
+    try { v4nOnLang(); } catch (e5n) {}
     updateState({});
   }
 
@@ -3150,6 +3381,7 @@
         '<div class="muted">' + esc([s.person, s.phone, s.email].filter(Boolean).join(' · ')) + '</div>' +
         (s.product || s.msg ? '<div>' + esc([s.product, s.msg].filter(Boolean).join(' — ')) + '</div>' : '') + '</div>';
     }).join('') : '<p class="muted small">' + esc(t('adminEmptyInbox')) + '</p>';
+    try { v4nRenderAdmin(); } catch (e5n) {}
   }
   function openAdmin() {
     showModal('adminModal');
@@ -4002,6 +4234,11 @@
       if (act === 'inquiry') { replaceModal('menuModal', 'inquiryModal'); openInquiry(); return; }
       if (act === 'admin') { replaceModal('menuModal', 'adminModal'); openAdmin(); return; }
       if (act === 'transit') { renderTransitGuide(); replaceModal('menuModal', 'transitModal'); return; }
+      if (act === 'community') { closeModal('menuModal'); v4nGoSection('comm', ''); return; }
+      if (act === 'lostfound') { closeModal('menuModal'); v4nGoSection('lost', ''); return; }
+      if (act === 'saved') { replaceModal('menuModal', 'v4nSavedModal'); v4nOpenSaved(); return; }
+      if (act === 'myreports') { replaceModal('menuModal', 'v4nMyReportsModal'); v4nOpenMy(); return; }
+      if (act === 'account') { replaceModal('menuModal', 'v4nAuthModal'); v4nOpenAuth(V4N.user ? 'profile' : 'login'); return; }
       closeModal('menuModal');
       if (act === 'hub') backToHub();
       else if (act === 'calc') { if (STATE.region) scrollToEl('#calcCard'); }
@@ -4025,7 +4262,7 @@
     window.addEventListener('popstate', function () {
       modalPushed = false;
       if (activeModal) { hideModal(activeModal); activeModal = null; return; }
-      ['detailModal', 'partnerModal', 'adminModal', 'inquiryModal', 'myTripModal', 'menuModal', 'transitModal'].forEach(function (id) {
+      ['detailModal', 'partnerModal', 'adminModal', 'inquiryModal', 'myTripModal', 'menuModal', 'transitModal', 'v4nAuthModal', 'v4nWriteModal', 'v4nDetailModal', 'v4nReportModal', 'v4nMyReportsModal', 'v4nSavedModal'].forEach(function (id) {
         var m = $('#' + id); if (m && !m.hidden) hideModal(id);
       });
     });
@@ -5004,7 +5241,7 @@
   function v4jBuildIcs(kind) {
     var stops = v4jStops(kind); if (!stops.length) return '';
     var base = v4jBaseDate();
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4m//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4n//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
       'X-WR-CALNAME:' + v4jIcsEsc(t('v4jIcsCal', base)), 'X-WR-TIMEZONE:Asia/Seoul',
       'BEGIN:VTIMEZONE', 'TZID:Asia/Seoul', 'BEGIN:STANDARD', 'DTSTART:19700101T000000', 'TZOFFSETFROM:+0900', 'TZOFFSETTO:+0900', 'TZNAME:KST', 'END:STANDARD', 'END:VTIMEZONE'];
     var stamp = v4jStamp(), n = 0;
@@ -5127,11 +5364,1278 @@
     try { v4jBindShare(); } catch (e2) {}
   }
 
+  /* ═══════════ v4n: 회원 로그인 · 방문자 커뮤니티 · 분실물 · 정보 오류 제보 · 일정 저장 (Supabase jk_*) ═══════════
+     - 강원도착 v49 계열(Supabase 회원/커뮤니티/분실물/제보/저장) 기능을 전국도착 구조에 맞춰 이식.
+     - 데이터는 같은 Supabase 프로젝트의 jk_* 테이블/뷰(강원도착과 격리), 계정은 auth.users·profiles 공유.
+     - Supabase JS SDK 대신 경량 REST(fetch) 클라이언트 — 미니앱 용량 절약 + 오프라인에서는 안내와 함께 안전 폴백. */
+  var V4N_SB = 'https://qbgoifxacvricbonvoig.supabase.co';
+  var V4N_KEY = 'sb_publishable_jafD5sY4rOoqDQFog45hzA_xPyI5biZ';
+  var V4N_CATS = ['후기', '질문', '동행', '꿀팁', '자유'];
+  var V4N_CATKEY = { '후기': 'v4nCatReview', '질문': 'v4nCatQ', '동행': 'v4nCatMeet', '꿀팁': 'v4nCatTip', '자유': 'v4nCatFree' };
+  var V4N_RCATS = [['hours', 'v4nCatHours'], ['fee', 'v4nCatFee'], ['parking', 'v4nCatParking'], ['transit', 'v4nCatTransit'], ['pet', 'v4nCatPet'], ['address', 'v4nCatAddress'], ['closed', 'v4nCatClosed'], ['other', 'v4nCatOther']];
+  var V4N_RCATKEY = {};
+  V4N_RCATS.forEach(function (x) { V4N_RCATKEY[x[0]] = x[1]; });
+  var V4N_SIDOS = ['서울', '부산', '대구', '인천', '광주', '대전', '울산', '세종', '경기', '강원', '충북', '충남', '전북', '전남', '경북', '경남', '제주'];
+  var V4N_CD = { comment: 10000, post: 30000, report: 30000 };
+  var V4N_CDKEY = { comment: 'jd.v4n.cd.comment', post: 'jd.v4n.cd.post', report: 'jd.v4n.cd.report' };
+  var V4N_MODALS = ['v4nAuthModal', 'v4nWriteModal', 'v4nDetailModal', 'v4nReportModal', 'v4nMyReportsModal', 'v4nSavedModal'];
+  var V4N = {
+    sess: null, user: null, profile: null, keep: LS.get('jd.v4n.keep.v1', true) !== false, authMode: 'login',
+    tab: 'comm', offline: false, busy: {}, delConfirm: '', pendingSave: null, ov: {}, recReturn: null,
+    detail: null, comments: [], cState: '', write: null,
+    report: { pid: '', cat: 'hours', after: '' },
+    comm: { sido: '전체', cat: '전체', q: '', on: false, loading: false, err: '', list: [] },
+    lost: { kind: '전체', status: '전체', sido: '전체', on: false, loading: false, err: '', list: [] },
+    my: { on: false, loading: false, err: '', list: [] },
+    adm: { on: false, loading: false, err: '', list: [], filter: 'pending', loaded: 0, del: '' },
+    saved: { on: false, loading: false, err: '', list: [], editing: '', deleting: '' }
+  };
+
+  function v4nEl(id) { return document.getElementById(id); }
+  function v4nSidoLabel(s) {
+    if (s === '전체') return t('v4nAll');
+    if (STATE.lang === 'ko') return s;
+    var a = STATE.sidos.filter(function (x) { return x.short === s; })[0];
+    return a ? (a[STATE.lang] || a.short) : s;
+  }
+  function v4nCatLabel(c) { return t(V4N_CATKEY[c] || 'v4nCatFree'); }
+  function v4nRcatLabel(c) { return t(V4N_RCATKEY[c] || 'v4nCatOther'); }
+  function v4nFmtDate(s) {
+    if (!s) return '';
+    var d = new Date(s);
+    if (isNaN(d.getTime())) return String(s).slice(0, 10).replace(/-/g, '.');
+    function p(n) { return (n < 10 ? '0' : '') + n; }
+    return d.getFullYear() + '.' + p(d.getMonth() + 1) + '.' + p(d.getDate());
+  }
+  function v4nCut(s, n) { s = String(s || '').replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n) + '…' : s; }
+  function v4nNick() {
+    if (V4N.profile && V4N.profile.nickname) return V4N.profile.nickname;
+    var u = V4N.user; if (!u) return '';
+    var m = u.user_metadata || {};
+    return m.nickname || String(u.email || '').split('@')[0];
+  }
+  function v4nUid() { return V4N.user ? V4N.user.id : ''; }
+  function v4nIsAdmin() { return !!(V4N.profile && V4N.profile.role === 'admin'); }
+  function v4nIsMine(aid) { return !!(V4N.user && aid === V4N.user.id); }
+  function v4nValidEmail(s) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(s || '').trim()); }
+
+  /* ── 세션 저장소 (로그인 상태 유지: localStorage / 해제: sessionStorage) ── */
+  function v4nStoreSet(s) {
+    try {
+      if (V4N.keep) { LS.set('jd.v4n.sess.v1', s); sessionStorage.removeItem('jd.v4n.sess.v1'); }
+      else { sessionStorage.setItem('jd.v4n.sess.v1', JSON.stringify(s)); LS.del('jd.v4n.sess.v1'); }
+    } catch (e) {}
+  }
+  function v4nStoreClear() { try { LS.del('jd.v4n.sess.v1'); sessionStorage.removeItem('jd.v4n.sess.v1'); } catch (e) {} }
+  function v4nReadSess() {
+    var s = null;
+    try { s = LS.get('jd.v4n.sess.v1', null); } catch (e) {}
+    if (!s || !s.access_token) { try { var raw = sessionStorage.getItem('jd.v4n.sess.v1'); s = raw ? JSON.parse(raw) : null; } catch (e2) { s = null; } }
+    if (s && s.access_token) { V4N.sess = s; V4N.user = s.user || null; return s; }
+    return null;
+  }
+  function v4nSaveSess(d) {
+    if (!d || !d.access_token) return null;
+    var prev = V4N.sess || {};
+    var s = {
+      access_token: d.access_token, refresh_token: d.refresh_token || prev.refresh_token || '',
+      expires_at: Math.floor(Date.now() / 1000) + (Number(d.expires_in) || 3600),
+      user: d.user || prev.user || null
+    };
+    V4N.sess = s; V4N.user = s.user; v4nStoreSet(s);
+    return s;
+  }
+
+  function v4nRefreshProfile() {
+    if (!V4N.user) { V4N.profile = null; return Promise.resolve(); }
+    return v4nRest('GET', 'profiles?select=id,nickname,role&id=eq.' + encodeURIComponent(V4N.user.id)).then(function (r) {
+      var row = r && r.data && r.data[0];
+      if (row) V4N.profile = row;
+      else { var m = V4N.user.user_metadata || {}; V4N.profile = { id: V4N.user.id, nickname: m.nickname || String(V4N.user.email || '').split('@')[0], role: 'user' }; }
+    }).catch(function () {
+      if (!V4N.profile) { var m2 = V4N.user.user_metadata || {}; V4N.profile = { id: V4N.user.id, nickname: m2.nickname || String(V4N.user.email || '').split('@')[0], role: 'user' }; }
+    });
+  }
+
+  /* ── Supabase 경량 REST/fetch 클라이언트 ── */
+  function v4nFetch(path, opt) {
+    opt = opt || {};
+    if (!window.fetch) return Promise.reject({ offline: true });
+    var h = { 'apikey': V4N_KEY, 'Accept': 'application/json' };
+    if (opt.token) h['Authorization'] = 'Bearer ' + opt.token;
+    var body;
+    if (opt.body !== undefined && opt.body !== null) { h['Content-Type'] = 'application/json'; body = JSON.stringify(opt.body); }
+    if (opt.prefer) h['Prefer'] = opt.prefer;
+    return fetch(V4N_SB + path, { method: opt.method || 'GET', headers: h, body: body, cache: 'no-store' }).then(function (r) {
+      return r.text().then(function (txt) {
+        var data = null;
+        try { data = txt ? JSON.parse(txt) : null; } catch (e) { data = txt; }
+        return { status: r.status, ok: r.ok, data: data };
+      });
+    }).catch(function () { throw { offline: true }; });
+  }
+  function v4nRefreshToken() {
+    var s = V4N.sess;
+    if (!s) return Promise.resolve(null);
+    if (s.expires_at && Date.now() / 1000 < s.expires_at - 40) return Promise.resolve(s.access_token);
+    if (!s.refresh_token) return Promise.resolve(s.access_token);
+    return v4nFetch('/auth/v1/token?grant_type=refresh_token', { method: 'POST', body: { refresh_token: s.refresh_token } }).then(function (r) {
+      if (r.ok && r.data && r.data.access_token) { v4nSaveSess(r.data); return r.data.access_token; }
+      v4nLocalSignOut();
+      return null;
+    }).catch(function () { return s.access_token; });
+  }
+  function v4nRest(method, path, body, prefer) {
+    return v4nRefreshToken().then(function (tok) {
+      return v4nFetch('/rest/v1/' + path, { method: method, body: body, token: tok || null, prefer: prefer });
+    });
+  }
+  function v4nAuth(path, method, body) { return v4nFetch(path, { method: method || 'POST', body: body }); }
+
+  function v4nErrKey(res) {
+    var d = res && res.data, msg = '';
+    if (d) msg = typeof d === 'string' ? d : String(d.message || d.msg || d.error_description || d.error || '');
+    if (/rate_limited/i.test(msg)) return 'v4nCooldownGeneric';
+    if ((res && res.status === 409) || /duplicate key|23505/i.test(msg)) return 'v4nDupReport';
+    if (/row-level security|permission denied|login required|admin only/i.test(msg) || (res && (res.status === 401 || res.status === 403))) return 'v4nNoPerm';
+    return 'v4nErrSave';
+  }
+  function v4nErrToast(e) { toast(t(e && e.offline ? 'v4nOffline' : v4nErrKey(e))); }
+  function v4nAuthErrMsg(err) {
+    var m = String((err && (err.message || err.msg || err.error_description)) || err || '');
+    var c = String((err && (err.error_code || err.code)) || '');
+    var all = m + ' ' + c;
+    if (/invalid login credentials|invalid_credentials/i.test(all)) return t('v4nMsgBadCred');
+    if (/email not confirmed/i.test(all)) return t('v4nMsgNotConfirmed');
+    if (/already registered|user_already_exists|already been registered/i.test(all)) return t('v4nMsgExists');
+    if (/password should be|weak_password/i.test(all)) return t('v4nMsgPwLen');
+    if (/rate limit|too many|over_email|over_request/i.test(all)) return t('v4nMsgRate');
+    if (/unable to validate email|invalid email/i.test(all)) return t('v4nMsgEmailBad');
+    return t('v4nErrSave');
+  }
+
+  /* ── 쿨다운 · 허니팟 · 전송 중 잠금 (v4n: 댓글 10초 · 글/분실물/제보 30초) ── */
+  function v4nCdLeft(kind) {
+    var key = V4N_CDKEY[kind]; if (!key) return 0;
+    var t0 = Number(LS.get(key, 0)) || 0;
+    var left = t0 + V4N_CD[kind] - Date.now();
+    return left > 0 ? Math.ceil(left / 1000) : 0;
+  }
+  function v4nCdMark(kind) { if (V4N_CDKEY[kind]) LS.set(V4N_CDKEY[kind], Date.now()); }
+  function v4nCdBlock(kind, msgEl) {
+    var left = v4nCdLeft(kind);
+    if (left > 0) { var m = t('v4nCooldown', left); if (msgEl) { msgEl.textContent = m; msgEl.classList.add('is-err'); } toast(m); return true; }
+    return false;
+  }
+  function v4nHoneypot(form) { if (!form) return false; var hp = form.querySelector('.v4n-hp input'); return !!(hp && String(hp.value || '').trim()); }
+  function v4nLock(key, on) {
+    V4N.busy[key] = !!on;
+    var b = v4nEl('v4nWriteSave') || v4nEl('v4nRepSend') || v4nEl('v4nCSend');
+    if (b && on) b.disabled = true;
+    if (b && !on) b.disabled = false;
+  }
+
+  /* ── 로그인 바 ── */
+  function v4nRenderAuthBar() {
+    var tx = v4nEl('v4nAuthTx'), btns = v4nEl('v4nAuthBtns');
+    if (!tx || !btns) return;
+    if (V4N.user) {
+      tx.innerHTML = '<span>' + esc(t('v4nAuthLogged', v4nNick())) + '</span>' + (v4nIsAdmin() ? ' <span class="v4n-badge">' + esc(t('v4nAdminBadge')) + '</span>' : '');
+      btns.innerHTML = '<button type="button" class="btn ghost sm" data-v4n-act="nick">' + esc(t('v4nNickTitle')) + '</button>' +
+        '<button type="button" class="btn ghost sm" data-v4n-act="logout">' + esc(t('v4nLogout')) + '</button>';
+    } else {
+      tx.textContent = t('v4nAuthPrompt');
+      btns.innerHTML = '<button type="button" class="btn cta sm" data-v4n-act="login">' + esc(t('v4nLoginSignup')) + '</button>';
+    }
+    var ub = v4nEl('v4nUserBtn');
+    if (ub) {
+      ub.textContent = V4N.user ? '👤' : '👤';
+      ub.setAttribute('aria-pressed', V4N.user ? 'true' : 'false');
+      var lb = V4N.user ? t('v4nAuthLogged', v4nNick()) : t('v4nLogin');
+      ub.setAttribute('aria-label', lb); ub.title = lb;
+    }
+  }
+
+  /* ── 커뮤니티·분실물 목록 ── */
+  function v4nChip(group, val, on, label) {
+    return '<button type="button" class="v4n-chip" aria-pressed="' + (on ? 'true' : 'false') + '" data-v4n-chip="' + esc(group) + ':' + esc(val) + '">' + esc(label) + '</button>';
+  }
+  function v4nRenderChips() {
+    var e = v4nEl('v4nCommSido');
+    if (e) e.innerHTML = ['전체'].concat(V4N_SIDOS).map(function (s) { return v4nChip('cs', s, V4N.comm.sido === s, v4nSidoLabel(s)); }).join('');
+    e = v4nEl('v4nCommCat');
+    if (e) e.innerHTML = ['전체'].concat(V4N_CATS).map(function (c) { return v4nChip('cc', c, V4N.comm.cat === c, c === '전체' ? t('v4nAll') : v4nCatLabel(c)); }).join('');
+    e = v4nEl('v4nLostKind');
+    if (e) e.innerHTML = v4nChip('lk', '전체', V4N.lost.kind === '전체', t('v4nAll')) + v4nChip('lk', 'lost', V4N.lost.kind === 'lost', t('v4nLost')) + v4nChip('lk', 'found', V4N.lost.kind === 'found', t('v4nFound'));
+    e = v4nEl('v4nLostStatus');
+    if (e) e.innerHTML = v4nChip('ls', '전체', V4N.lost.status === '전체', t('v4nAll')) + v4nChip('ls', 'open', V4N.lost.status === 'open', t('v4nOpen')) + v4nChip('ls', 'resolved', V4N.lost.status === 'resolved', t('v4nResolved'));
+    e = v4nEl('v4nLostSido');
+    if (e) e.innerHTML = ['전체'].concat(V4N_SIDOS).map(function (s) { return v4nChip('lys', s, V4N.lost.sido === s, v4nSidoLabel(s)); }).join('');
+  }
+  function v4nFillSelects() {
+    var opts = '<option value="전체">' + esc(t('v4nAll')) + '</option>' + V4N_SIDOS.map(function (s) { return '<option value="' + esc(s) + '">' + esc(v4nSidoLabel(s)) + '</option>'; }).join('');
+    ['v4nWSido', 'v4nWLostSido'].forEach(function (id) {
+      var el = v4nEl(id); if (!el) return;
+      var v = el.value || '전체'; el.innerHTML = opts; el.value = v;
+    });
+    var ct = v4nEl('v4nWCat');
+    if (ct) { var v3 = ct.value || '자유'; ct.innerHTML = V4N_CATS.map(function (c) { return '<option value="' + esc(c) + '">' + esc(v4nCatLabel(c)) + '</option>'; }).join(''); ct.value = v3; }
+  }
+  function v4nLoadingHTML() { return '<p class="v4n-status" data-v4n-state="loading">' + esc(t('loading')) + '</p>'; }
+  function v4nErrHTML(kind, retryAct) {
+    return '<div class="v4n-err" data-v4n-state="error"><span>' + esc(t(kind)) + '</span><button type="button" class="btn ghost sm" data-v4n-act="' + esc(retryAct) + '">' + esc(t('retry')) + '</button></div>';
+  }
+  function v4nStateErr(e) { return e && e.offline ? 'v4nOffline' : 'v4nErrLoad'; }
+
+  function v4nLoadComm() {
+    V4N.comm.on = true; V4N.comm.loading = true; V4N.comm.err = ''; v4nRenderComm();
+    return v4nRest('GET', 'jk_posts?select=id,author_id,author_nick,sido,category,title,body,hidden,created_at,updated_at&order=created_at.desc&limit=200').then(function (r) {
+      V4N.comm.loading = false;
+      if (!r.ok || r.error) V4N.comm.err = v4nErrKey(r); else V4N.comm.list = (Array.isArray(r.data) ? r.data : []);
+      v4nRenderComm();
+    }).catch(function (e) { V4N.comm.loading = false; V4N.comm.err = v4nStateErr(e); v4nRenderComm(); });
+  }
+  function v4nLoadLost() {
+    V4N.lost.on = true; V4N.lost.loading = true; V4N.lost.err = ''; v4nRenderLost();
+    return v4nRest('GET', 'jk_lost_items?select=id,author_id,author_nick,kind,status,sido,place,item_name,event_date,description,contact_hint,hidden,created_at,updated_at&order=created_at.desc&limit=200').then(function (r) {
+      V4N.lost.loading = false;
+      if (!r.ok) V4N.lost.err = v4nErrKey(r); else V4N.lost.list = (Array.isArray(r.data) ? r.data : []);
+      v4nRenderLost();
+    }).catch(function (e) { V4N.lost.loading = false; V4N.lost.err = v4nStateErr(e); v4nRenderLost(); });
+  }
+  function v4nCommFiltered() {
+    var f = V4N.comm, q = String(f.q || '').trim().toLowerCase();
+    return (f.list || []).filter(function (p) {
+      if (f.sido !== '전체' && p.sido !== f.sido) return false;
+      if (f.cat !== '전체' && p.category !== f.cat) return false;
+      if (q && (String(p.title) + ' ' + String(p.body) + ' ' + String(p.author_nick)).toLowerCase().indexOf(q) < 0) return false;
+      return true;
+    });
+  }
+  function v4nRenderComm() {
+    var st = v4nEl('v4nCommStatus'), list = v4nEl('v4nCommList'); if (!list) return;
+    if (st) st.textContent = V4N.comm.loading && V4N.comm.list.length ? t('loading') : '';
+    if (V4N.comm.err) { list.setAttribute('data-v4n-state', 'error'); list.innerHTML = v4nErrHTML(V4N.comm.err, 'retrycomm'); return; }
+    if (V4N.comm.loading && !V4N.comm.list.length) { list.setAttribute('data-v4n-state', 'loading'); list.innerHTML = v4nLoadingHTML(); return; }
+    var arr = v4nCommFiltered();
+    if (!arr.length) {
+      list.setAttribute('data-v4n-state', 'empty');
+      list.innerHTML = '<p class="v4n-empty">' + esc(t(V4N.comm.list.length ? 'v4nEmptyCommFilter' : 'v4nEmptyComm')) + '</p>';
+      return;
+    }
+    list.setAttribute('data-v4n-state', 'ok');
+    list.innerHTML = arr.map(function (p) {
+      return '<button type="button" class="v4n-card" data-v4n-open="comm:' + esc(p.id) + '">' +
+        '<span class="v4n-card-hd"><span class="v4n-tag v4n-tag-cat">' + esc(v4nCatLabel(p.category)) + '</span>' +
+        '<span class="v4n-tag">' + esc(v4nSidoLabel(p.sido)) + '</span>' +
+        (p.hidden ? '<span class="v4n-tag v4n-tag-hid">' + esc(t('v4nHidden')) + '</span>' : '') + '</span>' +
+        '<span class="v4n-card-t">' + esc(p.title) + '</span>' +
+        '<span class="v4n-card-b">' + esc(v4nCut(p.body, 90)) + '</span>' +
+        '<span class="v4n-card-m">' + esc(p.author_nick) + ' · ' + esc(v4nFmtDate(p.created_at)) + '</span></button>';
+    }).join('');
+  }
+  function v4nLostFiltered() {
+    var f = V4N.lost;
+    return (f.list || []).filter(function (p) {
+      if (f.kind !== '전체' && p.kind !== f.kind) return false;
+      if (f.status !== '전체' && p.status !== f.status) return false;
+      if (f.sido !== '전체' && p.sido !== f.sido) return false;
+      return true;
+    });
+  }
+  function v4nKindLabel(k) { return t(k === 'found' ? 'v4nFound' : 'v4nLost'); }
+  function v4nLostState(p) { return p.status === 'resolved' ? t('v4nResolved') : (p.kind === 'lost' ? t('v4nOpen') : t('v4nOpen')); }
+  function v4nRenderLost() {
+    var st = v4nEl('v4nLostStatusTx'), list = v4nEl('v4nLostList'); if (!list) return;
+    if (st) st.textContent = V4N.lost.loading && V4N.lost.list.length ? t('loading') : '';
+    if (V4N.lost.err) { list.setAttribute('data-v4n-state', 'error'); list.innerHTML = v4nErrHTML(V4N.lost.err, 'retrylost'); return; }
+    if (V4N.lost.loading && !V4N.lost.list.length) { list.setAttribute('data-v4n-state', 'loading'); list.innerHTML = v4nLoadingHTML(); return; }
+    var arr = v4nLostFiltered();
+    if (!arr.length) { list.setAttribute('data-v4n-state', 'empty'); list.innerHTML = '<p class="v4n-empty">' + esc(t(V4N.lost.list.length ? 'v4nEmptyLostFilter' : 'v4nEmptyLost')) + '</p>'; return; }
+    list.setAttribute('data-v4n-state', 'ok');
+    list.innerHTML = arr.map(function (p) {
+      return '<button type="button" class="v4n-card" data-v4n-open="lost:' + esc(p.id) + '">' +
+        '<span class="v4n-card-hd"><span class="v4n-tag ' + (p.kind === 'lost' ? 'v4n-tag-lost' : 'v4n-tag-found') + '">' + esc(v4nKindLabel(p.kind)) + '</span>' +
+        '<span class="v4n-tag ' + (p.status === 'resolved' ? 'v4n-tag-done' : 'v4n-tag-open') + '">' + esc(v4nLostState(p)) + '</span>' +
+        '<span class="v4n-tag">' + esc(v4nSidoLabel(p.sido)) + '</span>' +
+        (p.hidden ? '<span class="v4n-tag v4n-tag-hid">' + esc(t('v4nHidden')) + '</span>' : '') + '</span>' +
+        '<span class="v4n-card-t">' + esc(p.item_name) + '</span>' +
+        '<span class="v4n-card-b">' + esc([p.place, p.event_date ? String(p.event_date).replace(/-/g, '.') : ''].filter(Boolean).join(' · ') || v4nCut(p.description, 80)) + '</span>' +
+        '<span class="v4n-card-m">' + esc(p.author_nick) + ' · ' + esc(v4nFmtDate(p.created_at)) + '</span></button>';
+    }).join('');
+  }
+  function v4nSwitchTab(tab) {
+    V4N.tab = tab === 'lost' ? 'lost' : 'comm';
+    var onC = V4N.tab === 'comm';
+    [['v4nTabComm', onC], ['v4nTabLost', !onC]].forEach(function (x) {
+      var b = v4nEl(x[0]); if (!b) return;
+      b.classList.toggle('is-active', x[1]); b.setAttribute('aria-selected', x[1] ? 'true' : 'false'); b.tabIndex = x[1] ? 0 : -1;
+    });
+    var pc = v4nEl('v4nPaneComm'), pl = v4nEl('v4nPaneLost');
+    if (pc) pc.hidden = !onC;
+    if (pl) pl.hidden = onC;
+    if (onC && !V4N.comm.on) v4nLoadComm();
+    if (!onC && !V4N.lost.on) v4nLoadLost();
+  }
+  function v4nScrollSec() {
+    var sec = v4nEl('v4nCommSec'); if (!sec) return;
+    try { sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { try { sec.scrollIntoView(); } catch (e2) {} }
+  }
+  function v4nGoSection(tab, sido) {
+    if (STATE.regionId) backToHub();
+    v4nSwitchTab(tab || 'comm');
+    if (sido) {
+      if (tab === 'lost') V4N.lost.sido = sido; else V4N.comm.sido = sido;
+      v4nRenderChips(); v4nRenderComm(); v4nRenderLost();
+    }
+    closeAllV4nModalsExcept(null);
+    v4nScrollSec(); setTimeout(v4nScrollSec, 180);
+  }
+  function closeAllV4nModalsExcept(keep) {
+    V4N_MODALS.forEach(function (id) { if (id !== keep) { var m = v4nEl(id); if (m && !m.hidden) hideModal(id); } });
+  }
+
+  /* ── 로그인·회원가입·비밀번호 재설정 모달 ── */
+  function v4nAuthMsg(text, isErr) {
+    var e = v4nEl('v4nAuthMsg'); if (!e) return;
+    e.textContent = text || ''; e.classList.toggle('is-err', !!isErr);
+  }
+  function v4nSetAuthMode(mode) {
+    V4N.authMode = mode;
+    var lf = v4nEl('v4nLoginForm'), sf = v4nEl('v4nSignupForm'), pf = v4nEl('v4nProfileForm'), rf = v4nEl('v4nRecForm'), mw = v4nEl('v4nAuthModes');
+    if (lf) lf.hidden = mode !== 'login';
+    if (sf) sf.hidden = mode !== 'signup';
+    if (pf) pf.hidden = mode !== 'profile';
+    if (rf) rf.hidden = mode !== 'recovery';
+    if (mw) mw.hidden = mode === 'profile' || mode === 'recovery';
+    var ml = v4nEl('v4nModeLogin'), ms = v4nEl('v4nModeSignup');
+    if (ml) { ml.classList.toggle('is-active', mode === 'login'); ml.setAttribute('aria-selected', mode === 'login' ? 'true' : 'false'); }
+    if (ms) { ms.classList.toggle('is-active', mode === 'signup'); ms.setAttribute('aria-selected', mode === 'signup' ? 'true' : 'false'); }
+    var ti = v4nEl('v4nAuthTitle');
+    if (ti) ti.textContent = mode === 'signup' ? t('v4nAuthTitle') : (mode === 'profile' ? t('v4nNickTitle') : (mode === 'recovery' ? t('v4nRecTitle') : t('v4nAuthTitle')));
+    v4nAuthMsg('');
+    if (mode === 'profile') { var pn = v4nEl('v4nProfNick'); if (pn) pn.value = v4nNick(); }
+  }
+  function v4nOpenAuth(mode, after) {
+    if (after) V4N.report.after = after;
+    showModal('v4nAuthModal');
+    v4nSetAuthMode(mode || 'login');
+    var f = mode === 'signup' ? v4nEl('v4nSignEmail') : (mode === 'profile' ? v4nEl('v4nProfNick') : (mode === 'recovery' ? v4nEl('v4nRecPw') : v4nEl('v4nLoginEmail')));
+    if (f) { try { f.focus({ preventScroll: true }); } catch (e) {} }
+  }
+  function v4nSetBtn(id, on, txtBusy, txtIdle) { var b = v4nEl(id); if (!b) return; b.disabled = !!on; b.textContent = on ? txtBusy : txtIdle; }
+  function v4nAfterAuth() {
+    return v4nRefreshProfile().then(function () {
+      v4nRenderAuthBar(); v4nRerenderLists();
+      if (v4nEl('v4nAdminBody')) v4nRenderAdmin(true);
+      if (V4N.report.after === 'report' && V4N.report.pid && V4N.user) { V4N.report.after = ''; v4nOpenReport(V4N.report.pid); }
+      else if (V4N.report.after === 'my' && V4N.user) { V4N.report.after = ''; v4nOpenMy(); }
+      if (V4N.pendingSave && V4N.user) { var k = V4N.pendingSave; V4N.pendingSave = null; v4nSaveFrom(k); }
+      if (V4N.saved.on && !(v4nEl('v4nSavedModal') || {}).hidden) v4nLoadSaved();
+      if (V4N.my.on && !(v4nEl('v4nMyReportsModal') || {}).hidden) v4nLoadMy();
+    });
+  }
+  function v4nDoLogin() {
+    if (V4N.busy.auth) return;
+    var email = String((v4nEl('v4nLoginEmail') || {}).value || '').trim();
+    var pw = String((v4nEl('v4nLoginPw') || {}).value || '');
+    if (!email) return v4nAuthMsg(t('v4nMsgEmailNeed'), true);
+    if (!v4nValidEmail(email)) return v4nAuthMsg(t('v4nMsgEmailBad'), true);
+    if (!pw) return v4nAuthMsg(t('v4nMsgPwNeed'), true);
+    V4N.busy.auth = true; v4nSetBtn('v4nLoginSubmit', true, t('loading'), t('v4nLogin'));
+    v4nAuth('/auth/v1/token?grant_type=password', 'POST', { email: email, password: pw }).then(function (r) {
+      V4N.busy.auth = false; v4nSetBtn('v4nLoginSubmit', false, t('loading'), t('v4nLogin'));
+      if (!r.ok || r.error) return v4nAuthMsg(v4nAuthErrMsg(r.data), true);
+      v4nSaveSess(r.data);
+      var u = r.data && r.data.user; var nm = (u && u.user_metadata && u.user_metadata.nickname) || email.split('@')[0];
+      hideModal('v4nAuthModal');
+      toast(t('v4nMsgLoginOk', nm));
+      v4nAfterAuth();
+    }).catch(function (e) {
+      V4N.busy.auth = false; v4nSetBtn('v4nLoginSubmit', false, t('loading'), t('v4nLogin'));
+      v4nAuthMsg(e && e.offline ? t('v4nOffline') : t('v4nMsgRate'), true);
+    });
+  }
+  function v4nDoSignup() {
+    if (V4N.busy.auth) return;
+    var email = String((v4nEl('v4nSignEmail') || {}).value || '').trim();
+    var nick = String((v4nEl('v4nSignNick') || {}).value || '').trim();
+    var pw = String((v4nEl('v4nSignPw') || {}).value || ''), pw2 = String((v4nEl('v4nSignPw2') || {}).value || '');
+    if (!email) return v4nAuthMsg(t('v4nMsgEmailNeed'), true);
+    if (!v4nValidEmail(email)) return v4nAuthMsg(t('v4nMsgEmailBad'), true);
+    if (nick.length < 1 || nick.length > 20) return v4nAuthMsg(t('v4nMsgNickLen'), true);
+    if (pw.length < 8) return v4nAuthMsg(t('v4nMsgPwLen'), true);
+    if (pw !== pw2) return v4nAuthMsg(t('v4nMsgPwDiff'), true);
+    V4N.busy.auth = true; v4nSetBtn('v4nSignupSubmit', true, t('loading'), t('v4nSignup'));
+    var redirect = location.origin + location.pathname;
+    v4nAuth('/auth/v1/signup', 'POST', { email: email, password: pw, data: { nickname: nick }, gotrue_meta_security: {}, redirect_to: redirect }).then(function (r) {
+      V4N.busy.auth = false; v4nSetBtn('v4nSignupSubmit', false, t('loading'), t('v4nSignup'));
+      if (!r.ok || r.error) return v4nAuthMsg(v4nAuthErrMsg(r.data), true);
+      var d = r.data || {};
+      var u = (d.user || (Array.isArray(d) ? d[0] : null));
+      if (u && u.identities && u.identities.length === 0) return v4nAuthMsg(t('v4nMsgExists'), true);
+      if (d.access_token) {
+        v4nSaveSess(d); hideModal('v4nAuthModal'); toast(t('v4nMsgLoginOk', nick)); v4nAfterAuth(); return;
+      }
+      v4nAuthMsg(t('v4nMsgSignMail'));
+    }).catch(function (e) {
+      V4N.busy.auth = false; v4nSetBtn('v4nSignupSubmit', false, t('loading'), t('v4nSignup'));
+      v4nAuthMsg(e && e.offline ? t('v4nOffline') : t('v4nMsgRate'), true);
+    });
+  }
+  function v4nDoForgot() {
+    var email = String((v4nEl('v4nLoginEmail') || {}).value || '').trim();
+    if (!email) return v4nAuthMsg(t('v4nMsgEmailNeed'), true);
+    if (!v4nValidEmail(email)) return v4nAuthMsg(t('v4nMsgEmailBad'), true);
+    var redirect = location.origin + location.pathname;
+    v4nAuth('/auth/v1/recover', 'POST', { email: email, gotrue_meta_security: {}, redirect_to: redirect }).then(function (r) {
+      if (!r.ok || r.error) return v4nAuthMsg(v4nAuthErrMsg(r.data), true);
+      v4nAuthMsg(t('v4nMsgResetMail'));
+    }).catch(function (e) { v4nAuthMsg(e && e.offline ? t('v4nOffline') : t('v4nMsgRate'), true); });
+  }
+  function v4nDoNick() {
+    if (!V4N.user) return;
+    var n = String((v4nEl('v4nProfNick') || {}).value || '').trim();
+    if (n.length < 1 || n.length > 20) return v4nAuthMsg(t('v4nMsgNickLen'), true);
+    v4nRest('PATCH', 'profiles?id=eq.' + encodeURIComponent(v4nUid()) + '&select=id,nickname,role', { nickname: n }, 'return=representation').then(function (r) {
+      if (!r.ok) return v4nAuthMsg(t(v4nErrKey(r)), true);
+      if (V4N.profile && r.data && r.data[0]) V4N.profile.nickname = r.data[0].nickname;
+      hideModal('v4nAuthModal'); v4nRenderAuthBar(); v4nRerenderLists(); toast(t('v4nMsgNickOk', n));
+    }).catch(function (e) { v4nAuthMsg(e && e.offline ? t('v4nOffline') : t('v4nErrSave'), true); });
+  }
+  function v4nLocalSignOut() {
+    V4N.sess = null; V4N.user = null; V4N.profile = null; V4N.detail = null; V4N.comments = [];
+    V4N.my = { on: false, loading: false, err: '', list: [] };
+    V4N.adm = { on: false, loading: false, err: '', list: [], filter: 'pending', loaded: 0, del: '' };
+    V4N.saved = { on: false, loading: false, err: '', list: [], editing: '', deleting: '' };
+    v4nStoreClear();
+  }
+  function v4nDoLogout() {
+    var tok = V4N.sess && V4N.sess.access_token;
+    var finish = function () {
+      v4nLocalSignOut(); closeAllV4nModalsExcept(null);
+      v4nRenderAuthBar(); v4nRerenderLists(); v4nRenderAdmin(true); toast(t('v4nMsgLogoutOk'));
+    };
+    if (tok) v4nAuth('/auth/v1/logout', 'POST', {}).then(finish).catch(finish);
+    else finish();
+  }
+  function v4nDoRecovery() {
+    if (V4N.busy.rec) return;
+    var pw = String((v4nEl('v4nRecPw') || {}).value || ''), pw2 = String((v4nEl('v4nRecPw2') || {}).value || '');
+    var msg = v4nEl('v4nAuthMsg');
+    if (pw.length < 8) { if (msg) { msg.textContent = t('v4nMsgPwLen'); msg.classList.add('is-err'); } return; }
+    if (pw !== pw2) { if (msg) { msg.textContent = t('v4nMsgPwDiff'); msg.classList.add('is-err'); } return; }
+    V4N.busy.rec = true; v4nSetBtn('v4nRecSubmit', true, t('v4nPwChanging'), t('v4nPwChange'));
+    v4nRefreshToken().then(function (tok) {
+      if (!tok) throw { offline: false };
+      return v4nFetch('/auth/v1/user', { method: 'PUT', body: { password: pw }, token: tok });
+    }).then(function (r) {
+      V4N.busy.rec = false; v4nSetBtn('v4nRecSubmit', false, t('v4nPwChanging'), t('v4nPwChange'));
+      if (!r || !r.ok) { if (msg) { msg.textContent = r ? v4nAuthErrMsg(r.data) : t('v4nErrSave'); msg.classList.add('is-err'); } return; }
+      hideModal('v4nAuthModal'); toast(t('v4nMsgPwOk')); v4nAfterAuth();
+    }).catch(function (e) {
+      V4N.busy.rec = false; v4nSetBtn('v4nRecSubmit', false, t('v4nPwChanging'), t('v4nPwChange'));
+      if (msg) { msg.textContent = e && e.offline ? t('v4nOffline') : t('v4nErrSave'); msg.classList.add('is-err'); }
+    });
+  }
+  function v4nRecoveryFromUrl() {
+    var h = String(location.hash || '');
+    if (!/type=recovery/.test(h) || !/access_token=/.test(h)) return false;
+    var p = {};
+    h.replace(/^#/, '').split('&').forEach(function (kv) { var i = kv.indexOf('='); if (i > 0) p[decodeURIComponent(kv.slice(0, i))] = decodeURIComponent(kv.slice(i + 1)); });
+    if (!p.access_token) return false;
+    V4N.keep = false;
+    var s = v4nSaveSess({ access_token: p.access_token, refresh_token: p.refresh_token || '', expires_in: Number(p.expires_in) || 3600, user: null });
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    v4nFetch('/auth/v1/user', { method: 'GET', token: (V4N.sess || {}).access_token }).then(function (r) {
+      if (r.ok && r.data && r.data.id) { if (V4N.sess) { V4N.sess.user = r.data; V4N.user = r.data; v4nStoreSet(V4N.sess); } v4nRefreshProfile().then(v4nRenderAuthBar); }
+    }).catch(function () {});
+    v4nOpenAuth('recovery');
+    return true;
+  }
+
+  /* ── 글쓰기·수정 모달 ── */
+  function v4nWriteMsg(txt, isErr) { var e = v4nEl('v4nWriteMsg'); if (!e) return; e.textContent = txt || ''; e.classList.toggle('is-err', !!isErr); }
+  function v4nSetWriteKind(k) {
+    var hid = v4nEl('v4nWKindVal'); if (hid) hid.value = k;
+    $$('#v4nWKind [data-v4n-kind]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-v4n-kind') === k ? 'true' : 'false'); });
+  }
+  function v4nOpenWrite(type, edit) {
+    if (!V4N.user) { toast(t('v4nNeedLogin')); v4nOpenAuth('login'); return; }
+    var tp = type === 'lost' ? 'lost' : 'comm';
+    V4N.write = { type: tp, edit: edit || null };
+    v4nFillSelects();
+    var ti = v4nEl('v4nWriteTitle');
+    if (ti) ti.textContent = edit ? t(tp === 'lost' ? 'v4nEditLost' : 'v4nEditComm') : t(tp === 'lost' ? 'v4nWriteLost' : 'v4nWriteComm');
+    var wc = v4nEl('v4nWComm'), wl = v4nEl('v4nWLost');
+    if (wc) wc.hidden = tp !== 'comm';
+    if (wl) wl.hidden = tp !== 'lost';
+    var sav = v4nEl('v4nWriteSave'); if (sav) sav.textContent = edit ? t('v4nSaveEdit') : t('v4nSaveBtn');
+    var nk = v4nEl('v4nWriteNick'); if (nk) nk.textContent = t('v4nWriteNick', v4nNick());
+    v4nWriteMsg('');
+    var hp = v4nEl('v4nWWebsite'); if (hp) hp.value = '';
+    if (tp === 'comm') {
+      var ws = v4nEl('v4nWSido'); if (ws) ws.value = edit ? edit.sido : (V4N.comm.sido !== '전체' ? V4N.comm.sido : '전체');
+      var wcat = v4nEl('v4nWCat'); if (wcat) wcat.value = edit ? edit.category : (V4N.comm.cat !== '전체' ? V4N.comm.cat : '자유');
+      if (v4nEl('v4nWTitle')) v4nEl('v4nWTitle').value = edit ? edit.title : '';
+      if (v4nEl('v4nWBody')) v4nEl('v4nWBody').value = edit ? edit.body : '';
+    } else {
+      v4nSetWriteKind(edit ? edit.kind : (V4N.lost.kind !== '전체' ? V4N.lost.kind : 'lost'));
+      var wl2 = v4nEl('v4nWLostSido'); if (wl2) wl2.value = edit ? edit.sido : (V4N.lost.sido !== '전체' ? V4N.lost.sido : '전체');
+      if (v4nEl('v4nWPlace')) v4nEl('v4nWPlace').value = edit ? edit.place : '';
+      if (v4nEl('v4nWItem')) v4nEl('v4nWItem').value = edit ? edit.item_name : '';
+      if (v4nEl('v4nWDate')) v4nEl('v4nWDate').value = edit && edit.event_date ? String(edit.event_date).slice(0, 10) : '';
+      if (v4nEl('v4nWDesc')) v4nEl('v4nWDesc').value = edit ? edit.description : '';
+      if (v4nEl('v4nWContact')) v4nEl('v4nWContact').value = edit && edit.contact_hint ? edit.contact_hint : '';
+    }
+    showModal('v4nWriteModal');
+  }
+  function v4nSaveWrite() {
+    if (!V4N.user || !V4N.write || V4N.busy.write) return;
+    var form = v4nEl('v4nWriteForm');
+    if (v4nHoneypot(form)) return;
+    var w = V4N.write, btn = v4nEl('v4nWriteSave');
+    var lock = function (on) { V4N.busy.write = on; if (btn) { btn.disabled = on; btn.textContent = on ? t('v4nSaving') : (w.edit ? t('v4nSaveEdit') : t('v4nSaveBtn')); } };
+    if (w.type === 'comm') {
+      var sido = (v4nEl('v4nWSido') || {}).value || '전체', cat = (v4nEl('v4nWCat') || {}).value || '자유';
+      var title = String((v4nEl('v4nWTitle') || {}).value || '').trim(), body = String((v4nEl('v4nWBody') || {}).value || '').trim();
+      if (title.length < 1 || title.length > 120) return v4nWriteMsg(t('v4nErrTitle'), true);
+      if (body.length < 1 || body.length > 5000) return v4nWriteMsg(t('v4nErrBody'), true);
+      if (!w.edit && v4nCdBlock('post', v4nEl('v4nWriteMsg'))) return;
+      lock(true);
+      var q = w.edit
+        ? v4nRest('PATCH', 'jk_posts?id=eq.' + encodeURIComponent(w.edit.id) + '&select=id', { sido: sido, category: cat, title: title, body: body }, 'return=representation')
+        : v4nRest('POST', 'jk_posts?select=id', { sido: sido, category: cat, title: title, body: body }, 'return=representation');
+      q.then(function (r) {
+        lock(false);
+        if (!r.ok) return v4nWriteMsg(t(v4nErrKey(r)), true);
+        if (!w.edit) v4nCdMark('post');
+        var id = r.data && r.data[0] && r.data[0].id;
+        hideModal('v4nWriteModal');
+        toast(t(w.edit ? 'v4nEdited' : 'v4nPosted'));
+        var wasEdit = !!w.edit; V4N.write = null;
+        v4nLoadComm();
+        if (id && !wasEdit) setTimeout(function () { v4nOpenDetail('comm', id); }, 500);
+      }).catch(function (e) { lock(false); v4nWriteMsg(t(e && e.offline ? 'v4nOffline' : 'v4nErrSave'), true); });
+    } else {
+      var kind = String((v4nEl('v4nWKindVal') || {}).value || 'lost'); if (kind !== 'lost' && kind !== 'found') kind = 'lost';
+      var lsido = (v4nEl('v4nWLostSido') || {}).value || '전체';
+      var place = String((v4nEl('v4nWPlace') || {}).value || '').trim(), item = String((v4nEl('v4nWItem') || {}).value || '').trim();
+      var day = String((v4nEl('v4nWDate') || {}).value || '').trim();
+      var desc = String((v4nEl('v4nWDesc') || {}).value || '').trim(), hint = String((v4nEl('v4nWContact') || {}).value || '').trim();
+      if (!place) return v4nWriteMsg(t('v4nErrPlace'), true);
+      if (!item) return v4nWriteMsg(t('v4nErrItem'), true);
+      if (!desc) return v4nWriteMsg(t('v4nErrDesc'), true);
+      if (!w.edit && v4nCdBlock('post', v4nEl('v4nWriteMsg'))) return;
+      lock(true);
+      var row = { kind: kind, sido: lsido, place: place, item_name: item, event_date: day || null, description: desc, contact_hint: hint || null };
+      var q2;
+      if (w.edit) q2 = v4nRest('PATCH', 'jk_lost_items?id=eq.' + encodeURIComponent(w.edit.id) + '&select=id', row, 'return=representation');
+      else { row.status = 'open'; q2 = v4nRest('POST', 'jk_lost_items?select=id', row, 'return=representation'); }
+      q2.then(function (r) {
+        lock(false);
+        if (!r.ok) return v4nWriteMsg(t(v4nErrKey(r)), true);
+        if (!w.edit) v4nCdMark('post');
+        var id2 = r.data && r.data[0] && r.data[0].id;
+        hideModal('v4nWriteModal');
+        toast(t(w.edit ? 'v4nEdited' : 'v4nPosted'));
+        var wasEdit2 = !!w.edit; V4N.write = null;
+        v4nLoadLost();
+        if (id2 && !wasEdit2) setTimeout(function () { v4nOpenDetail('lost', id2); }, 500);
+      }).catch(function (e) { lock(false); v4nWriteMsg(t(e && e.offline ? 'v4nOffline' : 'v4nErrSave'), true); });
+    }
+  }
+
+  /* ── 글 상세 · 댓글 ── */
+  function v4nFindPost(type, id) {
+    var arr = type === 'lost' ? V4N.lost.list : V4N.comm.list;
+    for (var i = 0; i < arr.length; i++) if (arr[i].id === id) return arr[i];
+    return null;
+  }
+  function v4nOpenDetail(type, id) {
+    var p = v4nFindPost(type, id);
+    if (!p) { toast(t('v4nNotFound')); return; }
+    V4N.detail = { type: type === 'lost' ? 'lost' : 'comm', id: id }; V4N.comments = []; V4N.cState = type === 'lost' ? 'ok' : 'loading'; V4N.delConfirm = '';
+    var ti = v4nEl('v4nDetailTitle'); if (ti) ti.textContent = t(type === 'lost' ? 'v4nDetailLost' : 'v4nDetailComm');
+    v4nRenderDetail(); showModal('v4nDetailModal');
+    if (type !== 'lost') v4nLoadComments(id);
+  }
+  function v4nRenderDetail() {
+    var box = v4nEl('v4nDetailBody'); if (!box || !V4N.detail) return;
+    var p = v4nFindPost(V4N.detail.type, V4N.detail.id);
+    if (!p) { box.innerHTML = '<p class="v4n-cnote">' + esc(t('v4nNotFound')) + '</p>'; return; }
+    var mine = v4nIsMine(p.author_id), admin = v4nIsAdmin(), h = '', tp = V4N.detail.type;
+    if (tp === 'comm') {
+      h += '<div class="v4n-mrow"><span class="v4n-tag v4n-tag-cat">' + esc(v4nCatLabel(p.category)) + '</span><span class="v4n-tag">' + esc(v4nSidoLabel(p.sido)) + '</span>' +
+        (p.hidden ? '<span class="v4n-tag v4n-tag-hid">' + esc(t('v4nHidden')) + '</span>' : '') + '</div>';
+      h += '<h3 class="v4n-dtitle">' + esc(p.title) + '</h3>';
+      h += '<p class="v4n-dmeta">' + esc(p.author_nick) + ' · ' + esc(v4nFmtDate(p.created_at)) + (p.updated_at && p.updated_at !== p.created_at ? ' · ' + esc(t('v4nEditedTag')) : '') + '</p>';
+      h += '<div class="v4n-dbody">' + esc(p.body) + '</div>';
+    } else {
+      h += '<div class="v4n-mrow"><span class="v4n-tag ' + (p.kind === 'lost' ? 'v4n-tag-lost' : 'v4n-tag-found') + '">' + esc(v4nKindLabel(p.kind)) + '</span>' +
+        '<span class="v4n-tag ' + (p.status === 'resolved' ? 'v4n-tag-done' : 'v4n-tag-open') + '">' + esc(v4nLostState(p)) + '</span>' +
+        '<span class="v4n-tag">' + esc(v4nSidoLabel(p.sido)) + '</span>' +
+        (p.hidden ? '<span class="v4n-tag v4n-tag-hid">' + esc(t('v4nHidden')) + '</span>' : '') + '</div>';
+      h += '<h3 class="v4n-dtitle">' + esc(p.item_name) + '</h3>';
+      h += '<p class="v4n-dmeta">' + esc(p.author_nick) + ' · ' + esc(v4nFmtDate(p.created_at)) + '</p>';
+      h += '<div class="v4n-kv"><div><b>' + esc(t('v4nPlace')) + '</b><span>' + esc(p.place) + '</span></div>' +
+        (p.event_date ? '<div><b>' + esc(t('v4nLostDateL')) + '</b><span>' + esc(String(p.event_date).replace(/-/g, '.')) + '</span></div>' : '') +
+        (p.contact_hint ? '<div><b>' + esc(t('v4nLostContactL')) + '</b><span>' + esc(p.contact_hint) + '</span></div>' : '') + '</div>';
+      h += '<div class="v4n-dbody">' + esc(p.description) + '</div>';
+    }
+    var delOn = V4N.delConfirm === 'post:' + p.id;
+    var acts = [];
+    if (tp === 'lost' && mine) acts.push('<button type="button" class="btn cta sm" data-v4n-dact="' + (p.status === 'open' ? 'resolve' : 'reopen') + '" data-id="' + esc(p.id) + '">' + esc(t(p.status === 'open' ? 'v4nResolve' : 'v4nReopen')) + '</button>');
+    if (mine) acts.push('<button type="button" class="btn ghost sm" data-v4n-dact="edit" data-id="' + esc(p.id) + '">' + esc(t('v4nEdit')) + '</button>');
+    if (mine || admin) {
+      if (delOn) acts.push('<button type="button" class="btn ghost sm v4n-danger" data-v4n-dact="delok" data-id="' + esc(p.id) + '">' + esc(t('v4nDeleteConfirm')) + '</button><button type="button" class="btn ghost sm" data-v4n-dact="delcancel">' + esc(t('v4nCancel')) + '</button>');
+      else acts.push('<button type="button" class="btn ghost sm v4n-danger" data-v4n-dact="del" data-id="' + esc(p.id) + '">' + esc(t('v4nDelete')) + '</button>');
+    }
+    if (admin) acts.push('<button type="button" class="btn ghost sm" data-v4n-dact="' + (p.hidden ? 'restore' : 'hide') + '" data-id="' + esc(p.id) + '">' + esc(t(p.hidden ? 'v4nRestore' : 'v4nHide')) + '</button>');
+    if (acts.length) h += '<div class="v4n-dact">' + acts.join('') + '</div>';
+    if (delOn) h += '<p class="v4n-cnote is-err">' + esc(t('v4nConfirmDel')) + '</p>';
+    if (tp === 'comm') {
+      h += '<div class="v4n-cbox"><h4>' + esc(t('v4nComments')) + '</h4><div id="v4nCList">' + v4nCommentsHTML() + '</div>';
+      h += '<div id="v4nCForm">' + v4nCommentFormHTML(p.id) + '</div></div>';
+    }
+    box.innerHTML = h;
+  }
+  function v4nCommentsHTML() {
+    if (V4N.cState === 'loading') return v4nLoadingHTML();
+    if (V4N.cState === 'error') return v4nErrHTML(V4N.cState === 'error' && V4N.commErr ? V4N.commErr : 'v4nErrLoad', 'creload');
+    if (!V4N.comments.length) return '<p class="v4n-cnote">' + esc(t('v4nCommentsNone')) + '</p>';
+    var admin = v4nIsAdmin();
+    return '<div class="v4n-clist">' + V4N.comments.map(function (c) {
+      var mine = v4nIsMine(c.author_id);
+      var delOn = V4N.delConfirm === 'cm:' + c.id;
+      var btns = (mine || admin) ? (delOn
+        ? '<button type="button" class="v4n-linkbtn is-del" data-v4n-dact="cdelok" data-id="' + esc(c.id) + '" data-pid="' + esc(c.post_id) + '">' + esc(t('v4nDeleteConfirm')) + '</button><button type="button" class="v4n-linkbtn" data-v4n-dact="cdelcancel">' + esc(t('v4nCancel')) + '</button>'
+        : '<button type="button" class="v4n-linkbtn" data-v4n-dact="cdel" data-id="' + esc(c.id) + '" data-pid="' + esc(c.post_id) + '">' + esc(t('v4nDelete')) + '</button>') : '';
+      return '<div class="v4n-c" data-v4n-cid="' + esc(c.id) + '"><div class="v4n-c-h"><b>' + esc(c.author_nick) + '</b><span>' + esc(v4nFmtDate(c.created_at)) + '</span>' +
+        (c.hidden ? '<span class="v4n-tag v4n-tag-hid">' + esc(t('v4nHidden')) + '</span>' : '') + btns +
+        '</div><div class="v4n-c-b">' + esc(c.body) + '</div></div>';
+    }).join('') + '</div>';
+  }
+  function v4nCommentFormHTML(pid) {
+    if (!V4N.user) return '<p class="v4n-cnote">' + esc(t('v4nCommentLogin')) + '</p><button type="button" class="btn ghost sm" data-v4n-act="login">' + esc(t('v4nLoginSignup')) + '</button>';
+    return '<div class="v4n-cform"><div class="hp-field v4n-hp" aria-hidden="true"><label><span>Website</span><input id="v4nCHp" name="hp_site3" type="text" tabindex="-1" autocomplete="off"></label></div>' +
+      '<textarea class="v4n-inp" id="v4nCInput" rows="2" maxlength="2000" placeholder="' + esc(t('v4nCommentPh')) + '" aria-label="' + esc(t('v4nCommentAria')) + '"></textarea>' +
+      '<button type="button" class="btn cta sm" id="v4nCSend" data-v4n-dact="cadd" data-id="' + esc(pid) + '">' + esc(t('v4nCommentAdd')) + '</button></div>';
+  }
+  function v4nLoadComments(pid) {
+    V4N.cState = 'loading'; V4N.commErr = '';
+    var box = v4nEl('v4nCList'); if (box) box.innerHTML = v4nCommentsHTML();
+    return v4nRest('GET', 'jk_comments?select=id,post_id,author_id,author_nick,body,hidden,created_at&post_id=eq.' + encodeURIComponent(pid) + '&order=created_at.asc&limit=500').then(function (r) {
+      if (!r.ok) { V4N.cState = 'error'; V4N.commErr = v4nErrKey(r); } else { V4N.comments = Array.isArray(r.data) ? r.data : []; V4N.cState = 'ok'; }
+      var b = v4nEl('v4nCList'); if (b) b.innerHTML = v4nCommentsHTML();
+    }).catch(function (e) { V4N.cState = 'error'; V4N.commErr = v4nStateErr(e); var b2 = v4nEl('v4nCList'); if (b2) b2.innerHTML = v4nCommentsHTML(); });
+  }
+  function v4nAddComment(pid) {
+    if (!V4N.user) { v4nOpenAuth('login'); return; }
+    if (V4N.busy.comment) { toast(t('v4nSending')); return; }
+    var form = v4nEl('v4nCForm');
+    if (v4nHoneypot(form)) return;
+    var inp = v4nEl('v4nCInput'), body = String(inp ? inp.value : '').trim();
+    if (!body) { toast(t('v4nCommentNeed')); try { if (inp) inp.focus(); } catch (e) {} return; }
+    if (v4nCdBlock('comment', null)) return;
+    V4N.busy.comment = true;
+    var btn = v4nEl('v4nCSend'); if (btn) btn.disabled = true;
+    v4nRest('POST', 'jk_comments?select=id,post_id,author_id,author_nick,body,hidden,created_at', { post_id: pid, body: body }, 'return=representation').then(function (r) {
+      V4N.busy.comment = false; if (btn) btn.disabled = false;
+      if (!r.ok) { toast(t(v4nErrKey(r))); return; }
+      V4N.cdMarkDone = true; v4nCdMark('comment');
+      if (r.data && r.data[0]) V4N.comments.push(r.data[0]);
+      V4N.cState = 'ok';
+      if (inp) inp.value = '';
+      var b = v4nEl('v4nCList'); if (b) b.innerHTML = v4nCommentsHTML();
+      toast(t('v4nCommentOk'));
+    }).catch(function (e) { V4N.busy.comment = false; if (btn) btn.disabled = false; v4nErrToast(e); });
+  }
+  function v4nDelComment(cid) {
+    if (V4N.busy.comment) return;
+    V4N.busy.comment = true;
+    v4nRest('DELETE', 'jk_comments?id=eq.' + encodeURIComponent(cid), null, 'return=representation').then(function (r) {
+      V4N.busy.comment = false;
+      if (!r.ok) { toast(t(v4nErrKey(r))); return; }
+      V4N.comments = V4N.comments.filter(function (x) { return x.id !== cid; });
+      V4N.delConfirm = '';
+      var b = v4nEl('v4nCList'); if (b) b.innerHTML = v4nCommentsHTML();
+      toast(t('v4nCommentDel'));
+    }).catch(function (e) { V4N.busy.comment = false; v4nErrToast(e); });
+  }
+  function v4nDetailAct(kind, id) {
+    if (!V4N.detail) return;
+    var p = v4nFindPost(V4N.detail.type, id); if (!p) return;
+    var tp = V4N.detail.type, tb = tp === 'lost' ? 'jk_lost_items' : 'jk_posts';
+    if (kind === 'edit') { hideModal('v4nDetailModal'); setTimeout(function () { v4nOpenWrite(tp, p); }, 260); return; }
+    if (kind === 'del') { V4N.delConfirm = 'post:' + id; v4nRenderDetail(); return; }
+    if (kind === 'delcancel') { V4N.delConfirm = ''; v4nRenderDetail(); return; }
+    if (kind === 'delok') {
+      v4nRest('DELETE', tb + '?id=eq.' + encodeURIComponent(id), null, 'return=representation').then(function (r) {
+        if (!r.ok) { toast(t(v4nErrKey(r))); return; }
+        V4N.delConfirm = ''; hideModal('v4nDetailModal'); toast(t('v4nDeleted'));
+        if (tp === 'lost') v4nLoadLost(); else v4nLoadComm();
+      }).catch(v4nErrToast);
+      return;
+    }
+    if (kind === 'hide' || kind === 'restore') {
+      v4nRest('PATCH', 'jk_posts?id=eq.' + encodeURIComponent(id) + '&select=id', { hidden: kind === 'hide' }, 'return=representation').then(function (r) {
+        if (!r.ok) { toast(t(v4nErrKey(r))); return; }
+        p.hidden = kind === 'hide'; v4nRenderDetail(); v4nRenderComm(); toast(t(kind === 'hide' ? 'v4nStatusHidden' : 'v4nStatusRestored'));
+      }).catch(v4nErrToast);
+      return;
+    }
+    if (kind === 'resolve' || kind === 'reopen') {
+      var st = kind === 'resolve' ? 'resolved' : 'open';
+      v4nRest('PATCH', 'jk_lost_items?id=eq.' + encodeURIComponent(id) + '&select=id', { status: st }, 'return=representation').then(function (r) {
+        if (!r.ok) { toast(t(v4nErrKey(r))); return; }
+        p.status = st; v4nRenderDetail(); v4nRenderLost(); toast(t(st === 'resolved' ? 'v4nStatusResolved' : 'v4nStatusReopened'));
+      }).catch(v4nErrToast);
+      return;
+    }
+  }
+
+  /* ── 정보 오류 제보 ── */
+  function v4nCurValue(p, cat) {
+    if (!p) return '';
+    var l = STATE.lang;
+    if (cat === 'hours') return String(hoursText(p) || p.hours || '').trim();
+    if (cat === 'fee') return l === 'ko' ? String(p.fee || p.price || '').trim() : String(p.fee || p.price || '').trim();
+    if (cat === 'parking') return String(parkingText(p) || '').trim();
+    if (cat === 'pet') return p.pet ? t('v4nCatPet') : t('v4nNone');
+    if (cat === 'address') return String(addrText(p) || p.addr || '').trim();
+    if (cat === 'closed') return t('v4nOperating');
+    return '';
+  }
+  function v4nReportCatChips() {
+    var el = v4nEl('v4nRepCats'); if (!el) return;
+    el.innerHTML = V4N_RCATS.map(function (x) { return v4nChip('rc', x[0], V4N.report.cat === x[0], t(x[1])); }).join('');
+  }
+  function v4nRepMsg(txt, isErr) { var e = v4nEl('v4nRepMsg'); if (!e) return; e.textContent = txt || ''; e.classList.toggle('is-err', !!isErr); }
+  function v4nUpdateReportCur() {
+    var cur = v4nEl('v4nRepCur'); if (!cur) return;
+    var p = SIDO_PLACE(V4N.report.pid);
+    var v = v4nCurValue(p, V4N.report.cat);
+    cur.textContent = v || t('v4nNone');
+  }
+  function v4nOpenReport(pid) {
+    var p = SIDO_PLACE(pid); if (!p) { toast(t('v4nNotFound')); return; }
+    V4N.report.pid = pid; V4N.report.cat = 'hours';
+    if (V4N.report.after !== 'report' && V4N.report.after !== 'my') V4N.report.after = V4N.report.after || '';
+    var pl = v4nEl('v4nRepPlace'); if (pl) pl.textContent = nameOf(p);
+    var gate = v4nEl('v4nRepGate'), form = v4nEl('v4nRepForm');
+    v4nRepMsg('');
+    v4nReportCatChips(); v4nUpdateReportCur();
+    if (!V4N.user) {
+      if (gate) gate.hidden = false; if (form) form.hidden = true;
+      showModal('v4nReportModal'); return;
+    }
+    if (gate) gate.hidden = true; if (form) form.hidden = false;
+    if (v4nEl('v4nRepSuggested')) v4nEl('v4nRepSuggested').value = '';
+    if (v4nEl('v4nRepSource')) v4nEl('v4nRepSource').value = '';
+    var hp = v4nEl('v4nRepHp'); if (hp) hp.value = '';
+    var sb = v4nEl('v4nRepSend'); if (sb) { sb.disabled = false; sb.textContent = t('v4nSubmit'); }
+    showModal('v4nReportModal');
+  }
+  function v4nSubmitReport() {
+    if (V4N.busy.report) return;
+    var form = v4nEl('v4nRepForm');
+    if (v4nHoneypot(form)) return;
+    var sug = String((v4nEl('v4nRepSuggested') || {}).value || '').trim();
+    var src = String((v4nEl('v4nRepSource') || {}).value || '').trim();
+    if (sug.length < 2 || sug.length > 500) return v4nRepMsg(t('v4nReportErrLen'), true);
+    if (src && !/^https?:\/\//i.test(src)) return v4nRepMsg(t('v4nReportErrUrl'), true);
+    if (!V4N.user) { v4nOpenAuth('login', 'report'); return; }
+    if (v4nCdBlock('report', v4nEl('v4nRepMsg'))) return;
+    var p = SIDO_PLACE(V4N.report.pid);
+    if (!p) return v4nRepMsg(t('v4nNotFound'), true);
+    V4N.busy.report = true;
+    var sb = v4nEl('v4nRepSend'); if (sb) { sb.disabled = true; sb.textContent = t('v4nSubmitting'); }
+    v4nRest('POST', 'jk_place_reports?select=id', {
+      place_id: V4N.report.pid, place_name: nameOf(p), region_key: STATE.regionId || null,
+      category: V4N.report.cat, current_value: v4nCurValue(p, V4N.report.cat) || null,
+      suggested_value: sug, source_url: src || null
+    }, 'return=representation').then(function (r) {
+      V4N.busy.report = false; if (sb) { sb.disabled = false; sb.textContent = t('v4nSubmit'); }
+      if (!r.ok) { v4nRepMsg(t(v4nErrKey(r)), true); return; }
+      v4nCdMark('report');
+      hideModal('v4nReportModal');
+      toast(t('v4nReportOk'));
+      V4N.report.after = '';
+      if (V4N.my.on) v4nLoadMy();
+    }).catch(function (e) {
+      V4N.busy.report = false; if (sb) { sb.disabled = false; sb.textContent = t('v4nSubmit'); }
+      v4nRepMsg(t(e && e.offline ? 'v4nOffline' : 'v4nErrSave'), true);
+    });
+  }
+
+  /* ── 내 정보 제보 ── */
+  function v4nOpenMy() {
+    if (!V4N.user) { v4nOpenAuth('login', 'my'); return; }
+    showModal('v4nMyReportsModal'); v4nLoadMy();
+  }
+  function v4nLoadMy() {
+    V4N.my.on = true; V4N.my.loading = true; V4N.my.err = '';
+    var body = v4nEl('v4nMyBody'); if (body) body.innerHTML = v4nLoadingHTML();
+    return v4nRest('GET', 'jk_place_reports?select=id,place_id,place_name,category,current_value,suggested_value,source_url,status,admin_note,reviewed_at,created_at&reporter_id=eq.' + encodeURIComponent(v4nUid()) + '&order=created_at.desc&limit=50').then(function (r) {
+      V4N.my.loading = false;
+      if (!r.ok) V4N.my.err = v4nErrKey(r); else V4N.my.list = Array.isArray(r.data) ? r.data : [];
+      v4nRenderMy();
+    }).catch(function (e) { V4N.my.loading = false; V4N.my.err = v4nStateErr(e); v4nRenderMy(); });
+  }
+  function v4nRepCard(rp, admin) {
+    var st = rp.status, stT = st === 'approved' ? t('v4nApproved') : (st === 'rejected' ? t('v4nRejected') : t('v4nPending'));
+    var stCls = st === 'approved' ? 'v4n-tag-done' : (st === 'rejected' ? 'v4n-tag-lost' : 'v4n-tag-open');
+    var h = '<article class="v4n-rep-card" data-v4n-rep-id="' + esc(rp.id) + '"><div class="v4n-card-hd"><span class="v4n-tag ' + stCls + '">' + esc(stT) + '</span><span class="v4n-tag v4n-tag-cat">' + esc(v4nRcatLabel(rp.category)) + '</span><span class="v4n-card-m">' + esc(v4nFmtDate(rp.created_at)) + '</span></div>' +
+      '<b class="v4n-rep-t">' + esc(rp.place_name) + '</b><p class="v4n-rep-v">' + esc(rp.suggested_value) + '</p>';
+    if (rp.current_value) h += '<p class="v4n-card-m">' + esc(t('v4nCurrent')) + ': ' + esc(rp.current_value) + '</p>';
+    if (rp.source_url) h += '<a class="v4n-rep-a" href="' + esc(rp.source_url) + '" target="_blank" rel="noopener">' + esc(t('v4nSource')) + ' ↗</a>';
+    if (rp.admin_note) h += '<p class="v4n-card-m">' + esc(t('v4nAdminNote')) + ': ' + esc(rp.admin_note) + '</p>';
+    if (rp.reviewed_at) h += '<p class="v4n-card-m">' + esc(t('v4nReviewed')) + ' ' + esc(v4nFmtDate(rp.reviewed_at)) + '</p>';
+    if (admin && st === 'pending') {
+      h += '<input class="v4n-inp" type="text" maxlength="500" data-v4n-note="' + esc(rp.id) + '" placeholder="' + esc(t('v4nAdminNotePh')) + '" aria-label="' + esc(t('v4nAdminNotePh')) + '">' +
+        '<div class="v4n-row"><button type="button" class="btn cta sm" data-v4n-review="approved" data-id="' + esc(rp.id) + '">' + esc(t('v4nApprove')) + '</button>' +
+        '<button type="button" class="btn ghost sm v4n-danger" data-v4n-review="rejected" data-id="' + esc(rp.id) + '">' + esc(t('v4nRejected')) + '</button></div>';
+    }
+    if (admin) {
+      if (V4N.adm.del === rp.id) h += '<p class="v4n-cnote is-err">' + esc(t('v4nConfirmDel')) + '</p><div class="v4n-row"><button type="button" class="btn ghost sm v4n-danger" data-v4n-rdconfirm="' + esc(rp.id) + '">' + esc(t('v4nDeleteConfirm')) + '</button><button type="button" class="btn ghost sm" data-v4n-rdcancel="1">' + esc(t('v4nCancel')) + '</button></div>';
+      else h += '<div class="v4n-row"><button type="button" class="btn ghost sm v4n-danger" data-v4n-rdel="' + esc(rp.id) + '">' + esc(t('v4nDelReport')) + '</button></div>';
+    }
+    return h + '</article>';
+  }
+  function v4nRenderMy() {
+    var body = v4nEl('v4nMyBody'); if (!body) return;
+    if (V4N.my.err) { body.innerHTML = v4nErrHTML(V4N.my.err, 'myreload'); return; }
+    if (V4N.my.loading && !V4N.my.list.length) { body.innerHTML = v4nLoadingHTML(); return; }
+    if (!V4N.my.list.length) { body.innerHTML = '<p class="v4n-empty">' + esc(t('v4nMyReportsNone')) + '</p>'; return; }
+    body.innerHTML = V4N.my.list.map(function (r) { return v4nRepCard(r, false); }).join('');
+  }
+
+  /* ── 관리자: 정보 오류 제보 관리 ── */
+  function v4nRenderAdmin(force) {
+    var body = v4nEl('v4nAdminBody'); if (!body) return;
+    if (!adminAuthed()) return;
+    if (!V4N.user) {
+      body.innerHTML = '<div class="v4n-gate"><p>' + esc(t('v4nAdminGate')) + '</p><button type="button" class="btn cta sm" data-v4n-act="login-adm">' + esc(t('v4nLoginAdmin')) + '</button></div>';
+      return;
+    }
+    if (!v4nIsAdmin()) {
+      body.innerHTML = '<div class="v4n-gate"><p>' + esc(t('v4nAdminGate')) + '</p><p>' + esc(t('v4nAdminNotAdmin')) + '</p><button type="button" class="btn ghost sm" data-v4n-act="login-adm">' + esc(t('v4nLoginAdmin')) + '</button></div>';
+      return;
+    }
+    if (!V4N.adm.loaded || force) { v4nLoadAdmin(); return; }
+    v4nPaintAdmin();
+  }
+  function v4nLoadAdmin() {
+    V4N.adm.on = true; V4N.adm.loading = true; V4N.adm.err = '';
+    var body = v4nEl('v4nAdminBody'); if (body) body.innerHTML = v4nLoadingHTML();
+    return v4nRest('GET', 'jk_place_reports?select=id,place_id,place_name,region_key,category,current_value,suggested_value,source_url,status,admin_note,reviewed_at,created_at&order=created_at.desc&limit=200').then(function (r) {
+      V4N.adm.loading = false;
+      if (!r.ok) V4N.adm.err = v4nErrKey(r); else { V4N.adm.list = Array.isArray(r.data) ? r.data : []; V4N.adm.loaded = 1; }
+      v4nPaintAdmin();
+    }).catch(function (e) { V4N.adm.loading = false; V4N.adm.err = v4nStateErr(e); v4nPaintAdmin(); });
+  }
+  function v4nPaintAdmin() {
+    var body = v4nEl('v4nAdminBody'); if (!body) return;
+    if (!v4nIsAdmin()) { v4nRenderAdmin(true); return; }
+    if (V4N.adm.err) { body.innerHTML = v4nErrHTML(V4N.adm.err, 'admreload'); return; }
+    if (V4N.adm.loading && !V4N.adm.list.length) { body.innerHTML = v4nLoadingHTML(); return; }
+    var a = V4N.adm.list, n = { all: a.length, pending: 0, approved: 0, rejected: 0 };
+    a.forEach(function (x) { if (n[x.status] != null) n[x.status]++; });
+    var fl = [['pending', 'v4nPending'], ['approved', 'v4nApproved'], ['rejected', 'v4nRejected'], ['all', 'v4nAll']];
+    var h = '<div class="v4n-chips" role="tablist">' + fl.map(function (x) {
+      return '<button type="button" class="v4n-chip" role="tab" data-v4n-afilter="' + x[0] + '" aria-pressed="' + (V4N.adm.filter === x[0] ? 'true' : 'false') + '">' + esc(t(x[1])) + ' <b>' + n[x[0]] + '</b></button>';
+    }).join('') + '</div>';
+    var f = a.filter(function (x) { return V4N.adm.filter === 'all' || x.status === V4N.adm.filter; });
+    if (!f.length) h += '<p class="v4n-empty">' + esc(t(a.length ? 'v4nNoReportsFilter' : 'v4nNoReports')) + '</p>';
+    else h += '<div class="v4n-adm-list">' + f.map(function (x) { return v4nRepCard(x, true); }).join('') + '</div><p class="v4n-hint">' + esc(t('v4nApproveHint')) + '</p>';
+    body.innerHTML = h;
+  }
+  function v4nReview(id, status) {
+    if (!v4nIsAdmin()) { toast(t('v4nAdminNotAdmin')); return; }
+    var noteEl = document.querySelector('#v4nAdminBody [data-v4n-note="' + id + '"]');
+    var note = noteEl ? String(noteEl.value || '').trim() : '';
+    v4nRest('PATCH', 'jk_place_reports?id=eq.' + encodeURIComponent(id) + '&select=id,status', { status: status, admin_note: note || null }, 'return=representation').then(function (r) {
+      if (!r.ok || !r.data || !r.data.length) { toast(t('v4nProcessErr')); return; }
+      for (var i = 0; i < V4N.adm.list.length; i++) if (V4N.adm.list[i].id === id) {
+        V4N.adm.list[i].status = status; V4N.adm.list[i].admin_note = note || null; V4N.adm.list[i].reviewed_at = new Date().toISOString();
+      }
+      v4nPaintAdmin(); v4nLoadOverrides(); toast(t(status === 'approved' ? 'v4nApproveOk' : 'v4nRejectedDone'));
+    }).catch(function (e) { toast(t(e && e.offline ? 'v4nOffline' : 'v4nProcessErr')); });
+  }
+  function v4nDeleteReport(id) {
+    if (!v4nIsAdmin()) { toast(t('v4nDelOnlyAdmin')); return; }
+    v4nRest('DELETE', 'jk_place_reports?id=eq.' + encodeURIComponent(id), null, 'return=representation').then(function (r) {
+      if (!r.ok) { toast(t(v4nErrKey(r))); return; }
+      V4N.adm.list = V4N.adm.list.filter(function (x) { return x.id !== id; });
+      V4N.adm.del = '';
+      v4nPaintAdmin(); v4nLoadOverrides(); toast(t('v4nReportDeleted'));
+      v4nLoadAdmin();
+    }).catch(function (e) { toast(t(e && e.offline ? 'v4nOffline' : 'v4nErrSave')); });
+  }
+
+  /* ── 승인 오버레이 (공개 뷰 jk_approved_place_overrides) ── */
+  function v4nLoadOverrides() {
+    return v4nRest('GET', 'jk_approved_place_overrides?select=place_id,category,suggested_value,reviewed_at&limit=999').then(function (r) {
+      if (!r.ok || !Array.isArray(r.data)) return;
+      V4N.ov = {};
+      r.data.forEach(function (x) { V4N.ov[x.place_id + '|' + x.category] = { v: x.suggested_value, at: x.reviewed_at }; });
+      v4nDecorateCards(); v4nRefreshDetailExtra();
+    }).catch(function () {});
+  }
+  function v4nOvEntries(pid) {
+    var out = [], key = pid + '|', k;
+    for (k in V4N.ov) if (Object.prototype.hasOwnProperty.call(V4N.ov, k) && k.indexOf(key) === 0) out.push({ cat: k.slice(key.length), v: V4N.ov[k].v, at: V4N.ov[k].at });
+    return out;
+  }
+  function v4nOvHTML(pid) {
+    var arr = v4nOvEntries(pid); if (!arr.length) return '';
+    return arr.map(function (x) {
+      return '<div class="v4n-ov" data-v4n-ovcat="' + esc(x.cat) + '"><b>' + esc(t('v4nApplied')) + '</b> · ' + esc(v4nRcatLabel(x.cat)) + ': ' + esc(x.v) + ' <span class="v4n-ovd">' + esc(v4nFmtDate(x.at)) + '</span></div>';
+    }).join('');
+  }
+  function v4nDecorateCards() {
+    $$('#placeCards .pcard').forEach(function (card) {
+      var id = card.getAttribute('data-id'); if (!id) return;
+      var old = card.querySelector('.v4n-card-ov'); if (old) old.parentNode.removeChild(old);
+      var ov = v4nOvHTML(id);
+      if (ov) {
+        var box = document.createElement('div'); box.className = 'v4n-card-ov'; box.innerHTML = ov;
+        var facts = card.querySelector('.pcard-facts');
+        if (facts && facts.parentNode) facts.parentNode.insertBefore(box, facts.nextSibling);
+      }
+      var acts = card.querySelector('.pcard-actions');
+      if (acts && !acts.querySelector('.v4n-rbtn')) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'btn ghost sm v4n-rbtn'; b.setAttribute('data-v4n-report', id); b.textContent = t('v4nReportBtn');
+        acts.appendChild(b);
+      }
+    });
+  }
+  function v4nRefreshDetailExtra() {
+    if (STATE.detailId && !$('#detailModal').hidden) {
+      var host = document.querySelector('#detailPanel .v4n-detail-ov'); if (host) host.innerHTML = v4nOvHTML(STATE.detailId);
+    }
+  }
+  function v4nDetailExtra(p) {
+    var panel = $('#detailPanel'); if (!panel || !p) return;
+    var old = panel.querySelector('.v4n-detail-ov'); if (old) old.parentNode.removeChild(old);
+    var facts = panel.querySelector('.detail-facts');
+    if (facts) {
+      var box = document.createElement('div'); box.className = 'v4n-detail-ov';
+      box.innerHTML = v4nOvHTML(p.id);
+      if (box.innerHTML) facts.parentNode.insertBefore(box, facts.nextSibling);
+    }
+    var acts = panel.querySelector('.detail-actions');
+    if (acts && !acts.querySelector('.v4n-rbtn')) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'btn ghost v4n-rbtn'; b.setAttribute('data-v4n-report', p.id); b.textContent = t('v4nReportBtn');
+      acts.appendChild(b);
+    }
+  }
+
+  /* ── 일정 저장 (jk_saved_plans) ── */
+  function v4nModeToSb(m) { return m === 'bus' ? 'transit' : (m === 'walk' ? 'walk' : 'car'); }
+  function v4nSbToMode(m) { return m === 'transit' ? 'bus' : (m === 'walk' ? 'walk' : 'car'); }
+  function v4nSaveBtnHTML(kind) { return '<button class="btn ghost sm v4n-savebtn" type="button" data-v4n-save="' + kind + '">' + esc(t('v4nSaveAcct')) + '</button>'; }
+  function v4nBuildPlan(kind) {
+    if (!STATE.region) return null;
+    var mode = v4nModeToSb(tmodeNow());
+    var brand = (STATE.region.brand && (STATE.region.brand[STATE.lang] || STATE.region.brand.ko)) || '';
+    if (kind === 'route') {
+      if (STATE.route.length < 2) return null;
+      var rids = STATE.route.slice(0, 40);
+      return {
+        title: (brand ? brand + ' · ' : '') + t('v4nMyRoute') + ' ' + rids.length + '곳', summary: t('v4nPlanMeta', rids.length, tmodeLabel(tmodeNow())),
+        region_keys: [STATE.regionId], transport_mode: mode,
+        plan_payload: { v: 1, kind: 'route', regionId: STATE.regionId, ids: rids, mode: mode }
+      };
+    }
+    if (!STATE.itinIds || !STATE.itinIds.length) return null;
+    var ids = STATE.itinIds.slice(0, 40);
+    var days = (STATE.itinData && STATE.itinData.days_n) || STATE.itin.days || 0;
+    var span = days >= 2 ? 'v4nSpan2n' : (days === 1 ? 'v4nSpan1n' : 'v4nSpanDay');
+    return {
+      title: (brand ? brand + ' · ' : '') + t(span) + ' ' + t('v4nTabItinShort') + '', summary: t('v4nPlanMeta', ids.length, tmodeLabel(tmodeNow())),
+      region_keys: [STATE.regionId], transport_mode: mode,
+      plan_payload: { v: 1, kind: 'itin', regionId: STATE.regionId, ids: ids, days: days, theme: STATE.itin.theme, who: STATE.itin.who, mode: mode }
+    };
+  }
+  function v4nSaveFrom(kind) {
+    if (!V4N.user) { V4N.pendingSave = kind; toast(t('v4nLoginToSave')); v4nOpenAuth('login'); return; }
+    var d = v4nBuildPlan(kind);
+    if (!d) { toast(t('v4nNothingSave')); return; }
+    if (V4N.busy.save) { toast(t('v4nSending')); return; }
+    V4N.busy.save = true;
+    $$('[data-v4n-save]').forEach(function (b) { b.disabled = true; });
+    v4nRest('POST', 'jk_saved_plans?select=id,title,created_at', { title: d.title, summary: d.summary, region_keys: d.region_keys, transport_mode: d.transport_mode, plan_payload: d.plan_payload }, 'return=representation').then(function (r) {
+      V4N.busy.save = false;
+      $$('[data-v4n-save]').forEach(function (b) { b.disabled = false; });
+      if (!r.ok) { toast(t(v4nErrKey(r))); return; }
+      toast(t('v4nSavedOk'));
+      if (V4N.saved.on) v4nLoadSaved();
+    }).catch(function (e) {
+      V4N.busy.save = false;
+      $$('[data-v4n-save]').forEach(function (b) { b.disabled = false; });
+      toast(t(e && e.offline ? 'v4nOffline' : 'v4nErrSave'));
+    });
+  }
+  function v4nOpenSaved() { showModal('v4nSavedModal'); V4N.saved.editing = ''; V4N.saved.deleting = ''; v4nLoadSaved(); }
+  function v4nLoadSaved() {
+    V4N.saved.on = true; V4N.saved.loading = true; V4N.saved.err = '';
+    var body = v4nEl('v4nSavedBody'); if (body) body.innerHTML = v4nLoadingHTML();
+    if (!V4N.user) { V4N.saved.loading = false; V4N.saved.list = []; v4nRenderSaved(); return; }
+    v4nRest('GET', 'jk_saved_plans?select=id,title,summary,region_keys,transport_mode,plan_payload,created_at,updated_at&order=created_at.desc&limit=100').then(function (r) {
+      V4N.saved.loading = false;
+      if (!r.ok) V4N.saved.err = v4nErrKey(r); else V4N.saved.list = Array.isArray(r.data) ? r.data : [];
+      v4nRenderSaved();
+    }).catch(function (e) { V4N.saved.loading = false; V4N.saved.err = v4nStateErr(e); v4nRenderSaved(); });
+  }
+  function v4nSavedItemHTML(it) {
+    var pl = it.plan_payload || {};
+    var modeKey = it.transport_mode === 'transit' ? 'bus' : (it.transport_mode === 'walk' ? 'walk' : 'car');
+    var keys = Array.isArray(it.region_keys) ? it.region_keys : [];
+    var chips = '';
+    keys.slice(0, 4).forEach(function (k) {
+      var a = STATE.sidos.filter(function (s) { return s.id === k; })[0];
+      var lb = a ? ((a.brand && (a.brand[STATE.lang] || a.brand.ko)) || a.short) : k;
+      chips += '<span class="v4n-tag">' + esc(lb) + '</span>';
+    });
+    var cnt = Array.isArray(pl.ids) ? pl.ids.length : 0;
+    var editing = V4N.saved.editing === it.id, deleting = V4N.saved.deleting === it.id;
+    var h = '<article class="v4n-saved-item" data-v4n-sid="' + esc(it.id) + '"><div class="v4n-saved-hd">';
+    if (editing) h += '<input class="v4n-inp" id="v4nSavedEdit" type="text" maxlength="120" value="' + esc(it.title || '') + '" aria-label="' + esc(t('v4nTitle')) + '" placeholder="' + esc(t('v4nTitlePh')) + '">';
+    else h += '<b class="v4n-saved-t">' + esc(it.title || '') + '</b><span class="v4n-card-m">' + esc(v4nFmtDate(it.created_at)) + '</span>';
+    h += '</div><div class="v4n-card-hd"><span class="v4n-tag v4n-tag-cat">' + esc(tmodeLabel(modeKey)) + '</span>' + chips +
+      (cnt ? '<span class="v4n-tag">' + esc(t('v4nPlanMeta', cnt, tmodeLabel(modeKey))) + '</span>' : '') + '</div>';
+    if (editing) h += '<div class="v4n-row"><button type="button" class="btn cta sm" data-v4n-sact="rsave" data-id="' + esc(it.id) + '">' + esc(t('save')) + '</button><button type="button" class="btn ghost sm" data-v4n-sact="rcancel">' + esc(t('v4nCancel')) + '</button></div>';
+    else if (deleting) h += '<p class="v4n-cnote is-err">' + esc(t('v4nConfirmDel')) + '</p><div class="v4n-row"><button type="button" class="btn ghost sm v4n-danger" data-v4n-sact="dconfirm" data-id="' + esc(it.id) + '">' + esc(t('v4nDeleteConfirm')) + '</button><button type="button" class="btn ghost sm" data-v4n-sact="dcancel">' + esc(t('v4nCancel')) + '</button></div>';
+    else h += '<div class="v4n-row"><button type="button" class="btn cta sm" data-v4n-sact="load" data-id="' + esc(it.id) + '">' + esc(t('v4nLoad')) + '</button><button type="button" class="btn ghost sm" data-v4n-sact="rename" data-id="' + esc(it.id) + '">' + esc(t('v4nRename')) + '</button><button type="button" class="btn ghost sm v4n-danger" data-v4n-sact="del" data-id="' + esc(it.id) + '">' + esc(t('v4nDelete')) + '</button></div>';
+    return h + '</article>';
+  }
+  function v4nRenderSaved() {
+    var body = v4nEl('v4nSavedBody'); if (!body) return;
+    if (!V4N.user) { body.innerHTML = '<div class="v4n-gate"><p>' + esc(t('v4nSavedLogin')) + '</p><button type="button" class="btn cta sm" data-v4n-act="login">' + esc(t('v4nLogin')) + '</button></div>'; return; }
+    if (V4N.saved.err) { body.innerHTML = v4nErrHTML(V4N.saved.err, 'savedreload'); return; }
+    if (V4N.saved.loading && !V4N.saved.list.length) { body.innerHTML = v4nLoadingHTML(); return; }
+    if (!V4N.saved.list.length) { body.innerHTML = '<p class="v4n-empty">' + esc(t('v4nSavedEmpty')) + '</p>'; return; }
+    body.innerHTML = '<p class="v4n-count">' + esc(t('v4nSavedCount', V4N.saved.list.length)) + '</p><div class="v4n-saved-list">' + V4N.saved.list.map(v4nSavedItemHTML).join('') + '</div>';
+  }
+  function v4nSavedAct(kind, id) {
+    if (kind === 'login') { v4nOpenAuth('login'); return; }
+    if (kind === 'rename') { V4N.saved.editing = id; V4N.saved.deleting = ''; v4nRenderSaved(); setTimeout(function () { var i = v4nEl('v4nSavedEdit'); if (i) { try { i.focus(); i.select(); } catch (e) {} } }, 30); return; }
+    if (kind === 'rcancel') { V4N.saved.editing = ''; v4nRenderSaved(); return; }
+    if (kind === 'del') { V4N.saved.deleting = id; V4N.saved.editing = ''; v4nRenderSaved(); return; }
+    if (kind === 'dcancel') { V4N.saved.deleting = ''; v4nRenderSaved(); return; }
+    if (kind === 'rsave') {
+      var inp = v4nEl('v4nSavedEdit'); var v = String(inp ? inp.value : '').replace(/\s+/g, ' ').trim();
+      if (!v || v.length > 120) { toast(t('v4nTitleNeed')); if (inp) try { inp.focus(); } catch (e) {} return; }
+      if (V4N.busy.save) return; V4N.busy.save = true;
+      v4nRest('PATCH', 'jk_saved_plans?id=eq.' + encodeURIComponent(id) + '&select=id,title,updated_at', { title: v }, 'return=representation').then(function (r) {
+        V4N.busy.save = false;
+        if (!r.ok) { toast(t(v4nErrKey(r))); return; }
+        V4N.saved.list.forEach(function (x) { if (x.id === id) { x.title = (r.data && r.data[0] && r.data[0].title) || v; x.updated_at = (r.data && r.data[0] && r.data[0].updated_at) || x.updated_at; } });
+        V4N.saved.editing = ''; v4nRenderSaved(); toast(t('v4nRenameOk'));
+      }).catch(function (e) { V4N.busy.save = false; v4nErrToast(e); });
+      return;
+    }
+    if (kind === 'dconfirm') {
+      if (V4N.busy.save) return; V4N.busy.save = true;
+      v4nRest('DELETE', 'jk_saved_plans?id=eq.' + encodeURIComponent(id), null, 'return=representation').then(function (r) {
+        V4N.busy.save = false;
+        if (!r.ok) { toast(t(v4nErrKey(r))); return; }
+        V4N.saved.list = V4N.saved.list.filter(function (x) { return x.id !== id; });
+        V4N.saved.deleting = ''; v4nRenderSaved(); toast(t('v4nDeleteOk'));
+      }).catch(function (e) { V4N.busy.save = false; v4nErrToast(e); });
+      return;
+    }
+    if (kind === 'load') {
+      var it = V4N.saved.list.filter(function (x) { return x.id === id; })[0]; if (!it) return;
+      v4nApplyPlan(it);
+    }
+  }
+  function v4nApplyPlan(it) {
+    var pl = it.plan_payload || {};
+    var mode = it.transport_mode === 'transit' ? 'bus' : (it.transport_mode === 'walk' ? 'walk' : 'car');
+    if (pl.mode) mode = v4nSbToMode(pl.mode);
+    hideModal('v4nSavedModal');
+    var rid = pl.regionId || (Array.isArray(it.region_keys) ? it.region_keys[0] : '');
+    var apply = function () {
+      try { setTransport(mode); } catch (e) {}
+      var ids = (Array.isArray(pl.ids) ? pl.ids : []).filter(function (x) { return !!SIDO_PLACE(x); });
+      if (!ids.length) { toast(t('v4nNothingSave')); return; }
+      if (pl.kind === 'route') {
+        STATE.route = ids.slice(0, 8); saveRoute(); renderRoute(); calcRoute(); refreshCardRouteButtons(); if (STATE.region) renderMap();
+        scrollToEl('#routeCard');
+      } else {
+        STATE.itinMode = 'simple';
+        STATE.itin.days = Math.min(2, Math.max(0, Number(pl.days) || 0));
+        STATE.itin.theme = pl.theme || 'all'; STATE.itin.who = pl.who || 'any';
+        renderItinOptions(); buildItinerary(); scrollToEl('#itinCard');
+      }
+      toast(t('v4nPlanLoaded'));
+    };
+    if (rid && STATE.sidos.some(function (s) { return s.id === rid; }) && STATE.regionId !== rid) {
+      openSido(rid);
+      var n = 0;
+      (function wait() {
+        if (STATE.region && STATE.regionId === rid && !STATE.loading && !$('#regionBody').hidden) { apply(); return; }
+        if (++n < 80) setTimeout(wait, 100); else toast(t('v4nErrLoad'));
+      })();
+    } else if (STATE.region && STATE.regionId === rid) { apply(); }
+    else { toast(t('v4nNothingSave')); }
+  }
+
+  /* ── 언어·목록 재렌더 ── */
+  function v4nRerenderLists() {
+    if (V4N.comm.on) v4nRenderComm();
+    if (V4N.lost.on) v4nRenderLost();
+    if (V4N.detail) { var b = v4nEl('v4nDetailBody'); if (b && !(v4nEl('v4nDetailModal') || {}).hidden) v4nRenderDetail(); }
+    if (V4N.my.on) v4nRenderMy();
+    if (V4N.saved.on) v4nRenderSaved();
+    if (V4N.adm.loaded && adminAuthed()) v4nPaintAdmin();
+    v4nDecorateCards(); v4nRefreshDetailExtra();
+  }
+  function v4nOnLang() {
+    v4nRenderAuthBar(); v4nRenderChips(); v4nFillSelects();
+    if (V4N.detail) v4nRenderDetail();
+    v4nRerenderLists();
+    if (!$('#v4nReportModal').hidden) { v4nReportCatChips(); v4nUpdateReportCur(); }
+    var ti = v4nEl('v4nAuthTitle'); if (ti && !$('#v4nAuthModal').hidden) v4nSetAuthMode(V4N.authMode);
+  }
+  /* ── 이벤트 (위임) ── */
+  document.addEventListener('click', function (ev) {
+    var tg = ev.target; if (!tg || !tg.closest) return;
+    var e;
+    if ((e = tg.closest('[data-v4n-tab]'))) { ev.preventDefault(); v4nSwitchTab(e.getAttribute('data-v4n-tab')); return; }
+    if ((e = tg.closest('[data-v4n-chip]'))) {
+      ev.preventDefault(); var kv = String(e.getAttribute('data-v4n-chip')).split(':'); var g = kv[0], v = kv.slice(1).join(':');
+      if (g === 'cs') V4N.comm.sido = v; else if (g === 'cc') V4N.comm.cat = v;
+      else if (g === 'lk') V4N.lost.kind = v; else if (g === 'ls') V4N.lost.status = v; else if (g === 'lys') V4N.lost.sido = v;
+      else if (g === 'rc') { V4N.report.cat = v; v4nReportCatChips(); v4nUpdateReportCur(); }
+      v4nRenderChips(); v4nRenderComm(); v4nRenderLost(); return;
+    }
+    if ((e = tg.closest('[data-v4n-write]'))) { ev.preventDefault(); v4nOpenWrite(e.getAttribute('data-v4n-write'), null); return; }
+    if ((e = tg.closest('[data-v4n-kind]'))) { ev.preventDefault(); v4nSetWriteKind(e.getAttribute('data-v4n-kind')); return; }
+    if ((e = tg.closest('[data-v4n-authtab]'))) { ev.preventDefault(); v4nSetAuthMode(e.getAttribute('data-v4n-authtab')); return; }
+    if ((e = tg.closest('[data-v4n-eye]'))) {
+      ev.preventDefault(); var iid = e.getAttribute('data-v4n-eye'); var inp = v4nEl(iid); if (!inp) return;
+      var show = inp.type === 'password'; inp.type = show ? 'text' : 'password'; e.setAttribute('aria-pressed', show ? 'true' : 'false');
+      e.setAttribute('aria-label', show ? t('v4nPwHide') : t('v4nPwShow')); return;
+    }
+    if ((e = tg.closest('[data-v4n-open]'))) {
+      ev.preventDefault(); var k0 = e.getAttribute('data-v4n-open');
+      if (k0 === 'saved') { hideModal('v4nAuthModal'); v4nOpenSaved(); }
+      else if (k0 === 'myreports') { hideModal('v4nAuthModal'); v4nOpenMy(); }
+      else { var o = String(k0).split(':'); v4nOpenDetail(o[0], o.slice(1).join(':')); }
+      return;
+    }
+    if ((e = tg.closest('[data-v4n-dact]'))) {
+      ev.preventDefault(); var dk = e.getAttribute('data-v4n-dact'), did = e.getAttribute('data-id') || '', dpid = e.getAttribute('data-pid') || '';
+      if (dk === 'cadd') v4nAddComment(did);
+      else if (dk === 'cdel') { V4N.delConfirm = 'cm:' + did; var cb = v4nEl('v4nCList'); if (cb) cb.innerHTML = v4nCommentsHTML(); }
+      else if (dk === 'cdelcancel') { V4N.delConfirm = ''; var cb2 = v4nEl('v4nCList'); if (cb2) cb2.innerHTML = v4nCommentsHTML(); }
+      else if (dk === 'cdelok') v4nDelComment(did);
+      else v4nDetailAct(dk, did);
+      return;
+    }
+    if ((e = tg.closest('[data-v4n-act]'))) {
+      ev.preventDefault(); var a = e.getAttribute('data-v4n-act');
+      if (a === 'login') v4nOpenAuth('login');
+      else if (a === 'signup') v4nOpenAuth('signup');
+      else if (a === 'nick') { if (V4N.user) v4nOpenAuth('profile'); else v4nOpenAuth('login'); }
+      else if (a === 'logout') v4nDoLogout();
+      else if (a === 'login-adm') v4nOpenAuth('login');
+      else if (a === 'retrycomm') v4nLoadComm();
+      else if (a === 'retrylost') v4nLoadLost();
+      else if (a === 'creload' && V4N.detail) v4nLoadComments(V4N.detail.id);
+      else if (a === 'myreload') v4nLoadMy();
+      else if (a === 'savedreload') v4nLoadSaved();
+      else if (a === 'admreload') { V4N.adm.loaded = 0; v4nLoadAdmin(); }
+      return;
+    }
+    if ((e = tg.closest('[data-v4n-go]'))) {
+      ev.preventDefault(); var go = e.getAttribute('data-v4n-go');
+      var sido = STATE.regionId ? (STATE.sidos.filter(function (s) { return s.id === STATE.regionId; })[0] || {}).short : '';
+      v4nGoSection(go === 'lost' ? 'lost' : 'comm', sido && V4N_SIDOS.indexOf(sido) >= 0 ? sido : '');
+      return;
+    }
+    if ((e = tg.closest('[data-v4n-report]'))) { ev.preventDefault(); ev.stopPropagation(); v4nOpenReport(e.getAttribute('data-v4n-report')); return; }
+    if ((e = tg.closest('[data-v4n-save]'))) { ev.preventDefault(); v4nSaveFrom(e.getAttribute('data-v4n-save')); return; }
+    if ((e = tg.closest('[data-v4n-sact]'))) { ev.preventDefault(); v4nSavedAct(e.getAttribute('data-v4n-sact'), e.getAttribute('data-id') || ''); return; }
+    if ((e = tg.closest('[data-v4n-afilter]'))) { ev.preventDefault(); V4N.adm.filter = e.getAttribute('data-v4n-afilter'); v4nPaintAdmin(); return; }
+    if ((e = tg.closest('[data-v4n-review]'))) { ev.preventDefault(); v4nReview(e.getAttribute('data-id') || '', e.getAttribute('data-v4n-review')); return; }
+    if ((e = tg.closest('[data-v4n-rdel]'))) { ev.preventDefault(); V4N.adm.del = e.getAttribute('data-v4n-rdel'); v4nPaintAdmin(); return; }
+    if ((e = tg.closest('[data-v4n-rdcancel]'))) { ev.preventDefault(); V4N.adm.del = ''; v4nPaintAdmin(); return; }
+    if ((e = tg.closest('[data-v4n-rdconfirm]'))) { ev.preventDefault(); v4nDeleteReport(e.getAttribute('data-v4n-rdconfirm')); return; }
+  }, false);
+
+  document.addEventListener('submit', function (ev) {
+    var f = ev.target; if (!f || !f.id) return;
+    if (f.id === 'v4nLoginForm') { ev.preventDefault(); v4nDoLogin(); }
+    else if (f.id === 'v4nSignupForm') { ev.preventDefault(); v4nDoSignup(); }
+    else if (f.id === 'v4nProfileForm') { ev.preventDefault(); v4nDoNick(); }
+    else if (f.id === 'v4nRecForm') { ev.preventDefault(); v4nDoRecovery(); }
+    else if (f.id === 'v4nWriteForm') { ev.preventDefault(); v4nSaveWrite(); }
+    else if (f.id === 'v4nRepForm') { ev.preventDefault(); v4nSubmitReport(); }
+  }, false);
+  document.addEventListener('input', function (ev) {
+    var tg = ev.target; if (!tg) return;
+    if (tg.id === 'v4nCommQ') { V4N.comm.q = tg.value || ''; v4nRenderComm(); }
+    else if (tg.id === 'v4nRepSuggested' || tg.id === 'v4nRepSource') v4nRepMsg('');
+  }, false);
+  document.addEventListener('change', function (ev) {
+    var tg = ev.target; if (!tg || !tg.id) return;
+    if (tg.id === 'v4nKeepLogin' || tg.id === 'v4nKeepSignup') {
+      V4N.keep = !!tg.checked; LS.set('jd.v4n.keep.v1', V4N.keep);
+      var a = v4nEl('v4nKeepLogin'), b = v4nEl('v4nKeepSignup'); if (a) a.checked = V4N.keep; if (b) b.checked = V4N.keep;
+    }
+  }, false);
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape') {
+      V4N_MODALS.forEach(function (id) { var m = v4nEl(id); if (m && !m.hidden) hideModal(id); });
+    } else if (ev.key === 'Enter' && ev.target && ev.target.id === 'v4nSavedEdit') {
+      ev.preventDefault();
+      var card = ev.target.closest('[data-v4n-sid]'); if (card) v4nSavedAct('rsave', card.getAttribute('data-v4n-sid'));
+    }
+  }, false);
+
+  function v4nBindStatic() {
+    var fb = v4nEl('v4nForgotBtn'); if (fb) fb.addEventListener('click', function (ev) { ev.preventDefault(); v4nDoForgot(); });
+    var q = v4nEl('v4nCommQ'); var sb = v4nEl('v4nCommSearchBtn');
+    if (sb) sb.addEventListener('click', function (ev) { ev.preventDefault(); V4N.comm.q = q ? q.value : ''; v4nRenderComm(); });
+    var loginBtn = v4nEl('v4nUserBtn');
+    if (loginBtn) loginBtn.addEventListener('click', function (ev) { ev.preventDefault(); if (V4N.user) openMyTrip(); else v4nOpenAuth('login'); });
+  }
+  function v4nBoot() {
+    V4N.keep = LS.get('jd.v4n.keep.v1', true) !== false;
+    var kl = v4nEl('v4nKeepLogin'), ks = v4nEl('v4nKeepSignup'); if (kl) kl.checked = V4N.keep; if (ks) ks.checked = V4N.keep;
+    v4nFillSelects(); v4nRenderChips(); v4nRenderAuthBar(); v4nBindStatic();
+    v4nSwitchTab('comm');
+    var rec = false;
+    try { rec = v4nRecoveryFromUrl(); } catch (e0) {}
+    if (v4nReadSess()) {
+      v4nRefreshProfile().then(function () { v4nRenderAuthBar(); v4nRerenderLists(); });
+    }
+    if (!rec) { if (!V4N.comm.on) v4nLoadComm(); if (!V4N.lost.on) v4nLoadLost(); }
+    v4nLoadOverrides();
+  }
+
+  window.__JD_V4N = {
+    state: V4N, openAuth: v4nOpenAuth, openReport: v4nOpenReport, openMy: v4nOpenMy, openSaved: v4nOpenSaved,
+    openWrite: v4nOpenWrite, openDetail: v4nOpenDetail, loadComm: v4nLoadComm, loadLost: v4nLoadLost,
+    loadOverrides: v4nLoadOverrides, decorateCards: v4nDecorateCards, detailExtra: v4nDetailExtra,
+    saveFrom: v4nSaveFrom, applyPlan: v4nApplyPlan, renderAdmin: v4nRenderAdmin, loadAdmin: v4nLoadAdmin,
+    switchTab: v4nSwitchTab, goSection: v4nGoSection, onLang: v4nOnLang, refresh: function () { return v4nRefreshProfile().then(function () { v4nRenderAuthBar(); v4nRerenderLists(); }); },
+    saveBtnHTML: v4nSaveBtnHTML, sdoh: v4nSidoLabel
+  };
+
   /* ═══════════ 19. 부팅 ═══════════ */
   function boot() {
     paintThemeBtn();
     bind();
     try { v4jBind(); } catch (e4j) {}
+    try { v4nBoot(); } catch (e5n) {}
     paintStatus();
     if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
       document.fonts.ready.then(function () { if (STATE.region && !$('#regionBody').hidden) { try { renderMap(); } catch (e) {} } });
@@ -5187,7 +6691,8 @@
     toggleHubRoute: toggleHubRoute, togglePlaceRoute: togglePlaceRoute, openDistrictFromMap: openDistrictFromMap, reloadCurrent: reloadCurrent,
     openTransitGuide: openTransitGuide, requestTransitGeo: requestTransitGeo, transitUrls: transitUrls, renderTransitGuide: renderTransitGuide,
     v4j: { suggest: v4jSuggest, recent: { get: v4jGetRecent, add: v4jAddRecent, del: v4jDelRecent, clear: v4jClearRecent }, stops: v4jStops, buildIcs: v4jBuildIcs, downloadIcs: v4jDownloadIcs, shareText: v4jShareText, share: v4jShare, srcLine: v4jSrcLine, close: v4jCloseDd },
-    v4l: { credits: loadCredits, credit: photoCredit, creditHTML: v4lCreditHTML }
+    v4l: { credits: loadCredits, credit: photoCredit, creditHTML: v4lCreditHTML },
+    v4n: window.__JD_V4N
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();

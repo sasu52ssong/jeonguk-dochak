@@ -61,7 +61,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
-<link rel="stylesheet" href="assets/app.css?v=4m">
+<link rel="stylesheet" href="assets/app.css?v=4n">
 <script type="application/ld+json" id="jd-jsonld">{"@context":"https://schema.org","@type":"WebApplication","name":"전국도착","alternateName":"Jeonguk Dochak","url":"https://sasu52ssong.github.io/jeonguk-dochak/","description":"대한민국 17개 시·도 여행을 한곳에서 — 지도 핀, 시군구·카테고리 필터, OSRM 도로 동선, 맞춤 일정, 경비 계산기.","applicationCategory":"TravelApplication","operatingSystem":"Web","inLanguage":["ko","en","ja","zh"]}</script>
 <meta name="naver-site-verification" content="">
 <meta name="google-site-verification" content="">
@@ -112,6 +112,7 @@
       <span class="brand-tag" data-i18n="sloganShort">대한민국 17개 시·도 여행을 한곳에서</span>
     </a>
     <div class="top-actions">
+      <button id="v4nUserBtn" class="top-btn icon-btn" type="button" aria-label="로그인" data-i18n-aria="v4nLogin" title="로그인" data-i18n-title="v4nLogin" aria-pressed="false">👤</button>
       <button id="themeBtn" class="top-btn icon-btn" type="button" aria-label="다크/라이트 전환" title="다크/라이트">🌙</button>
       <button id="reloadBtn" class="top-btn icon-btn" type="button" aria-label="새로고침" title="새로고침" data-i18n-aria="reloadAria" data-i18n-title="reloadAria">↻</button>
       <button id="largeBtn" class="top-btn icon-btn" type="button" aria-label="글씨 크기: 중간 글씨" title="글씨 크기" aria-pressed="true">🔍</button>
@@ -227,6 +228,43 @@
     </div>
     <!-- v4i ① 허브: 여행 혜택 및 업체 제휴 (접기/펼침) -->
     <section class="benefits card" id="hubBenefits" data-open="0" aria-labelledby="hubBenefitsTitle"></section>
+    <!-- ═══ v4n: 방문자 커뮤니티 · 분실물 신고·습득 (Supabase jk_* · 회원 로그인) ═══ -->
+    <section class="card v4n-sec" id="v4nCommSec" aria-labelledby="v4nCommT">
+      <div class="v4n-head">
+        <h2 id="v4nCommT" data-i18n="v4nSecTitle">💬 방문자 커뮤니티 · 🧳 분실물 신고·습득</h2>
+        <p class="muted small" data-i18n="v4nSecSub">17개 시·도 여행 후기·질문·동행과 분실물 신고·습득을 나누는 게시판입니다.</p>
+        <p class="v4n-stline"><span class="v4n-stb" data-i18n="v4nLive">실제 운영</span> <span class="muted small" data-i18n="v4nLiveNote">이메일 회원 로그인 · 커뮤니티 · 분실물 게시판 (소셜 로그인 추가 예정)</span></p>
+      </div>
+      <div class="v4n-tabs" role="tablist" aria-label="커뮤니티 게시판 탭" data-i18n-aria="v4nTabsAria">
+        <button type="button" class="v4n-tab is-active" id="v4nTabComm" role="tab" aria-selected="true" aria-controls="v4nPaneComm" data-v4n-tab="comm"><span aria-hidden="true">💬</span> <span data-i18n="v4nTabComm">방문자 커뮤니티</span></button>
+        <button type="button" class="v4n-tab" id="v4nTabLost" role="tab" aria-selected="false" aria-controls="v4nPaneLost" tabindex="-1" data-v4n-tab="lost"><span aria-hidden="true">🧳</span> <span data-i18n="v4nTabLost">분실물 신고·습득</span></button>
+      </div>
+      <div class="v4n-authbar" aria-live="polite"><span id="v4nAuthTx"></span><span id="v4nAuthBtns" class="v4n-authbtns"></span></div>
+      <div class="v4n-pane" id="v4nPaneComm" role="tabpanel" aria-labelledby="v4nTabComm">
+        <div class="v4n-filters">
+          <div class="v4n-frow" role="group" aria-label="시·도 거르기" data-i18n-aria="v4nSidoAria"><span class="v4n-fl" data-i18n="v4nSido">시·도</span><div class="v4n-chips" id="v4nCommSido"></div></div>
+          <div class="v4n-frow" role="group" aria-label="카테고리 거르기" data-i18n-aria="v4nCatAria"><span class="v4n-fl" data-i18n="v4nCat">카테고리</span><div class="v4n-chips" id="v4nCommCat"></div></div>
+          <div class="v4n-search">
+            <input type="search" id="v4nCommQ" class="v4n-inp" placeholder="제목·내용·닉네임 검색" aria-label="제목·내용·닉네임 검색" data-i18n-ph="v4nSearchPh" data-i18n-aria="v4nSearchPh" autocomplete="off">
+            <button type="button" class="btn ghost sm" id="v4nCommSearchBtn" data-i18n="searchGo">검색</button>
+            <button type="button" class="btn cta sm" id="v4nCommWrite" data-v4n-write="comm"><span data-i18n="v4nWrite">✏️ 글쓰기</span></button>
+          </div>
+        </div>
+        <p class="v4n-status" id="v4nCommStatus" role="status" aria-live="polite"></p>
+        <div class="v4n-list" id="v4nCommList"></div>
+      </div>
+      <div class="v4n-pane" id="v4nPaneLost" role="tabpanel" aria-labelledby="v4nTabLost" hidden>
+        <div class="v4n-filters">
+          <div class="v4n-frow" role="group" aria-label="분실·습득 구분 거르기" data-i18n-aria="v4nKind"><span class="v4n-fl" data-i18n="v4nKind">구분</span><div class="v4n-chips" id="v4nLostKind"></div></div>
+          <div class="v4n-frow" role="group" aria-label="해결 상태 거르기" data-i18n-aria="v4nStatusL"><span class="v4n-fl" data-i18n="v4nStatusL">상태</span><div class="v4n-chips" id="v4nLostStatus"></div></div>
+          <div class="v4n-frow" role="group" aria-label="시·도 거르기" data-i18n-aria="v4nSidoAria"><span class="v4n-fl" data-i18n="v4nSido">시·도</span><div class="v4n-chips" id="v4nLostSido"></div></div>
+          <div class="v4n-search"><button type="button" class="btn cta sm" id="v4nLostWrite" data-v4n-write="lost"><span data-i18n="v4nLostWrite">✏️ 분실·습득 글쓰기</span></button></div>
+        </div>
+        <p class="v4n-note" data-i18n="v4nLostSearchNote">🔒 전화번호·주민번호 등 민감한 개인정보는 글에 직접 적지 마세요. 연락은 오픈채팅·이메일 힌트처럼 공개해도 되는 방법만 적어 주세요.</p>
+        <p class="v4n-status" id="v4nLostStatusTx" role="status" aria-live="polite"></p>
+        <div class="v4n-list" id="v4nLostList"></div>
+      </div>
+    </section>
   </section>
 
   <!-- ═══ 선택한 시·도 ═══ -->
@@ -564,6 +602,17 @@
         </ul>
       </div>
 
+      <!-- v4n: 시·도 화면에서 커뮤니티·분실물·저장·내 제보 진입 -->
+      <section class="card v4n-region-entry" id="v4nRegionEntry" aria-labelledby="v4nRegionEntryT">
+        <h2 class="v4n-entry-t" id="v4nRegionEntryT" data-i18n="v4nRegionEntryT">이 시·도 여행 이야기 · 내 계정</h2>
+        <div class="v4n-entry-btns">
+          <button type="button" class="btn ghost sm" data-v4n-go="comm" data-i18n="v4nGoComm">💬 이 시·도 커뮤니티</button>
+          <button type="button" class="btn ghost sm" data-v4n-go="lost" data-i18n="v4nGoLost">🧳 분실물 신고·습득</button>
+          <button type="button" class="btn ghost sm" data-v4n-open="saved" data-i18n="v4nSavedTitle">📂 내 저장 일정</button>
+          <button type="button" class="btn ghost sm" data-v4n-open="myreports" data-i18n="v4nMyReports">📋 내 정보 제보</button>
+        </div>
+      </section>
+
       <!-- v4i ① 시·도 페이지: 여행 혜택 및 업체 제휴 (접기/펼침) -->
       <section class="benefits card" id="regionBenefits" data-open="0" aria-labelledby="regionBenefitsTitle"></section>
     </div>
@@ -584,8 +633,8 @@
       <a class="sns-btn" data-sns="instagram" id="footIg" href="https://www.instagram.com/explore/tags/%EC%A0%84%EA%B5%AD%EB%8F%84%EC%B0%A9/" target="_blank" rel="noopener"><svg class="sns-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-ig"/></svg><span data-i18n="snsIg">인스타그램</span></a>
       <button id="partnerOpen" class="btn ghost sm" type="button"><span aria-hidden="true">🏢</span> <span data-i18n="partnerBtn">입점·제휴 신청</span></button>
     </div>
-    <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다. 방문 통계는 Google Analytics 익명 통계로만 수집됩니다.</p>
-    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4m · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12</p>
+    <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다. 방문 통계는 Google Analytics 익명 통계로만 수집됩니다. 회원 이메일·닉네임과 게시글·댓글·분실물·정보 오류 제보·저장 일정은 Supabase(서울 리전)에 보관되며, 비밀번호는 저장하지 않습니다.</p>
+    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4n · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase)</p>
   </div>
 </footer>
 
@@ -649,6 +698,9 @@
       </div>
       <h3 class="admin-h"><span data-i18n="adminInbox">입점 신청 접수함</span> <span class="cnt" id="inboxCount">0</span></h3>
       <div id="adminInbox" class="inbox"></div>
+      <h3 class="admin-h"><span aria-hidden="true">🛡️</span> <span data-i18n="v4nAdminReports">정보 오류 제보 관리</span></h3>
+      <p class="muted small" data-i18n="v4nAdminNoteSub">관리자 잠금 + Supabase 관리자(role=admin) 이중 확인</p>
+      <div id="v4nAdminBody" class="v4n-adm-body"></div>
       <div class="row admin-foot">
         <button id="adminLogout" class="btn ghost sm" type="button" data-i18n="logout">잠그기</button>
         <button id="adminClearInbox" class="btn ghost sm" type="button" data-i18n="clearInbox">접수함 비우기</button>
@@ -740,6 +792,11 @@
         <div class="row">
           <button type="button" class="btn ghost sm" data-menu="partner" data-i18n="tilePartner">🏢 업체 입점·제휴</button>
           <button type="button" class="btn ghost sm" data-menu="inquiry" data-i18n="cardEdit">✏️ 정보 수정·폐업 제보</button>
+          <button type="button" class="btn ghost sm" data-menu="community" data-i18n="v4nTabComm">💬 방문자 커뮤니티</button>
+          <button type="button" class="btn ghost sm" data-menu="lostfound" data-i18n="v4nTabLost">🧳 분실물 신고·습득</button>
+          <button type="button" class="btn ghost sm" data-menu="saved" data-i18n="v4nSavedTitle">📂 내 저장 일정</button>
+          <button type="button" class="btn ghost sm" data-menu="myreports" data-i18n="v4nMyReports">📋 내 정보 제보</button>
+          <button type="button" class="btn ghost sm" data-menu="account" data-i18n="v4nAccount">👤 내 계정</button>
           <button type="button" class="btn ghost sm" data-menu="transit" id="menuTransitBtn" data-i18n="transitGuideBtn">🚆 대중교통 가이드</button>
           <button type="button" class="btn ghost sm" data-menu="hub" data-i18n="backHub">17개 시·도 선택</button>
           <button type="button" class="btn ghost sm" data-menu="admin" id="adminBtn" data-i18n="adminTitle">🔒 관리자 잠금</button>
@@ -759,9 +816,175 @@
   </div>
 </div>
 
+<!-- ═══ v4n: 회원 로그인 · 회원가입 · 비밀번호 재설정 ═══ -->
+<div id="v4nAuthModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="v4nAuthTitle">
+  <div class="modal-back" data-close="v4nAuthModal"></div>
+  <div class="modal-panel">
+    <button class="modal-x" type="button" data-close="v4nAuthModal" aria-label="닫기" data-i18n-aria="close">✕</button>
+    <h2 id="v4nAuthTitle" class="modal-h">👤 로그인 · 회원가입</h2>
+    <div class="v4n-authmode" id="v4nAuthModes" role="tablist" aria-label="로그인 또는 회원가입" data-i18n-aria="v4nAuthModesAria">
+      <button type="button" class="v4n-authmtab is-active" id="v4nModeLogin" role="tab" aria-selected="true" data-v4n-authtab="login" data-i18n="v4nLogin">로그인</button>
+      <button type="button" class="v4n-authmtab" id="v4nModeSignup" role="tab" aria-selected="false" data-v4n-authtab="signup" data-i18n="v4nSignup">회원가입</button>
+    </div>
+    <form id="v4nLoginForm" class="v4n-form" novalidate>
+      <label class="v4n-lb" for="v4nLoginEmail" data-i18n="v4nEmail">이메일</label>
+      <input class="v4n-inp" type="email" id="v4nLoginEmail" autocomplete="email" inputmode="email" placeholder="you@example.com">
+      <label class="v4n-lb" for="v4nLoginPw" data-i18n="v4nPw">비밀번호</label>
+      <div class="v4n-pw"><input class="v4n-inp" type="password" id="v4nLoginPw" autocomplete="current-password" placeholder="8자 이상" data-i18n-ph="v4nPwPh"><button type="button" class="v4n-eye" data-v4n-eye="v4nLoginPw" aria-pressed="false" aria-label="비밀번호 보이기" data-i18n-aria="v4nPwShow">👁️</button></div>
+      <label class="v4n-keep"><input type="checkbox" id="v4nKeepLogin" checked><span data-i18n="v4nKeep">로그인 상태 유지</span></label>
+      <p class="v4n-hint" data-i18n="v4nKeepHint">체크 해제 시 브라우저를 닫으면 자동 로그아웃돼요 (비밀번호는 저장하지 않아요)</p>
+      <button class="btn cta full" type="submit" id="v4nLoginSubmit" data-i18n="v4nLogin">로그인</button>
+      <button class="v4n-linkbtn" type="button" id="v4nForgotBtn" data-i18n="v4nForgot">비밀번호를 잊으셨어요?</button>
+    </form>
+    <form id="v4nSignupForm" class="v4n-form" novalidate hidden>
+      <label class="v4n-lb" for="v4nSignEmail" data-i18n="v4nEmail">이메일</label>
+      <input class="v4n-inp" type="email" id="v4nSignEmail" autocomplete="email" inputmode="email" placeholder="you@example.com">
+      <label class="v4n-lb" for="v4nSignNick" data-i18n="v4nNick">닉네임 (1~20자)</label>
+      <input class="v4n-inp" type="text" id="v4nSignNick" autocomplete="nickname" maxlength="20" placeholder="게시판에 표시될 이름" data-i18n-ph="v4nNickPh">
+      <label class="v4n-lb" for="v4nSignPw" data-i18n="v4nPw8">비밀번호 (8자 이상)</label>
+      <div class="v4n-pw"><input class="v4n-inp" type="password" id="v4nSignPw" autocomplete="new-password" placeholder="8자 이상" data-i18n-ph="v4nPwPh"><button type="button" class="v4n-eye" data-v4n-eye="v4nSignPw" aria-pressed="false" aria-label="비밀번호 보이기" data-i18n-aria="v4nPwShow">👁️</button></div>
+      <label class="v4n-lb" for="v4nSignPw2" data-i18n="v4nPw2">비밀번호 확인</label>
+      <div class="v4n-pw"><input class="v4n-inp" type="password" id="v4nSignPw2" autocomplete="new-password"><button type="button" class="v4n-eye" data-v4n-eye="v4nSignPw2" aria-pressed="false" aria-label="비밀번호 보이기" data-i18n-aria="v4nPwShow">👁️</button></div>
+      <label class="v4n-keep"><input type="checkbox" id="v4nKeepSignup" checked><span data-i18n="v4nKeep">로그인 상태 유지</span></label>
+      <p class="v4n-hint" data-i18n="v4nKeepHint">체크 해제 시 브라우저를 닫으면 자동 로그아웃돼요 (비밀번호는 저장하지 않아요)</p>
+      <button class="btn cta full" type="submit" id="v4nSignupSubmit" data-i18n="v4nSignup">회원가입</button>
+      <p class="v4n-hint" data-i18n="v4nSignHint">가입 확인 이메일이 발송됩니다 — 메일의 링크를 누르면 가입이 완료돼요.</p>
+    </form>
+    <form id="v4nProfileForm" class="v4n-form" novalidate hidden>
+      <label class="v4n-lb" for="v4nProfNick" data-i18n="v4nNewNick">새 닉네임 (1~20자)</label>
+      <input class="v4n-inp" type="text" id="v4nProfNick" maxlength="20" autocomplete="nickname" placeholder="게시판에 표시될 이름" data-i18n-ph="v4nNickPh">
+      <button class="btn cta full" type="submit" id="v4nProfSave" data-i18n="save">저장</button>
+    </form>
+    <form id="v4nRecForm" class="v4n-form" novalidate hidden>
+      <p class="v4n-hint" data-i18n="v4nRecHint">새 비밀번호를 정해 주세요 — 8자 이상이면 돼요.</p>
+      <label class="v4n-lb" for="v4nRecPw" data-i18n="v4nPw8">비밀번호 (8자 이상)</label>
+      <div class="v4n-pw"><input class="v4n-inp" type="password" id="v4nRecPw" autocomplete="new-password" placeholder="8자 이상" data-i18n-ph="v4nPwPh"><button type="button" class="v4n-eye" data-v4n-eye="v4nRecPw" aria-pressed="false" aria-label="비밀번호 보이기" data-i18n-aria="v4nPwShow">👁️</button></div>
+      <label class="v4n-lb" for="v4nRecPw2" data-i18n="v4nPw2">비밀번호 확인</label>
+      <div class="v4n-pw"><input class="v4n-inp" type="password" id="v4nRecPw2" autocomplete="new-password"><button type="button" class="v4n-eye" data-v4n-eye="v4nRecPw2" aria-pressed="false" aria-label="비밀번호 보이기" data-i18n-aria="v4nPwShow">👁️</button></div>
+      <button class="btn cta full" type="submit" id="v4nRecSubmit" data-i18n="v4nPwChange">비밀번호 변경</button>
+    </form>
+    <p class="v4n-msg" id="v4nAuthMsg" role="status" aria-live="polite"></p>
+    <div class="v4n-authlinks">
+      <button type="button" class="btn ghost sm" data-v4n-open="saved" data-i18n="v4nSavedTitle">📂 내 저장 일정</button>
+      <button type="button" class="btn ghost sm" data-v4n-open="myreports" data-i18n="v4nMyReports">📋 내 정보 제보</button>
+    </div>
+    <p class="v4n-hint" data-i18n="v4nAuthNote">이메일 로그인 운영 중 · 소셜 로그인(Google·카카오) 추가 예정</p>
+  </div>
+</div>
+
+<!-- ═══ v4n: 글쓰기·수정 ═══ -->
+<div id="v4nWriteModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="v4nWriteTitle">
+  <div class="modal-back" data-close="v4nWriteModal"></div>
+  <div class="modal-panel">
+    <button class="modal-x" type="button" data-close="v4nWriteModal" aria-label="닫기" data-i18n-aria="close">✕</button>
+    <h2 id="v4nWriteTitle" class="modal-h">커뮤니티 글쓰기</h2>
+    <form id="v4nWriteForm" class="v4n-form" novalidate>
+      <p class="v4n-hint" id="v4nWriteNick"></p>
+      <div id="v4nWComm">
+        <label class="v4n-lb" for="v4nWSido" data-i18n="v4nSido">시·도</label>
+        <select class="v4n-inp" id="v4nWSido"></select>
+        <label class="v4n-lb" for="v4nWCat" data-i18n="v4nCat">카테고리</label>
+        <select class="v4n-inp" id="v4nWCat"></select>
+        <label class="v4n-lb" for="v4nWTitle" data-i18n="v4nTitle">제목</label>
+        <input class="v4n-inp" type="text" id="v4nWTitle" maxlength="120" placeholder="제목을 입력해 주세요 (1~120자)" data-i18n-ph="v4nTitlePh">
+        <label class="v4n-lb" for="v4nWBody" data-i18n="v4nBody">내용</label>
+        <textarea class="v4n-inp" id="v4nWBody" rows="5" maxlength="5000" placeholder="내용을 입력해 주세요 (1~5000자)" data-i18n-ph="v4nBodyPh"></textarea>
+      </div>
+      <div id="v4nWLost" hidden>
+        <span class="v4n-lb" data-i18n="v4nKind">구분</span>
+        <div class="v4n-chips" id="v4nWKind" role="group" aria-label="분실·습득 구분" data-i18n-aria="v4nKind">
+          <button type="button" class="v4n-chip" aria-pressed="true" data-v4n-kind="lost" data-i18n="v4nLost">분실 신고</button>
+          <button type="button" class="v4n-chip" aria-pressed="false" data-v4n-kind="found" data-i18n="v4nFound">습득 신고</button>
+        </div>
+        <input type="hidden" id="v4nWKindVal" value="lost">
+        <label class="v4n-lb" for="v4nWLostSido" data-i18n="v4nSido">시·도</label>
+        <select class="v4n-inp" id="v4nWLostSido"></select>
+        <label class="v4n-lb" for="v4nWPlace" data-i18n="v4nPlace">장소</label>
+        <input class="v4n-inp" type="text" id="v4nWPlace" maxlength="120" placeholder="예: 해운대해수욕장 벤치" data-i18n-ph="v4nPlacePh">
+        <label class="v4n-lb" for="v4nWItem" data-i18n="v4nItem">물건 이름</label>
+        <input class="v4n-inp" type="text" id="v4nWItem" maxlength="80" placeholder="예: 검은색 지갑" data-i18n-ph="v4nItemPh">
+        <label class="v4n-lb" for="v4nWDate" data-i18n="v4nDate">날짜 (선택)</label>
+        <input class="v4n-inp" type="date" id="v4nWDate">
+        <label class="v4n-lb" for="v4nWDesc" data-i18n="v4nDesc">상세 설명</label>
+        <textarea class="v4n-inp" id="v4nWDesc" rows="4" maxlength="3000" placeholder="잃어버린·주운 상황을 적어 주세요" data-i18n-ph="v4nDescPh"></textarea>
+        <label class="v4n-lb" for="v4nWContact" data-i18n="v4nContact">연락 힌트 (선택 · 오픈채팅·이메일 등)</label>
+        <input class="v4n-inp" type="text" id="v4nWContact" maxlength="200" placeholder="예: 오픈채팅 'v4n 분실물' 검색" data-i18n-ph="v4nContactPh">
+        <p class="v4n-note" data-i18n="v4nLostSearchNote">🔒 전화번호·주민번호 등 민감한 개인정보는 글에 직접 적지 마세요. 연락은 오픈채팅·이메일 힌트처럼 공개해도 되는 방법만 적어 주세요.</p>
+      </div>
+      <div class="hp-field v4n-hp" aria-hidden="true"><label><span>Website</span><input id="v4nWWebsite" name="hp_site" type="text" tabindex="-1" autocomplete="off" placeholder="https://"></label></div>
+      <p class="v4n-msg" id="v4nWriteMsg" role="status" aria-live="polite"></p>
+      <div class="v4n-row">
+        <button class="btn cta sm" type="submit" id="v4nWriteSave" data-i18n="v4nSaveBtn">등록</button>
+        <button class="btn ghost sm" type="button" data-close="v4nWriteModal" data-i18n="v4nCancel">취소</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ═══ v4n: 글 상세 · 댓글 ═══ -->
+<div id="v4nDetailModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="v4nDetailTitle">
+  <div class="modal-back" data-close="v4nDetailModal"></div>
+  <div class="modal-panel">
+    <button class="modal-x" type="button" data-close="v4nDetailModal" aria-label="닫기" data-i18n-aria="close">✕</button>
+    <h2 id="v4nDetailTitle" class="modal-h">커뮤니티 글 상세</h2>
+    <div id="v4nDetailBody" class="v4n-detail-body"></div>
+  </div>
+</div>
+
+<!-- ═══ v4n: 정보 오류 제보 ═══ -->
+<div id="v4nReportModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="v4nRepTitle">
+  <div class="modal-back" data-close="v4nReportModal"></div>
+  <div class="modal-panel">
+    <button class="modal-x" type="button" data-close="v4nReportModal" aria-label="닫기" data-i18n-aria="close">✕</button>
+    <h2 id="v4nRepTitle" class="modal-h" data-i18n="v4nReportTitle">🚩 정보 오류 제보</h2>
+    <p class="v4n-rep-place" id="v4nRepPlace"></p>
+    <div class="v4n-gate" id="v4nRepGate" hidden>
+      <p data-i18n="v4nReportGate">로그인 후 제보할 수 있어요.</p>
+      <button type="button" class="btn cta sm" data-v4n-act="login" data-i18n="v4nLoginSignup">로그인 / 회원가입</button>
+    </div>
+    <form id="v4nRepForm" class="v4n-form" novalidate>
+      <span class="v4n-lb" data-i18n="v4nReportAsk">어떤 정보가 잘못됐나요?</span>
+      <div class="v4n-chips" id="v4nRepCats" role="group" aria-label="제보 항목" data-i18n-aria="v4nReportCatAria"></div>
+      <span class="v4n-lb" data-i18n="v4nReportCur">현재 표시된 내용</span>
+      <p class="v4n-cur" id="v4nRepCur"></p>
+      <label class="v4n-lb" for="v4nRepSuggested" data-i18n="v4nReportSuggest">수정 제안 내용 (필수 · 2~500자)</label>
+      <textarea class="v4n-inp" id="v4nRepSuggested" rows="3" maxlength="500" placeholder="예: 평일 09:00~18:00, 월요일 휴무" data-i18n-ph="v4nReportSuggestPh"></textarea>
+      <label class="v4n-lb" for="v4nRepSource" data-i18n="v4nReportSource">근거 링크 (선택 · 공식 홈페이지 등)</label>
+      <input class="v4n-inp" type="url" id="v4nRepSource" inputmode="url" maxlength="500" placeholder="https://example.com">
+      <div class="hp-field v4n-hp" aria-hidden="true"><input id="v4nRepHp" name="hp_site2" type="text" tabindex="-1" autocomplete="off"></div>
+      <p class="v4n-msg" id="v4nRepMsg" role="status" aria-live="polite"></p>
+      <div class="v4n-row">
+        <button class="btn cta sm" type="submit" id="v4nRepSend" data-i18n="v4nSubmit">제보 제출</button>
+        <button class="btn ghost sm" type="button" data-close="v4nReportModal" data-i18n="v4nCancel">취소</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ═══ v4n: 내 정보 제보 ═══ -->
+<div id="v4nMyReportsModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="v4nMyTitle">
+  <div class="modal-back" data-close="v4nMyReportsModal"></div>
+  <div class="modal-panel">
+    <button class="modal-x" type="button" data-close="v4nMyReportsModal" aria-label="닫기" data-i18n-aria="close">✕</button>
+    <h2 id="v4nMyTitle" class="modal-h" data-i18n="v4nMyReports">📋 내 정보 제보</h2>
+    <div id="v4nMyBody" class="v4n-list" aria-live="polite"></div>
+  </div>
+</div>
+
+<!-- ═══ v4n: 내 저장 일정 ═══ -->
+<div id="v4nSavedModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="v4nSavedTitle">
+  <div class="modal-back" data-close="v4nSavedModal"></div>
+  <div class="modal-panel">
+    <button class="modal-x" type="button" data-close="v4nSavedModal" aria-label="닫기" data-i18n-aria="close">✕</button>
+    <h2 id="v4nSavedTitle" class="modal-h" data-i18n="v4nSavedTitle">📂 내 저장 일정</h2>
+    <div id="v4nSavedBody" class="v4n-list" aria-live="polite"></div>
+    <p class="v4n-hint" data-i18n="v4nSavedNote">이 일정을 내 계정에 저장하면 다른 기기에서도 📂 내 저장 일정에서 불러올 수 있어요.</p>
+  </div>
+</div>
+
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <button id="toTop" class="to-top" type="button" aria-label="맨 위로" data-i18n-aria="toTopAria" hidden>↑</button>
 
-<script src="assets/app.js?v=4m"></script>
+<script src="assets/app.js?v=4n"></script>
 </body>
 </html>
