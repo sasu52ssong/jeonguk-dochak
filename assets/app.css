@@ -1436,3 +1436,24 @@ html[data-theme="dark"] .v4n-linkbtn.is-del, html[data-theme="dark"] .v4n-danger
   .v4n-fl { padding-top: 0; }
   .v4n-kv > div { grid-template-columns: 70px minmax(0, 1fr); }
 }
+
+/* ═══════════════════════════════════════════════════════════
+   v4o — 운영자 공식 글 배지(✅ 공식) · 글 좋아요(👍) 버튼
+   ═══════════════════════════════════════════════════════════ */
+.v4n-tag-off { border-color: var(--teal); background: color-mix(in srgb, var(--teal) 16%, transparent); color: var(--teal-tx); font-family: var(--round); }
+.v4n-card-ft { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 8px; min-width: 0; }
+.v4n-card-ft .v4n-card-m { min-width: 0; overflow-wrap: anywhere; }
+.v4n-like { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 3px; min-height: 36px; min-width: 44px; padding: 4px 10px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--card); color: var(--ink); font: inherit; font-family: var(--round); font-size: 12.5px; line-height: 1.2; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.v4n-like:hover { border-color: var(--teal); }
+.v4n-like:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.v4n-like.is-on { border-color: var(--teal); background: color-mix(in srgb, var(--teal) 24%, var(--card)); color: var(--ink); }
+.v4n-like[disabled] { opacity: .55; cursor: progress; }
+.v4n-like-n { font-family: var(--num); font-weight: 700; font-size: 12.5px; }
+.v4n-like-lg { min-height: 42px; font-size: 13.5px; padding: 6px 14px; }
+.v4n-likebar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 2px 0 0; }
+html[data-theme="dark"] .v4n-tag-off { background: color-mix(in srgb, var(--teal) 26%, transparent); }
+html[data-theme="dark"] .v4n-like.is-on { background: color-mix(in srgb, var(--teal) 34%, var(--card)); }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) .v4n-tag-off { background: color-mix(in srgb, var(--teal) 26%, transparent); }
+  html:not([data-theme="light"]) .v4n-like.is-on { background: color-mix(in srgb, var(--teal) 34%, var(--card)); }
+}

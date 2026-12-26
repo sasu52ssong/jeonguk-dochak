@@ -428,7 +428,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v4n · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase)', 'Jeonguk Dochak v4n · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026 · member sign-in · community · lost & found · info error reports · saved plans (Supabase)', '全国到着 v4n・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12 · 会員ログイン・コミュニティ・落とし物・情報誤り報告・日程保存（Supabase）', '全国到达 v4n · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12 · 会员登录·社区·失物招领·信息错误报告·行程保存(Supabase)'],
+    footMeta: ['전국도착 v4o · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase)', 'Jeonguk Dochak v4o · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026 · member sign-in · community · lost & found · info error reports · saved plans (Supabase)', '全国到着 v4o・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12 · 会員ログイン・コミュニティ・落とし物・情報誤り報告・日程保存（Supabase）', '全国到达 v4o · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12 · 会员登录·社区·失物招领·信息错误报告·行程保存(Supabase)'],
     /* ── v4e: 강원도착 v47처럼 맞춘 첫 화면·지도·동선·상태 스트립·글씨 크기 ── */
     stepSearch: ['통합 검색 & 여행 시작', 'Integrated search & trip start', '統合検索＆旅のスタート', '综合搜索 & 开始旅行'],
     hubSearchPh: ['시·도·지역·별칭 검색', 'Search regions · cities · nicknames', '市・道・地域・ニックネーム検索', '搜索市·道·地区·昵称'],
@@ -859,7 +859,16 @@
     v4nCloseAria: ['닫기', 'Close', '閉じる', '关闭'],
     v4nTabItinShort: ['맞춤 일정', 'Itinerary', 'おまかせ日程', '定制行程'],
     v4nPwShow: ['비밀번호 보이기', 'Show password', 'パスワードを表示', '显示密码'],
-    v4nPwHide: ['비밀번호 숨기기', 'Hide password', 'パスワードを隠す', '隐藏密码']
+    v4nPwHide: ['비밀번호 숨기기', 'Hide password', 'パスワードを隠す', '隐藏密码'],
+    /* ── v4o: 운영자 공식 글 배지 · 글 좋아요 ── */
+    v4nOfficial: ['공식', 'Official', '公式', '官方'],
+    v4nOfficialAria: ['운영자 공식 글', 'Official guide by the operator', '運営者の公式投稿', '运营者官方帖子'],
+    v4nLike: ['좋아요', 'Like', 'いいね', '点赞'],
+    v4nLikeAria: ['좋아요 {0}개', 'Like · {0}', 'いいね {0}件', '点赞 {0}'],
+    v4nLikeLogin: ['좋아요는 로그인 후 누를 수 있어요.', 'Sign in to like a post.', 'いいねはログイン後に押せます。', '登录后才能点赞。'],
+    v4nLikeOk: ['좋아요를 눌렀어요.', 'Liked.', 'いいねしました。', '已点赞。'],
+    v4nLikeOff: ['좋아요를 취소했어요.', 'Like removed.', 'いいねを取り消しました。', '已取消点赞。'],
+    v4nLikeCd: ['너무 빨라요 — 잠시 후 다시 눌러 주세요.', 'Too fast — try again in a moment.', '速すぎます — 少し待ってから押してください。', '太快了 — 请稍后再点。']
   };
   function t(key) {
     var row = T[key];
@@ -5241,7 +5250,7 @@
   function v4jBuildIcs(kind) {
     var stops = v4jStops(kind); if (!stops.length) return '';
     var base = v4jBaseDate();
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4n//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4o//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
       'X-WR-CALNAME:' + v4jIcsEsc(t('v4jIcsCal', base)), 'X-WR-TIMEZONE:Asia/Seoul',
       'BEGIN:VTIMEZONE', 'TZID:Asia/Seoul', 'BEGIN:STANDARD', 'DTSTART:19700101T000000', 'TZOFFSETFROM:+0900', 'TZOFFSETTO:+0900', 'TZNAME:KST', 'END:STANDARD', 'END:VTIMEZONE'];
     var stamp = v4jStamp(), n = 0;
@@ -5384,6 +5393,7 @@
     tab: 'comm', offline: false, busy: {}, delConfirm: '', pendingSave: null, ov: {}, recReturn: null,
     detail: null, comments: [], cState: '', write: null,
     report: { pid: '', cat: 'hours', after: '' },
+    likes: {}, likeBusy: {}, likeCd: {},
     comm: { sido: '전체', cat: '전체', q: '', on: false, loading: false, err: '', list: [] },
     lost: { kind: '전체', status: '전체', sido: '전체', on: false, loading: false, err: '', list: [] },
     my: { on: false, loading: false, err: '', list: [] },
@@ -5587,12 +5597,71 @@
   }
   function v4nStateErr(e) { return e && e.offline ? 'v4nOffline' : 'v4nErrLoad'; }
 
+  /* ── v4o: 운영자 공식 글 배지 · 글 좋아요 (jk_post_reactions kind=like · jk_posts.like_count) ── */
+  function v4nOfficialTagHTML() {
+    return '<span class="v4n-tag v4n-tag-off" data-v4n-official="1" title="' + esc(t('v4nOfficialAria')) + '">✅ ' + esc(t('v4nOfficial')) + '</span>';
+  }
+  function v4nLikeBtnHTML(pid, cnt, big) {
+    var on = !!V4N.likes[pid], busy = !!V4N.likeBusy[pid];
+    var n = Math.max(0, Number(cnt) || 0);
+    return '<button type="button" class="v4n-like' + (big ? ' v4n-like-lg' : '') + (on ? ' is-on' : '') + '" data-v4n-like="' + esc(pid) + '" aria-pressed="' + (on ? 'true' : 'false') + '" aria-label="' + esc(t('v4nLikeAria', n)) + '"' + (busy ? ' disabled aria-busy="true"' : '') + '>' +
+      '<span class="v4n-like-ic" aria-hidden="true">👍</span>' + (big ? ' <span class="v4n-like-t">' + esc(t('v4nLike')) + '</span>' : '') + ' <b class="v4n-like-n">' + n + '</b></button>';
+  }
+  function v4nRerenderLikeUI() {
+    if (V4N.comm.on) v4nRenderComm();
+    if (V4N.detail && V4N.detail.type === 'comm') {
+      var b = v4nEl('v4nDetailBody');
+      if (b && !(v4nEl('v4nDetailModal') || {}).hidden) v4nRenderDetail();
+    }
+  }
+  function v4nLoadLikes() {
+    if (!V4N.user) { V4N.likes = {}; return Promise.resolve(); }
+    var uid = v4nUid();
+    return v4nRest('GET', 'jk_post_reactions?select=post_id,kind&user_id=eq.' + encodeURIComponent(uid) + '&kind=eq.like&limit=1000').then(function (r) {
+      if (!r.ok || !Array.isArray(r.data)) return;
+      var m = {};
+      r.data.forEach(function (x) { if (x && x.post_id) m[x.post_id] = 1; });
+      V4N.likes = m;
+      v4nRerenderLikeUI();
+    }).catch(function () {});
+  }
+  function v4nToggleLike(pid) {
+    if (!pid) return;
+    if (!V4N.user) { toast(t('v4nLikeLogin')); v4nOpenAuth('login'); return; }
+    if (V4N.likeBusy[pid]) { toast(t('v4nSending')); return; }
+    if (V4N.likeCd[pid] && Date.now() - V4N.likeCd[pid] < 500) { toast(t('v4nLikeCd')); return; }
+    var p = v4nFindPost('comm', pid);
+    if (!p) return;
+    var on = !!V4N.likes[pid], uid = v4nUid();
+    V4N.likeBusy[pid] = true; v4nRerenderLikeUI();
+    var q = on
+      ? v4nRest('DELETE', 'jk_post_reactions?post_id=eq.' + encodeURIComponent(pid) + '&user_id=eq.' + encodeURIComponent(uid) + '&kind=eq.like', null, 'return=representation')
+      : v4nRest('POST', 'jk_post_reactions?select=post_id', { post_id: pid, user_id: uid, kind: 'like' }, 'return=representation');
+    q.then(function (r) {
+      var dup = !on && r.status === 409;
+      if (!r.ok && !dup) { V4N.likeBusy[pid] = false; v4nRerenderLikeUI(); toast(t(v4nErrKey(r))); return null; }
+      if (dup) V4N.likes[pid] = 1; else if (on) delete V4N.likes[pid]; else V4N.likes[pid] = 1;
+      V4N.likeCd[pid] = Date.now();
+      var delta = on ? -1 : (dup ? 0 : 1);
+      return v4nRest('GET', 'jk_posts?select=id,like_count&id=eq.' + encodeURIComponent(pid)).then(function (r2) {
+        var row = r2 && r2.data && r2.data[0];
+        if (row && typeof row.like_count === 'number') p.like_count = row.like_count;
+        else p.like_count = Math.max(0, (Number(p.like_count) || 0) + delta);
+      }).catch(function () { p.like_count = Math.max(0, (Number(p.like_count) || 0) + delta); }).then(function () {
+        V4N.likeBusy[pid] = false; v4nRerenderLikeUI();
+        toast(t(on ? 'v4nLikeOff' : 'v4nLikeOk'));
+      });
+    }).catch(function (e) {
+      V4N.likeBusy[pid] = false; v4nRerenderLikeUI(); v4nErrToast(e);
+    });
+  }
   function v4nLoadComm() {
     V4N.comm.on = true; V4N.comm.loading = true; V4N.comm.err = ''; v4nRenderComm();
-    return v4nRest('GET', 'jk_posts?select=id,author_id,author_nick,sido,category,title,body,hidden,created_at,updated_at&order=created_at.desc&limit=200').then(function (r) {
+    return v4nRest('GET', 'jk_posts?select=id,author_id,author_nick,sido,category,title,body,hidden,official,like_count,created_at,updated_at&order=official.desc,created_at.desc&limit=200').then(function (r) {
       V4N.comm.loading = false;
       if (!r.ok || r.error) V4N.comm.err = v4nErrKey(r); else V4N.comm.list = (Array.isArray(r.data) ? r.data : []);
       v4nRenderComm();
+      if (V4N.user) v4nLoadLikes();
     }).catch(function (e) { V4N.comm.loading = false; V4N.comm.err = v4nStateErr(e); v4nRenderComm(); });
   }
   function v4nLoadLost() {
@@ -5625,13 +5694,13 @@
     }
     list.setAttribute('data-v4n-state', 'ok');
     list.innerHTML = arr.map(function (p) {
-      return '<button type="button" class="v4n-card" data-v4n-open="comm:' + esc(p.id) + '">' +
-        '<span class="v4n-card-hd"><span class="v4n-tag v4n-tag-cat">' + esc(v4nCatLabel(p.category)) + '</span>' +
+      return '<div class="v4n-card" role="button" tabindex="0" data-v4n-open="comm:' + esc(p.id) + '" aria-label="' + esc(p.title) + '">' +
+        '<span class="v4n-card-hd">' + (p.official ? v4nOfficialTagHTML() : '') + '<span class="v4n-tag v4n-tag-cat">' + esc(v4nCatLabel(p.category)) + '</span>' +
         '<span class="v4n-tag">' + esc(v4nSidoLabel(p.sido)) + '</span>' +
         (p.hidden ? '<span class="v4n-tag v4n-tag-hid">' + esc(t('v4nHidden')) + '</span>' : '') + '</span>' +
         '<span class="v4n-card-t">' + esc(p.title) + '</span>' +
         '<span class="v4n-card-b">' + esc(v4nCut(p.body, 90)) + '</span>' +
-        '<span class="v4n-card-m">' + esc(p.author_nick) + ' · ' + esc(v4nFmtDate(p.created_at)) + '</span></button>';
+        '<span class="v4n-card-ft"><span class="v4n-card-m">' + esc(p.author_nick) + ' · ' + esc(v4nFmtDate(p.created_at)) + '</span>' + v4nLikeBtnHTML(p.id, p.like_count, false) + '</span></div>';
     }).join('');
   }
   function v4nLostFiltered() {
@@ -5726,6 +5795,8 @@
   function v4nSetBtn(id, on, txtBusy, txtIdle) { var b = v4nEl(id); if (!b) return; b.disabled = !!on; b.textContent = on ? txtBusy : txtIdle; }
   function v4nAfterAuth() {
     return v4nRefreshProfile().then(function () {
+      V4N.likes = {}; V4N.likeBusy = {};
+      if (V4N.user) v4nLoadLikes();
       v4nRenderAuthBar(); v4nRerenderLists();
       if (v4nEl('v4nAdminBody')) v4nRenderAdmin(true);
       if (V4N.report.after === 'report' && V4N.report.pid && V4N.user) { V4N.report.after = ''; v4nOpenReport(V4N.report.pid); }
@@ -5805,6 +5876,7 @@
   }
   function v4nLocalSignOut() {
     V4N.sess = null; V4N.user = null; V4N.profile = null; V4N.detail = null; V4N.comments = [];
+    V4N.likes = {}; V4N.likeBusy = {}; V4N.likeCd = {};
     V4N.my = { on: false, loading: false, err: '', list: [] };
     V4N.adm = { on: false, loading: false, err: '', list: [], filter: 'pending', loaded: 0, del: '' };
     V4N.saved = { on: false, loading: false, err: '', list: [], editing: '', deleting: '' };
@@ -5966,10 +6038,11 @@
     if (!p) { box.innerHTML = '<p class="v4n-cnote">' + esc(t('v4nNotFound')) + '</p>'; return; }
     var mine = v4nIsMine(p.author_id), admin = v4nIsAdmin(), h = '', tp = V4N.detail.type;
     if (tp === 'comm') {
-      h += '<div class="v4n-mrow"><span class="v4n-tag v4n-tag-cat">' + esc(v4nCatLabel(p.category)) + '</span><span class="v4n-tag">' + esc(v4nSidoLabel(p.sido)) + '</span>' +
+      h += '<div class="v4n-mrow">' + (p.official ? v4nOfficialTagHTML() : '') + '<span class="v4n-tag v4n-tag-cat">' + esc(v4nCatLabel(p.category)) + '</span><span class="v4n-tag">' + esc(v4nSidoLabel(p.sido)) + '</span>' +
         (p.hidden ? '<span class="v4n-tag v4n-tag-hid">' + esc(t('v4nHidden')) + '</span>' : '') + '</div>';
       h += '<h3 class="v4n-dtitle">' + esc(p.title) + '</h3>';
       h += '<p class="v4n-dmeta">' + esc(p.author_nick) + ' · ' + esc(v4nFmtDate(p.created_at)) + (p.updated_at && p.updated_at !== p.created_at ? ' · ' + esc(t('v4nEditedTag')) : '') + '</p>';
+      h += '<div class="v4n-likebar">' + v4nLikeBtnHTML(p.id, p.like_count, true) + '</div>';
       h += '<div class="v4n-dbody">' + esc(p.body) + '</div>';
     } else {
       h += '<div class="v4n-mrow"><span class="v4n-tag ' + (p.kind === 'lost' ? 'v4n-tag-lost' : 'v4n-tag-found') + '">' + esc(v4nKindLabel(p.kind)) + '</span>' +
@@ -6523,6 +6596,7 @@
       var show = inp.type === 'password'; inp.type = show ? 'text' : 'password'; e.setAttribute('aria-pressed', show ? 'true' : 'false');
       e.setAttribute('aria-label', show ? t('v4nPwHide') : t('v4nPwShow')); return;
     }
+    if ((e = tg.closest('[data-v4n-like]'))) { ev.preventDefault(); ev.stopPropagation(); v4nToggleLike(e.getAttribute('data-v4n-like')); return; }
     if ((e = tg.closest('[data-v4n-open]'))) {
       ev.preventDefault(); var k0 = e.getAttribute('data-v4n-open');
       if (k0 === 'saved') { hideModal('v4nAuthModal'); v4nOpenSaved(); }
@@ -6597,6 +6671,10 @@
     } else if (ev.key === 'Enter' && ev.target && ev.target.id === 'v4nSavedEdit') {
       ev.preventDefault();
       var card = ev.target.closest('[data-v4n-sid]'); if (card) v4nSavedAct('rsave', card.getAttribute('data-v4n-sid'));
+    } else if ((ev.key === 'Enter' || ev.key === ' ') && ev.target && ev.target.getAttribute && ev.target.getAttribute('data-v4n-open') && ev.target.getAttribute('role') === 'button') {
+      ev.preventDefault();
+      var kk0 = String(ev.target.getAttribute('data-v4n-open')).split(':');
+      if (kk0[0] === 'comm' || kk0[0] === 'lost') v4nOpenDetail(kk0[0], kk0.slice(1).join(':'));
     }
   }, false);
 
@@ -6615,7 +6693,7 @@
     var rec = false;
     try { rec = v4nRecoveryFromUrl(); } catch (e0) {}
     if (v4nReadSess()) {
-      v4nRefreshProfile().then(function () { v4nRenderAuthBar(); v4nRerenderLists(); });
+      v4nRefreshProfile().then(function () { v4nRenderAuthBar(); v4nRerenderLists(); v4nLoadLikes(); });
     }
     if (!rec) { if (!V4N.comm.on) v4nLoadComm(); if (!V4N.lost.on) v4nLoadLost(); }
     v4nLoadOverrides();
@@ -6627,7 +6705,8 @@
     loadOverrides: v4nLoadOverrides, decorateCards: v4nDecorateCards, detailExtra: v4nDetailExtra,
     saveFrom: v4nSaveFrom, applyPlan: v4nApplyPlan, renderAdmin: v4nRenderAdmin, loadAdmin: v4nLoadAdmin,
     switchTab: v4nSwitchTab, goSection: v4nGoSection, onLang: v4nOnLang, refresh: function () { return v4nRefreshProfile().then(function () { v4nRenderAuthBar(); v4nRerenderLists(); }); },
-    saveBtnHTML: v4nSaveBtnHTML, sdoh: v4nSidoLabel
+    saveBtnHTML: v4nSaveBtnHTML, sdoh: v4nSidoLabel,
+    toggleLike: v4nToggleLike, loadLikes: v4nLoadLikes, likeBtnHTML: v4nLikeBtnHTML
   };
 
   /* ═══════════ 19. 부팅 ═══════════ */

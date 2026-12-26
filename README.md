@@ -1,4 +1,4 @@
-# 전국도착 (Jeonguk Dochak) — 대한민국 17개 시·도 통합 여행 허브 v4n
+# 전국도착 (Jeonguk Dochak) — 대한민국 17개 시·도 통합 여행 허브 v4o
 
 **대한민국 17개 시·도 여행을 한곳에서** — `강원도착` 수준으로 풀 상세화한 2.0 버전(v2)을 v3·v4로 다듬고, **v4b에서 전국 17개 시·도 데이터 로딩 안정성을 대수술**했습니다. 17개 시·도·**182개 시·군·구 전부에 '겉바속초' 감성 말장난 별칭**을 붙이고, 지역 첫 화면의 시·군 네이밍 칩 바 · 랜덤 히어로 실사진 · TOP 6 카드 레이아웃 수정 · 9개 시·도 Google Maps 실정보 보강을 반영했습니다. 17개 시·도 **7,538곳**(강원 892 · 제주 241 · 15개 시·도 6,405)을 시·도별 JSON으로 비동기 로딩합니다.
 
@@ -7,6 +7,21 @@
 - 브랜드: 전국도착 · Jeonguk Dochak · 全国到着 · 全国到达
 - 다국어: 한국어 / English / 日本語 / 中文 (EN·日·中 전환 시 한글 잔여 0건)
 - 디자인: 소나무·한지·금빛·청록(#00C4B4) 토큰, 다크/라이트, 모바일·PC 반응형 · **전체 타이포 주아체(Jua) 통일**(v4c)
+
+## v4o 주요 변경 — NoFoP 5건 대체 사진 · 운영자 공식 가이드 7편(✅ 공식) · 글 좋아요(👍)
+
+현진님 지시(3개 버튼 중 `NoFoP 5건` → `다 해줘`)에 따른 전국도착 몫입니다. 비용 0원(무료 Supabase·자유 라이선스 사진만) · `work_gangwon/` 무수정 · 기존 강원도착 테이블 불변 · 모든 DB 변경은 `jk_*` 격리.
+
+- **① NoFoP 5건 → 자유 라이선스 안전 사진 5장 교체**: Wikimedia Commons API 로 라이선스·`NoFoP-South Korea`·`Restrictions` 없음·저작자·제목·설명·카테고리를 확인하고 썸네일을 육안 검수한 사진으로 교체. 480px WebP(`img/v4o-*.webp`, 5장 합 60 KB) + `photo_credits.json` 저작자·라이선스·원본 링크·변경본(`m:1`) 갱신, 화면 `data-nofop` 은 실제 상태대로 `0`. 옛 NoFoP 5장은 저장소에 보존하고 크레딧 `archivedNoFoP` 로 기록(활성 `n:1` 플래그 0).
+  - 해운대해수욕장 `v2-busan-haeundae` → `v4o-busan-haeundae` — `Haeundae Beach 20200522 006.jpg` (Mobius6, CC BY-SA 4.0) 백사장·바다·부표만
+  - 해운대 엘시티 더샵(전망대) `v2-busan-w-q5961370` → `v4o-busan-w-q5961370` — `(Haeundae) 20210821 130147.jpg` (H. Y. Shin 000, CC0) 건물 없는 해변 풍경
+  - 부산국제금융센터(전망대) `v2-busan-w-q15464762` → `v4o-busan-w-q15464762` — `Busan Harbor Bridge1.jpg` (Glabb, CC BY-SA 3.0 · 구조물 PD-structure KOR, ko.wikipedia 부산국제금융센터 문서 대표 사진) 부산항대교·항만 조망
+  - 롯데월드타워 서울스카이 `v2-seoul-seoulsky` → `v4o-seoul-seoulsky` — `Han River seen from Lotte World Tower.jpg` (Tristan Surtel, CC BY-SA 4.0) 전망대에서 본 한강
+  - 63빌딩 `v2-seoul-w-q22968` → `v4o-seoul-w-q22968` — `63 Building, Seoul (15494846348).jpg` (Aleksandr Zykov, CC BY-SA 2.0) 63빌딩에서 본 한강·여의도
+- **② 운영자 공식 가이드 7편 (✅ 공식)**: `jk_posts.official` 컬럼 + 일반 회원 위조 차단 가드 트리거·RLS, 작성자 `sasu52@naver.com`(닉네임 `쏭오빠`)·`official=true`·좋아요 0 시작. 앱 데이터(2026.12)의 주소·운영시간·요금·평점·좌표 직선거리만 인용. 목록·상세에 `✅ 공식` 배지(ko/en/ja/zh) · 공식 글 먼저 정렬(`order=official.desc,created_at.desc`).
+- **③ 글 좋아요(👍)**: `jk_post_reactions`(post_id·user_id·kind='like' unique) + `jk_posts.like_count`(집계 트리거로만 갱신) + RLS(공개 SELECT, 본인 INSERT/DELETE, 숨김 글 차단). 목록 카드·상세 모달에 `👍 0` 토글(로그인 전환, 전송 중 잠금, 500ms 쿨다운, 409 중복은 '이미 좋아요' 처리, 실패·오프라인 시 잠금 해제 + 안내).
+- **④ 버전**: 서비스워커 `jeonguk-dochak-v4o`, `?v=4o`, PRODID `-//JeongukDochak//v4o//KO`, 미니앱 20,029.3 KB / 20,480 KB (여유 450.7 KB).
+- **검증**: API 스모크 `v4o_work/api_smoke_v4o.py` 71/71 · 모의 UI `v4o_work/mock_like_test.py` 18/18 · `verify_v4o.py` 로컬·라이브 4뷰포트 + 미니앱 오프라인.
 
 ## v4n 주요 변경 — 강원도착 v49v 이식: 회원 로그인 · 방문자 커뮤니티 · 분실물 · 정보 오류 제보(관리자 승인) · 일정 저장
 
