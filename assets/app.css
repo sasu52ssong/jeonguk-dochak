@@ -1296,3 +1296,20 @@ body.jd-lg-touch .tmode-seg button, body.jd-lg-touch .benefit-card, body.jd-lg-t
 /* v4j 대비: 다크 모드 일정 식사 스톱 번호 배지(글씨 #14211B 유지) */
 html[data-theme="dark"] .itin-stop.meal .n { background: #C79A3A; }
 @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .itin-stop.meal .n { background: #C79A3A; } }
+
+/* ══ v4l: 사진 출처·라이선스 표기 (위키미디어 공용 · 카드 1줄 + 상세 블록) ══ */
+.pcard-credit { margin: 4px 0 0; font-size: 11px; line-height: 1.5; color: var(--muted); overflow-wrap: anywhere; word-break: break-word; }
+.pcard-credit .v4l-ck { font-weight: 700; color: var(--ink-2); }
+.v4l-cl { color: var(--teal-tx); text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+.v4l-cl:hover, .v4l-cl:focus-visible { color: var(--ink); }
+.v4l-cl-t { color: var(--ink-2); }
+.detail-credit { margin: 12px 0 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: color-mix(in srgb, var(--paper-2) 55%, var(--card)); font-size: 12px; line-height: 1.6; color: var(--ink-2); overflow-wrap: anywhere; }
+.v4l-credit-h { margin-bottom: 4px; font-size: 11.5px; font-weight: 700; color: var(--ink); letter-spacing: .01em; }
+.v4l-credit-b { display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.v4l-ci { min-width: 0; overflow-wrap: anywhere; }
+.v4l-ck { color: var(--muted); }
+.v4l-cm { color: var(--muted); font-size: 11px; }
+.pcard-credit .v4l-cl, .detail-credit .v4l-cl { display: inline; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) .detail-credit { background: color-mix(in srgb, var(--paper-2) 70%, var(--card)); }
+}

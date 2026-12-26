@@ -1,4 +1,4 @@
-# 전국도착 (Jeonguk Dochak) — 대한민국 17개 시·도 통합 여행 허브 v4k
+# 전국도착 (Jeonguk Dochak) — 대한민국 17개 시·도 통합 여행 허브 v4l
 
 **대한민국 17개 시·도 여행을 한곳에서** — `강원도착` 수준으로 풀 상세화한 2.0 버전(v2)을 v3·v4로 다듬고, **v4b에서 전국 17개 시·도 데이터 로딩 안정성을 대수술**했습니다. 17개 시·도·**182개 시·군·구 전부에 '겉바속초' 감성 말장난 별칭**을 붙이고, 지역 첫 화면의 시·군 네이밍 칩 바 · 랜덤 히어로 실사진 · TOP 6 카드 레이아웃 수정 · 9개 시·도 Google Maps 실정보 보강을 반영했습니다. 17개 시·도 **7,538곳**(강원 892 · 제주 241 · 15개 시·도 6,405)을 시·도별 JSON으로 비동기 로딩합니다.
 
@@ -7,6 +7,17 @@
 - 브랜드: 전국도착 · Jeonguk Dochak · 全国到着 · 全国到达
 - 다국어: 한국어 / English / 日本語 / 中文 (EN·日·中 전환 시 한글 잔여 0건)
 - 디자인: 소나무·한지·금빛·청록(#00C4B4) 토큰, 다크/라이트, 모바일·PC 반응형 · **전체 타이포 주아체(Jua) 통일**(v4c)
+
+## v4l 주요 변경 — 위키미디어 공용 사진 출처 표기 완성 · NoFoP 5건 플래그 · 무료 안전 사진 1차 교체 18곳
+
+v4k 사진 출처 점검에서 남은 과제(CC·KOGL 표시 의무 미이행 · 위험군 750참조)를 0원 조건으로 1차 정리했습니다.
+
+- **① 위키미디어 공용 232파일(228제목) 저작자·라이선스 표시**: Wikimedia Commons API `extmetadata` 재조회(저작자·라이선스명·라이선스 URL·원본 페이지·NoFoP)로 `ghrepo/data/photo_credits.json`(250개 항목 = 공용 232 + v4l 교체 18)을 만들고, 카드(`.pcard-credit`)와 상세 모달(`.detail-credit`)에 **클릭 가능한 저작자(Commons 원본) · 라이선스(공식 URL) · 원본 ↗ 링크 + 크롭·리사이즈 변경 표시**를 표시합니다. 라이선스명·URL·저작자 없는 항목은 'License not stated'/Commons 사용자로 정직하게 표기, PD(라이선스 URL 없음)는 이름만 텍스트로. EN/JA/ZH 4개 언어 `v4lPhoto`·`v4lPhotoCredit`·`v4lAuthor`·`v4lLicense`·`v4lOriginal`·`v4lModified`·`v4lCommons` 추가. 미니앱은 `window.__JD_CREDITS`로 인라인(오프라인 동작), 웹은 `data/photo_credits.json` fetch(서비스워커 CORE 캐시).
+- **② NoFoP-South Korea 5파일 주의 플래그**: 해운대해수욕장 2장(`img/v2-busan-haeundae.webp`, `img/v2-busan-w-q5961370.webp`) · 전포 삼거리 부산 전경(`img/v2-busan-w-q15464762.webp`) · 롯데월드타워(`img/v2-seoul-seoulsky.webp`) · 63빌딩(`img/v2-seoul-w-q22968.webp`)에 `photo_credits.json` `n:1` 플래그(화면 `data-nofop="1"`). 임의 삭제 없이 `work_jeonguk/safe_photo_plan.md` §3에 대체 방안(건물 없는 구도·자연 명소 대체·석촌호수/여의도 배경 사진 검색·placeholder 대안) 정리 — 사용자 승인 대기.
+- **③ 무료 안전 사진 1차 시범 교체 18곳(17개 시·도)**: Google Maps·Naver·og 위험군 중 대표 명소 18곳을 Commons API로 검증한 자유 라이선스(CC0 6 · CC BY 3.0 1 · CC BY-SA 2.0 2 · CC BY-SA 3.0 4 · CC BY-SA 4.0 5, NoFoP·Restrictions 제외) 사진으로 교체. `img/v4l-<장소id>.webp` 480px WebP(11~59KB, 미니앱 360px 캐시 2~27KB)로 저장하고, region JSON `img`를 바꾸고, 크레딧을 즉시 연결. 이전 사진 파일은 저장소에 보존(무단 삭제 없음). 교체 목록: 서울 경복궁 · 부산 흰여울문화마을 · 대구 수성못 · 인천 송도 센트럴파크 · 광주 무등산 서석대 · 대전 한밭수목원 · 울산 간절곶 소망우체통 · 세종 세종호수공원 · 경기 남한산성 · 강원 경포대 · 충북 도담삼봉 · 충남 안면도 꽃지해수욕장 · 전북 부안 채석강·적벽강 · 전남 여수 오동도 · 경북 동궁과 월지 · 경남 거제 바람의언덕 · 제주 성산일출봉 · 대포주상절리.
+- **④ 위험군 상태·교체 계획**: `work_jeonguk/safe_photo_candidates.json`(799참조 전수: 확보 완료 18 / 후보 대기 555 / 업체 제공 필요 226, 시·도별·우선순위 P2·P3, 2차 추천 24곳) · `work_jeonguk/safe_photo_plan.md`. provenance `placeRefs` 기준 위험군 **799 → 781참조**(v4k 리포트의 750은 Google 파일 수 584+Naver 106+og 60 계산으로 파일·참조 혼합). 출처 표기 연결 232 → **250참조**.
+- **버전**: 서비스워커 `jeonguk-dochak-v4l`(`assets/app.css?v=4l`·`assets/app.js?v=4l`), 푸터·README `전국도착 v4l`, `.ics` PRODID `-//JeongukDochak//v4l//KO`. 미니앱 19,872.7 KB / 20,480 KB(20,200 KB 이내).
+- **검증**: `work_jeonguk/verify_v4l.py` 로컬·라이브 4뷰포트(390-dark·360-dark·390-light·1440-dark) — 카드·상세 크레딧 링크(저작자·라이선스·원본) · 교체 명소 이미지·크레딧 · 콘솔 오류 0 · 가로 넘침 0 · 이미지 깨짐 0 + v4k·v4j 회귀.
 
 ## v4k 주요 변경 — 상업용 무료 마감 4종 (브랜드 404 · 검색창 × 중복 제거 · 제보·입점 스팸 방지 · 사진 출처 점검)
 

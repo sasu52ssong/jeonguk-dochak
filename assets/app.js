@@ -428,7 +428,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v4k · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 2026.12', 'Jeonguk Dochak v4k · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Dec 2026', '全国到着 v4k・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・2026.12', '全国到达 v4k · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 2026.12'],
+    footMeta: ['전국도착 v4l · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12', 'Jeonguk Dochak v4l · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026', '全国到着 v4l・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12', '全国到达 v4l · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12'],
     /* ── v4e: 강원도착 v47처럼 맞춘 첫 화면·지도·동선·상태 스트립·글씨 크기 ── */
     stepSearch: ['통합 검색 & 여행 시작', 'Integrated search & trip start', '統合検索＆旅のスタート', '综合搜索 & 开始旅行'],
     hubSearchPh: ['시·도·지역·별칭 검색', 'Search regions · cities · nicknames', '市・道・地域・ニックネーム検索', '搜索市·道·地区·昵称'],
@@ -623,7 +623,15 @@
     v4jSrcPublic: ['공개 관광 자료', 'Public tourism data', '公開観光資料', '公开旅游资料'],
     v4jSearchDialog: ['검색 제안과 최근 검색어', 'Search suggestions and recent searches', '検索候補と最近の検索', '搜索建议与最近搜索'],
     /* ── v4k: 제보·입점 폼 스팸 방지(쿨다운 안내) ── */
-    v4kCooldown: ['잠시 후 다시 보내 주세요 — {0}초 후에 보낼 수 있어요.', 'Please wait a moment — you can send again in {0}s.', 'しばらくしてからもう一度送信してください — {0}秒後に送信できます。', '请稍候 — {0}秒后可再次提交。']
+    v4kCooldown: ['잠시 후 다시 보내 주세요 — {0}초 후에 보낼 수 있어요.', 'Please wait a moment — you can send again in {0}s.', 'しばらくしてからもう一度送信してください — {0}秒後に送信できます。', '请稍候 — {0}秒后可再次提交。'],
+    /* ── v4l: 사진 출처·라이선스 표기(위키미디어 공용 · CC/KOGL/PD/CC0) ── */
+    v4lPhoto: ['사진', 'Photo', '写真', '照片'],
+    v4lPhotoCredit: ['사진 출처', 'Photo credit', '写真クレジット', '照片来源'],
+    v4lAuthor: ['저작자', 'Author', '作者', '作者'],
+    v4lLicense: ['라이선스', 'License', 'ライセンス', '许可协议'],
+    v4lOriginal: ['원본', 'Source', '元画像', '原图'],
+    v4lModified: ['크롭·리사이즈 변경본', 'Cropped & resized', '切り抜き・リサイズ版', '裁剪·缩放版本'],
+    v4lCommons: ['위키미디어 공용', 'Wikimedia Commons', 'ウィキメディア・コモンズ', '维基共享资源']
   };
   function t(key) {
     var row = T[key];
@@ -1058,6 +1066,7 @@
     regionId: null, region: null,
     loading: false, loadingRetry: 0, regionSeq: 0,
     regionCache: {}, regionInflight: {}, prefetchStarted: {},
+    credits: null, _creditsPromise: null,
     filters: { district: 'all', cat: 'all', q: '', sort: 'rec', distKm: 0, pet: false },
     geo: null,
     // v4i: 거리 4단계 상태(idle|pending|ok|fail) · 이동 수단 3종(car|bus|walk, 기본 자가용)
@@ -2590,6 +2599,7 @@
         (facts.length ? v4jFactLabelHTML() : '') +
         '<div class="pcard-facts">' + facts.map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + '</div>' +
         (v4jSrcLine(p) ? '<p class="pcard-src v4j-src">' + esc(v4jSrcLine(p)) + '</p>' : '') +
+        v4lCreditHTML(p, 'card') +
         '<div class="pcard-eta" data-leg="1" data-eta-state="unset" data-eta-mode="car" aria-live="polite"></div>' +
         parkHtml +
         '<div class="pcard-actions">' +
@@ -2982,6 +2992,7 @@
       (facts.length ? v4jFactLabelHTML() : '') +
       '<dl class="detail-facts">' + facts.join('') + '</dl>' +
       (v4jSrcLine(p) ? '<p class="detail-src-line v4j-src">' + esc(v4jSrcLine(p)) + '</p>' : '') +
+      v4lCreditHTML(p, 'detail') +
       '<p class="detail-trust">' + TRUST[trust].emoji + ' ' + esc(trust === 'green' ? t('trustGreenD') : trust === 'yellow' ? t('trustYellowD') : t('trustWhiteD')) + '</p>' +
       '<div class="detail-dirbox">' +
         '<div class="detail-dirhead"><span class="dir-mode-label" id="detailModeLabel">' + esc(t('dirModeLabel_' + tmv)) + '</span>' + dModeSeg + '</div>' +
@@ -4882,6 +4893,50 @@
     return '<span class="v4j-rec"><span aria-hidden="true">✨</span> ' + esc(t('v4jEdPick')) + '</span>';
   }
 
+  /* ═══════════ v4l: 사진 출처·라이선스 표기 — 위키미디어 공용 파일별 저작자·라이선스·원본 링크 ═══════════ */
+  function loadCredits() {
+    if (window.__JD_CREDITS && window.__JD_CREDITS.items) { STATE.credits = window.__JD_CREDITS.items; return Promise.resolve(STATE.credits); }
+    if (STATE.credits) return Promise.resolve(STATE.credits);
+    if (STATE._creditsPromise) return STATE._creditsPromise;
+    STATE._creditsPromise = fetch('data/photo_credits.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('credits ' + r.status); return r.json(); })
+      .then(function (j) { STATE.credits = (j && j.items) || {}; return STATE.credits; })
+      .catch(function () { STATE.credits = STATE.credits || {}; return STATE.credits; });
+    return STATE._creditsPromise;
+  }
+  function photoCredit(p) {
+    if (!p || !STATE.credits) return null;
+    var k = p.cr || p.img;   // 미니앱은 img 가 data URI라 원래 경로를 cr 에 보존
+    return k ? (STATE.credits[k] || null) : null;
+  }
+  function v4lCreditLinks(c, full) {
+    var a = esc(c.a || 'Wikimedia Commons');
+    var licPlain = esc(c.l || '');
+    var licHtml = c.u
+      ? '<a class="v4l-cl" href="' + esc(c.u) + '" target="_blank" rel="noopener noreferrer">' + licPlain + '</a>'
+      : '<span class="v4l-cl-t">' + licPlain + '</span>';
+    var srcLink = c.p ? '<a class="v4l-cl" href="' + esc(c.p) + '" target="_blank" rel="noopener noreferrer">' + esc(t('v4lOriginal')) + ' ↗</a>' : '';
+    if (full) {
+      return '<span class="v4l-ci"><span class="v4l-ck">' + esc(t('v4lAuthor')) + '</span> ' +
+        (c.p ? '<a class="v4l-cl" href="' + esc(c.p) + '" target="_blank" rel="noopener noreferrer">' + a + '</a>' : a) + '</span>' +
+        '<span class="v4l-ci"><span class="v4l-ck">' + esc(t('v4lLicense')) + '</span> ' + licHtml + '</span>' +
+        (srcLink ? '<span class="v4l-ci">' + srcLink + '</span>' : '') +
+        '<span class="v4l-ci v4l-cm">' + esc(t('v4lModified')) + '</span>';
+    }
+    return (c.p ? '<a class="v4l-cl" href="' + esc(c.p) + '" target="_blank" rel="noopener noreferrer">' + a + '</a>' : a) +
+      ' · ' + licHtml + (srcLink ? ' · ' + srcLink : '');
+  }
+  function v4lCreditHTML(p, mode) {
+    var c = photoCredit(p); if (!c) return '';
+    if (mode === 'detail') {
+      return '<div class="detail-credit v4l-credit" data-credit="1" data-nofop="' + (c.n ? '1' : '0') + '">' +
+        '<div class="v4l-credit-h"><span aria-hidden="true">📷</span> ' + esc(t('v4lPhotoCredit')) + ' · ' + esc(t('v4lCommons')) + '</div>' +
+        '<div class="v4l-credit-b">' + v4lCreditLinks(c, true) + '</div></div>';
+    }
+    return '<p class="pcard-credit v4l-credit" data-credit="1" data-nofop="' + (c.n ? '1' : '0') + '">' +
+      '<span class="v4l-ck"><span aria-hidden="true">📷</span> ' + esc(t('v4lPhoto')) + '</span> ' + v4lCreditLinks(c, false) + '</p>';
+  }
+
   /* ── 일정 .ics (RFC 5545) + 카카오톡 공유 (navigator.share → 복사 폴백) ── */
   function v4jPad2(n) { return (n < 10 ? '0' : '') + n; }
   function v4jToday() { var d = new Date(); return d.getFullYear() + '-' + v4jPad2(d.getMonth() + 1) + '-' + v4jPad2(d.getDate()); }
@@ -4949,7 +5004,7 @@
   function v4jBuildIcs(kind) {
     var stops = v4jStops(kind); if (!stops.length) return '';
     var base = v4jBaseDate();
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4k//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4l//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
       'X-WR-CALNAME:' + v4jIcsEsc(t('v4jIcsCal', base)), 'X-WR-TIMEZONE:Asia/Seoul',
       'BEGIN:VTIMEZONE', 'TZID:Asia/Seoul', 'BEGIN:STANDARD', 'DTSTART:19700101T000000', 'TZOFFSETFROM:+0900', 'TZOFFSETTO:+0900', 'TZNAME:KST', 'END:STANDARD', 'END:VTIMEZONE'];
     var stamp = v4jStamp(), n = 0;
@@ -5087,7 +5142,8 @@
     paintTabs('home');
     var ito = $('#itinOut'); if (ito) ito.hidden = true;
     function loadHub() {
-      loadIndex().then(function (data) {
+      Promise.all([loadIndex(), loadCredits()]).then(function (res) {
+        var data = res[0];
         STATE.index = data; STATE.sidos = data.sidos || []; STATE.groups = data.groups || [];
         renderHub();
         paintPartnerSelect();
@@ -5130,7 +5186,8 @@
     applyRouteDraw: function (on) { STATE.routeDraw = !!on; if (STATE.region) renderMap(); paintRouteDrawUI(); updateState({}); },
     toggleHubRoute: toggleHubRoute, togglePlaceRoute: togglePlaceRoute, openDistrictFromMap: openDistrictFromMap, reloadCurrent: reloadCurrent,
     openTransitGuide: openTransitGuide, requestTransitGeo: requestTransitGeo, transitUrls: transitUrls, renderTransitGuide: renderTransitGuide,
-    v4j: { suggest: v4jSuggest, recent: { get: v4jGetRecent, add: v4jAddRecent, del: v4jDelRecent, clear: v4jClearRecent }, stops: v4jStops, buildIcs: v4jBuildIcs, downloadIcs: v4jDownloadIcs, shareText: v4jShareText, share: v4jShare, srcLine: v4jSrcLine, close: v4jCloseDd }
+    v4j: { suggest: v4jSuggest, recent: { get: v4jGetRecent, add: v4jAddRecent, del: v4jDelRecent, clear: v4jClearRecent }, stops: v4jStops, buildIcs: v4jBuildIcs, downloadIcs: v4jDownloadIcs, shareText: v4jShareText, share: v4jShare, srcLine: v4jSrcLine, close: v4jCloseDd },
+    v4l: { credits: loadCredits, credit: photoCredit, creditHTML: v4lCreditHTML }
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
