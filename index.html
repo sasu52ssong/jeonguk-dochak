@@ -61,7 +61,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
-<link rel="stylesheet" href="assets/app.css?v=4o">
+<link rel="stylesheet" href="assets/app.css?v=4p">
 <script type="application/ld+json" id="jd-jsonld">{"@context":"https://schema.org","@type":"WebApplication","name":"전국도착","alternateName":"Jeonguk Dochak","url":"https://sasu52ssong.github.io/jeonguk-dochak/","description":"대한민국 17개 시·도 여행을 한곳에서 — 지도 핀, 시군구·카테고리 필터, OSRM 도로 동선, 맞춤 일정, 경비 계산기.","applicationCategory":"TravelApplication","operatingSystem":"Web","inLanguage":["ko","en","ja","zh"]}</script>
 <meta name="naver-site-verification" content="">
 <meta name="google-site-verification" content="">
@@ -77,6 +77,7 @@
 <!-- v4j:GA4 end -->
 </head>
 <body>
+<!--v4p:built-->
 <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
   <defs>
     <symbol id="ico-yt" viewBox="0 0 24 24">
@@ -115,7 +116,6 @@
       <button id="v4nUserBtn" class="top-btn icon-btn" type="button" aria-label="로그인" data-i18n-aria="v4nLogin" title="로그인" data-i18n-title="v4nLogin" aria-pressed="false">👤</button>
       <button id="themeBtn" class="top-btn icon-btn" type="button" aria-label="다크/라이트 전환" title="다크/라이트">🌙</button>
       <button id="reloadBtn" class="top-btn icon-btn" type="button" aria-label="새로고침" title="새로고침" data-i18n-aria="reloadAria" data-i18n-title="reloadAria">↻</button>
-      <button id="largeBtn" class="top-btn icon-btn" type="button" aria-label="글씨 크기: 중간 글씨" title="글씨 크기" aria-pressed="true">🔍</button>
       <div class="lang-wrap">
         <button id="langBtn" class="top-btn lang-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="언어 바꾸기 (한국어/English/日本語/中文)">
           <span class="lang-globe" aria-hidden="true">🌐</span><span id="langCur">한</span>
@@ -148,24 +148,9 @@
   <section id="hub" class="hub" aria-labelledby="heroTitle">
     <div class="mast">
       <div class="mast-in">
-        <div class="easybar" role="group" aria-label="글씨 크기">
-          <div class="size-seg" id="textSizeSeg" role="group" aria-label="글씨 크기">
-            <span class="size-ic" aria-hidden="true">🔍</span>
-            <button type="button" class="size-btn" data-size-pick="big" aria-pressed="false" aria-label="큰 글씨로 보기">큰 글씨</button>
-            <button type="button" class="size-btn" data-size-pick="mid" aria-pressed="true" aria-label="중간 글씨로 보기">중간 글씨</button>
-            <button type="button" class="size-btn" data-size-pick="small" aria-pressed="false" aria-label="작은 글씨로 보기">작은 글씨</button>
-          </div>
-          <span class="easybar-hint" id="easybarHint">기본 중간 글씨 — 위에서 크기를 바꿀 수 있어요</span>
-        </div>
         <p class="mast-kicker" data-i18n="heroKicker">전국 17개 시·도 통합 여행 허브</p>
         <h1 class="mast-title" id="heroTitle"><span data-i18n="heroT1">대한민국 17개 시·도 여행을</span> <em data-i18n="heroT2">한곳에서</em></h1>
-        <p class="mast-lede" id="heroSub" data-i18n="heroSub">시·도를 고르면 지도 핀·시군구·장소 목록·맞춤 일정·검색이 바로 바뀝니다. 강원 892곳 · 제주 241곳 · 전국 7,538곳.</p>
-        <div class="hero-chips">
-          <span class="hero-stat"><b>17</b><span data-i18n="statSido">개 시·도</span></span>
-          <span class="hero-stat"><b id="statPlaces">7,538</b><span data-i18n="statPlaces">곳 장소</span></span>
-          <span class="hero-stat"><b>4</b><span data-i18n="statLangs">개 언어</span></span>
-          <span class="hero-stat"><b class="dots"><i class="g">●</i><i class="y">●</i><i class="w">●</i></b><span data-i18n="statTrust">신뢰도 3단계</span></span>
-        </div>
+        <p class="mast-lede" id="heroSub" data-i18n="heroSub">17개 시·도 7,538곳 · 검색부터 맞춤 일정까지</p>
         <!-- ① 통합 검색 & 여행 시작 (강원도착 v47 첫 화면과 같은 구조) -->
         <div class="hero-search" id="hubSearchBox" role="search">
           <p class="step-kicker">① <span data-i18n="stepSearch">통합 검색 &amp; 여행 시작</span></p>
@@ -179,19 +164,101 @@
           </div>
           <p class="hub-search-note" id="hubSearchNote" hidden></p>
         </div>
-        <p class="start-kicker">🧭 <span data-i18n="startLabel">여행 시작하기</span></p>
-        <div class="start-btns">
-          <button id="hubStartMap" class="start-btn" type="button"><span aria-hidden="true">🗺️</span> <b data-i18n="quickMap">지도에서 코스 그리기</b></button>
-          <button id="hubStartItin" class="start-btn cta" type="button"><span aria-hidden="true">✨</span> <b data-i18n="quickItin">맞춤 일정 만들기</b></button>
-        </div>
-        <!-- v4h: 외국인 친화 대중교통 가이드 카드 -->
-        <section class="transit-card" id="hubTransitCard" aria-labelledby="hubTransitCardTitle">
-          <div class="transit-card-tx">
-            <h2 class="transit-card-t" id="hubTransitCardTitle"><span aria-hidden="true">🚆</span> <span data-i18n="transitCardTitle">외국인 친화 대중교통 가이드</span></h2>
-            <p class="transit-card-d" data-i18n="transitCardDesc">공항에서 전국 핵심 도시로 가는 법 · 교통카드·패스 · 공식 예매처 · 한국 대중교통 꿀팁을 한곳에서 확인하세요.</p>
+          <div class="v4p-chips" role="group" aria-label="예시 검색어" data-i18n-aria="v4pChipsAria">
+            <button type="button" class="v4p-chip" data-v4p-chip="1" data-v4p-sido="seoul" data-v4p-q="궁"><span aria-hidden="true">🏯</span> <span data-i18n="v4pChipSeoul">서울 궁궐</span></button>
+            <button type="button" class="v4p-chip" data-v4p-chip="1" data-v4p-sido="busan" data-v4p-q="해변"><span aria-hidden="true">🌊</span> <span data-i18n="v4pChipBusan">부산 해변</span></button>
+            <button type="button" class="v4p-chip" data-v4p-chip="1" data-v4p-sido="jeju" data-v4p-q="오름"><span aria-hidden="true">⛰️</span> <span data-i18n="v4pChipJeju">제주 오름</span></button>
+            <button type="button" class="v4p-chip" data-v4p-chip="1" data-v4p-sido="gangwon" data-v4p-did="gangneung" data-v4p-q="카페"><span aria-hidden="true">☕</span> <span data-i18n="v4pChipGangneung">강릉 카페</span></button>
           </div>
-          <button id="hubTransitBtn" class="btn cta sm transit-card-btn" type="button"><span data-i18n="transitOpenBtn">가이드 열기</span> →</button>
-        </section>
+      </div>
+    </div>
+
+    <!-- v4p: 나만의 여행 만들기 2열 카드 (기존 #hubStartItin · #hubStartMap 기능 연결) -->
+    <section class="v4p-make" id="v4pMake" aria-labelledby="v4pMakeT">
+      <h2 class="v4p-h" id="v4pMakeT" data-i18n="v4pMakeT">나만의 여행 만들기</h2>
+      <div class="v4p-make-grid">
+        <button type="button" class="v4p-mcard v4p-mcard-plan" id="hubStartItin" aria-label="여행 일정 만들기 — AI로 맞춤 여행 일정" data-i18n-aria="v4pMakePlanAria">
+          <span class="v4p-mcard-ic" aria-hidden="true">🗓️</span>
+          <span class="v4p-mcard-t" data-i18n="v4pMakePlan">여행 일정 만들기</span>
+          <span class="v4p-mcard-s" data-i18n="v4pMakePlanSub">AI로 맞춤 여행 일정</span>
+        </button>
+        <button type="button" class="v4p-mcard v4p-mcard-map" id="hubStartMap" aria-label="지도 코스 만들기 — 지도에서 동선 구성" data-i18n-aria="v4pMakeMapAria">
+          <span class="v4p-mcard-ic" aria-hidden="true">🗺️</span>
+          <span class="v4p-mcard-t" data-i18n="v4pMakeMap">지도 코스 만들기</span>
+          <span class="v4p-mcard-s" data-i18n="v4pMakeMapSub">지도에서 동선 구성</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- v4p: 특화 2축 — 반려견 동반(실데이터 런타임 집계) · 외국인 4개 국어 안내 -->
+    <section class="v4p-niche" id="v4pNiche" aria-labelledby="v4pNicheT">
+      <h2 class="v4p-h" id="v4pNicheT" data-i18n="v4pNicheT">✨ 전국도착만의 특화 여행</h2>
+      <div class="v4p-niche-grid">
+        <button type="button" class="v4p-ncard v4p-npet" id="v4pPetCard" data-v4p-go="pet" aria-label="반려견 동반 여행 — 반려견 동반 가능 장소 보기" data-i18n-aria="v4pPetCardAria">
+          <span class="v4p-nic" aria-hidden="true">🐶</span>
+          <span class="v4p-ntx">
+            <b class="v4p-nt" data-i18n="v4pPetT">반려견 동반 여행</b>
+            <span class="v4p-ncount" id="v4pPetCount">반려견 동반 정보 불러오는 중…</span>
+            <span class="v4p-ns" data-i18n="v4pPetSub">숙소·식당·카페·명소 동반 기준 한눈에</span>
+          </span>
+          <span class="v4p-narrow" aria-hidden="true">→</span>
+        </button>
+        <button type="button" class="v4p-ncard v4p-nlang" id="v4pLangCard" data-v4p-go="lang" aria-label="외국인 4개 국어 안내 — 언어 선택 또는 외국인 교통 안내 보기" data-i18n-aria="v4pLangCardAria">
+          <span class="v4p-nic" aria-hidden="true">🌐</span>
+          <span class="v4p-ntx">
+            <b class="v4p-nt" data-i18n="v4pLangT">외국인 4개 국어 안내</b>
+            <span class="v4p-ncount" data-i18n="v4pLangSub">한·EN·日·中 · 대중교통·입구 좌표</span>
+          </span>
+          <span class="v4p-narrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- v4p: 지금 인기 있는 여행지 2×2 (기존 검증 자유 라이선스 사진 재사용 + 출처) -->
+    <section class="v4p-pop" id="v4pPop" aria-labelledby="v4pPopT">
+      <div class="v4p-sech">
+        <h2 class="v4p-h" id="v4pPopT" data-i18n="v4pPopT">지금 인기 있는 여행지</h2>
+        <button type="button" class="v4p-more" data-v4p-go="places" aria-label="전체보기 — 17개 시·도 여행지" data-i18n-aria="v4pPopMoreAria" data-i18n="v4pPopMore">전체보기 →</button>
+      </div>
+      <div class="v4p-popgrid">
+        <article class="v4p-popcard">
+          <button type="button" class="v4p-popbtn" data-v4p-city="seoul" aria-label="인기 여행지 보기" data-i18n-aria="v4pPopSeoulAria">
+            <img src="img/v4l-seoul-gyeongbokgung.webp" alt="" width="360" height="202" loading="lazy" decoding="async">
+            <span class="v4p-poptx"><b data-i18n="v4pCitySeoul">서울</b><small data-i18n="v4pPopSeoulSub">경복궁 · 궁궐 산책</small></span>
+          </button>
+          <a class="v4p-cr" href="https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg" target="_blank" rel="noopener"><span data-i18n="v4pCrPhoto">사진</span> Basile Morin<span class="v4p-cr-lic">CC BY-SA 4.0</span></a>
+        </article>
+        <article class="v4p-popcard">
+          <button type="button" class="v4p-popbtn" data-v4p-city="busan" aria-label="인기 여행지 보기" data-i18n-aria="v4pPopBusanAria">
+            <img src="img/v2-busan-gwangalli.webp" alt="" width="360" height="202" loading="lazy" decoding="async">
+            <span class="v4p-poptx"><b data-i18n="v4pCityBusan">부산</b><small data-i18n="v4pPopBusanSub">광안리 · 바다 산책</small></span>
+          </button>
+          <a class="v4p-cr" href="https://commons.wikimedia.org/wiki/File:Gwangalli_Beach.jpg" target="_blank" rel="noopener"><span data-i18n="v4pCrPhoto">사진</span> Chelsea Hicks<span class="v4p-cr-lic">CC BY 2.0</span></a>
+        </article>
+        <article class="v4p-popcard">
+          <button type="button" class="v4p-popbtn" data-v4p-city="jeju" aria-label="인기 여행지 보기" data-i18n-aria="v4pPopJejuAria">
+            <img src="img/v4l-jeju-seongsan-ilchulbong.webp" alt="" width="360" height="202" loading="lazy" decoding="async">
+            <span class="v4p-poptx"><b data-i18n="v4pCityJeju">제주</b><small data-i18n="v4pPopJejuSub">성산일출봉 · 오름</small></span>
+          </button>
+          <a class="v4p-cr" href="https://commons.wikimedia.org/wiki/File:Seongsan_Ilchulbong_01.jpg" target="_blank" rel="noopener"><span data-i18n="v4pCrPhoto">사진</span> Bernard Gagnon<span class="v4p-cr-lic">CC0</span></a>
+        </article>
+        <article class="v4p-popcard">
+          <button type="button" class="v4p-popbtn" data-v4p-city="gangwon:gangneung" aria-label="인기 여행지 보기" data-i18n-aria="v4pPopGangneungAria">
+            <img src="img/v4l-gw-spot-gangneung-gyeongpodae.webp" alt="" width="360" height="202" loading="lazy" decoding="async">
+            <span class="v4p-poptx"><b data-i18n="v4pCityGangneung">강릉</b><small data-i18n="v4pPopGangneungSub">경포대 · 강릉 바다</small></span>
+          </button>
+          <a class="v4p-cr" href="https://commons.wikimedia.org/wiki/File:Gyeongpodae_Pavilion_Gangneung.JPG" target="_blank" rel="noopener"><span data-i18n="v4pCrPhoto">사진</span> Scroozle<span class="v4p-cr-lic">CC BY-SA 3.0</span></a>
+        </article>
+      </div>
+    </section>
+    <div class="v4p-places" id="v4pPlaces">
+
+      <div class="hero-chips v4p-stats">
+          <span class="hero-stat"><b>17</b><span data-i18n="statSido">개 시·도</span></span>
+          <span class="hero-stat"><b id="statPlaces">7,538</b><span data-i18n="statPlaces">곳 장소</span></span>
+          <span class="hero-stat"><b>4</b><span data-i18n="statLangs">개 언어</span></span>
+          <span class="hero-stat"><b class="dots"><i class="g">●</i><i class="y">●</i><i class="w">●</i></b><span data-i18n="statTrust">신뢰도 3단계</span></span>
+        </div>
         <!-- 17개 시·도 네이밍 칩 바 (강원도착의 시·군 네이밍 칩 바와 같은 위치·모양) -->
         <section class="area-naming hub-naming" id="hubNaming" aria-labelledby="hubNamingTitle">
           <div class="area-nh">
@@ -201,7 +268,6 @@
           <div class="area-nb" id="hubSidoChips" role="group" aria-label="17개 시·도 별칭 칩"></div>
           <p class="v47-nscroll" id="hubNamingScroll" hidden>← 옆으로 밀어 더 보기 →</p>
         </section>
-      </div>
     </div>
     <div class="hub-head">
       <div class="group-tabs" id="groupTabs" role="tablist" aria-label="권역" data-i18n-aria="groupTabsAria"></div>
@@ -226,6 +292,14 @@
         <p data-i18n="feat3D">핀을 눌러 동선을 담으면 실제 도로 거리·시간과 경로선을 지도 위에 그립니다. 응답이 없으면 직선 추정으로 자동 전환합니다.</p>
       </div>
     </div>
+        <!-- v4h: 외국인 친화 대중교통 가이드 카드 -->
+    <section class="transit-card" id="hubTransitCard" aria-labelledby="hubTransitCardTitle">
+      <div class="transit-card-tx">
+        <h2 class="transit-card-t" id="hubTransitCardTitle"><span aria-hidden="true">🚆</span> <span data-i18n="transitCardTitle">외국인 친화 대중교통 가이드</span></h2>
+        <p class="transit-card-d" data-i18n="transitCardDesc">공항에서 전국 핵심 도시로 가는 법 · 교통카드·패스 · 공식 예매처 · 한국 대중교통 꿀팁을 한곳에서 확인하세요.</p>
+      </div>
+      <button id="hubTransitBtn" class="btn cta sm transit-card-btn" type="button"><span data-i18n="transitOpenBtn">가이드 열기</span> →</button>
+    </section>
     <!-- v4i ① 허브: 여행 혜택 및 업체 제휴 (접기/펼침) -->
     <section class="benefits card" id="hubBenefits" data-open="0" aria-labelledby="hubBenefitsTitle"></section>
     <!-- ═══ v4n: 방문자 커뮤니티 · 분실물 신고·습득 (Supabase jk_* · 회원 로그인) ═══ -->
@@ -264,6 +338,40 @@
         <p class="v4n-status" id="v4nLostStatusTx" role="status" aria-live="polite"></p>
         <div class="v4n-list" id="v4nLostList"></div>
       </div>
+    </section>
+
+    <!-- v4p: B2G · B2B 협력 안내 (기존 #partnerForm 연결 · 가짜 가격 없음) -->
+    <section class="v4p-biz" id="v4pBiz" aria-labelledby="v4pBizT">
+      <p class="v4p-bizk" data-i18n="v4pBizKicker">🤝 지자체 · 지역 업체 협력</p>
+      <h2 class="v4p-h" id="v4pBizT" data-i18n="v4pBizT">🤝 지자체 · 지역 업체 협력 안내</h2>
+      <p class="v4p-bizsub" data-i18n="v4pBizSub">전국도착과 함께 지역 관광을 넓히는 두 가지 방법 — 지자체·관광재단 실증 협력과 지역 숙소·카페 입점 패키지입니다.</p>
+      <div class="v4p-bizgrid">
+        <article class="v4p-bcard v4p-b2g" data-v4p-biz="b2g" aria-labelledby="v4pB2gT">
+          <span class="v4p-badge" data-i18n="v4pB2gBadge">B2G · 지자체·관광재단</span>
+          <h3 class="v4p-bt" id="v4pB2gT" data-i18n="v4pB2gT">🏛️ 지자체 · 관광재단 실증 협력</h3>
+          <ul class="v4p-blist">
+            <li data-i18n="v4pB2g1">17개 시·도·7,538곳 데이터 구조 맞춤 구축</li>
+            <li data-i18n="v4pB2g2">4개 국어(한·EN·日·中) 관광객 로컬 안내</li>
+            <li data-i18n="v4pB2g3">GA4 익명 방문 통계 및 제보·커뮤니티 운영 지원</li>
+          </ul>
+          <p class="v4p-bstep" data-i18n="v4pB2gStep">① 도입 문의 → ② 지역 데이터·기능 맞춤 → ③ 시범 운영</p>
+          <button type="button" class="v4p-bbtn" id="v4pB2gBtn" data-v4p-bizgo="b2g" data-i18n="v4pB2gBtn">도입 문의하기</button>
+        </article>
+        <article class="v4p-bcard v4p-b2b" data-v4p-biz="b2b" aria-labelledby="v4pB2bT">
+          <span class="v4p-badge" data-i18n="v4pB2bBadge">B2B · 지역 업체</span>
+          <h3 class="v4p-bt" id="v4pB2bT" data-i18n="v4pB2bT">🏪 지역 숙소 · 카페 입점 패키지</h3>
+          <div class="v4p-tier">
+            <span class="v4p-tier-n" data-i18n="v4pB2bTier1n">기본 노출 (무료)</span>
+            <span class="v4p-tier-d" data-i18n="v4pB2bTier1d">시·도 기본 목록·위치 안내</span>
+          </div>
+          <div class="v4p-tier v4p-tier-pro">
+            <span class="v4p-tier-n" data-i18n="v4pB2bTier2n">파트너 추천 (시범 협력 · 상담)</span>
+            <span class="v4p-tier-d" data-i18n="v4pB2bTier2d">특화 섹션 우선 노출·4개 국어 매장 소개·공식 사진 교체 지원</span>
+          </div>
+          <button type="button" class="v4p-bbtn" id="v4pB2bBtn" data-v4p-bizgo="b2b" data-i18n="v4pB2bBtn">입점 신청하기</button>
+        </article>
+      </div>
+      <p class="v4p-bnote" data-i18n="v4pBizNote">현재 시범 운영 단계로, 유료 결제·사업자 계약 조건은 문의 후 개별 안내합니다.</p>
     </section>
   </section>
 
@@ -634,7 +742,7 @@
       <button id="partnerOpen" class="btn ghost sm" type="button"><span aria-hidden="true">🏢</span> <span data-i18n="partnerBtn">입점·제휴 신청</span></button>
     </div>
     <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다. 방문 통계는 Google Analytics 익명 통계로만 수집됩니다. 회원 이메일·닉네임과 게시글·댓글·분실물·정보 오류 제보·저장 일정은 Supabase(서울 리전)에 보관되며, 비밀번호는 저장하지 않습니다.</p>
-    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4o · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase)</p>
+    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4p · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase)</p>
   </div>
 </footer>
 
@@ -709,13 +817,13 @@
   </div>
 </div>
 
-<!-- 하단 5탭 바 -->
+<!-- 하단 5탭 바 (v4p: 홈 · 여행지 · 내 일정 · 지도 · 전체) -->
 <nav id="tabbar" class="tabbar" aria-label="하단 메뉴" data-i18n-aria="tabbarAria">
-  <button type="button" data-tab="home" aria-current="true"><span class="ti" aria-hidden="true">🏠</span><span data-i18n="tabHome">홈</span></button>
-  <button type="button" data-tab="map"><span class="ti" aria-hidden="true">🗺️</span><span data-i18n="tabMap">지도</span></button>
-  <button type="button" data-tab="itin"><span class="ti" aria-hidden="true">🧭</span><span data-i18n="tabItin">맞춤 일정</span></button>
-  <button type="button" data-tab="trip"><span class="ti" aria-hidden="true">🧳</span><span data-i18n="tabTrip">내 여행</span></button>
-  <button type="button" data-tab="menu"><span class="ti" aria-hidden="true">☰</span><span data-i18n="tabMenu">메뉴</span></button>
+  <button type="button" data-tab="home" aria-current="true" aria-label="홈 — 맨 위로 이동" data-i18n-aria="v4pTabHomeAria"><span class="ti" aria-hidden="true">🏠</span><span data-i18n="tabHome">홈</span></button>
+  <button type="button" data-tab="places" aria-current="false" aria-label="여행지 — 17개 시·도 여행지 보기" data-i18n-aria="v4pTabPlacesAria"><span class="ti" aria-hidden="true">🏞️</span><span data-i18n="v4pTabPlaces">여행지</span></button>
+  <button type="button" data-tab="trip" aria-current="false" aria-label="내 일정 — 저장한 일정과 맞춤 일정" data-i18n-aria="v4pTabMyPlanAria"><span class="ti" aria-hidden="true">🗓️</span><span data-i18n="v4pTabMyPlan">내 일정</span></button>
+  <button type="button" data-tab="map" aria-current="false" aria-label="지도 — 지도 코스·탐색" data-i18n-aria="v4pTabMapAria"><span class="ti" aria-hidden="true">🗺️</span><span data-i18n="tabMap">지도</span></button>
+  <button type="button" data-tab="menu" aria-current="false" aria-label="전체 — 전체 메뉴 열기" data-i18n-aria="v4pTabAllAria"><span class="ti" aria-hidden="true">☰</span><span data-i18n="v4pTabAll">전체</span></button>
 </nav>
 
 <!-- 정보 수정·폐업 제보 모달 -->
@@ -756,22 +864,36 @@
   <div class="modal-panel">
     <button class="modal-x" type="button" data-close="menuModal" aria-label="닫기" data-i18n-aria="close">✕</button>
     <h2 id="menuTitle" class="modal-h"><span aria-hidden="true">☰</span> <span data-i18n="menuTitle">메뉴</span></h2>
+    <div class="v4p-drtop" id="v4pDrTop">
+      <div class="v4p-drq" role="group" aria-label="내 정보 빠른 메뉴" data-i18n-aria="v4pQuickAria">
+        <button type="button" class="v4p-drq-btn" data-menu="saved"><span aria-hidden="true">📂</span> <span data-i18n="v4pQSaved">저장한 일정</span></button>
+        <button type="button" class="v4p-drq-btn" data-v4p-recent="1" aria-expanded="false" aria-controls="v4pRecent"><span aria-hidden="true">🕘</span> <span data-i18n="v4pQRecent">최근 본 여행지</span> <b class="v4p-rcnt" data-v4p-rcnt>0</b></button>
+        <button type="button" class="v4p-drq-btn" data-menu="community"><span aria-hidden="true">💬</span> <span data-i18n="v4pQComm">커뮤니티</span></button>
+        <button type="button" class="v4p-drq-btn" data-menu="inquiry"><span aria-hidden="true">✏️</span> <span data-i18n="v4pQReport">정보 오류 제보</span></button>
+        <button type="button" class="v4p-drq-btn" data-v4p-go="pet"><span aria-hidden="true">🐶</span> <span data-i18n="v4pQPet">반려견 여행</span></button>
+        <button type="button" class="v4p-drq-btn" data-v4p-go="drlang"><span aria-hidden="true">🌐</span> <span data-i18n="v4pQLang">언어 설정</span></button>
+        <button type="button" class="v4p-drq-btn" data-v4p-go="size"><span aria-hidden="true">🔍</span> <span data-i18n="v4pQSize">글씨 크기</span></button>
+        <button type="button" class="v4p-drq-btn" data-v4p-go="biz"><span aria-hidden="true">🤝</span> <span data-i18n="v4pQBiz">지자체·업체 협력 안내</span></button>
+      </div>
+      <div class="v4p-recent" id="v4pRecent" hidden></div>
+    </div>
+    <div class="v4p-size easybar" id="v4pSize" role="group" aria-label="글씨 크기">
+      <span class="v4p-size-t"><span aria-hidden="true">🔍</span> <span data-i18n="v4pSizeT">글씨 크기</span></span>
+      <div class="size-seg" id="textSizeSeg" role="group" aria-label="글씨 크기">
+        <button type="button" class="size-btn" data-size-pick="big" aria-pressed="false" aria-label="큰 글씨로 보기">큰 글씨</button>
+        <button type="button" class="size-btn" data-size-pick="mid" aria-pressed="true" aria-label="중간 글씨로 보기">중간 글씨</button>
+        <button type="button" class="size-btn" data-size-pick="small" aria-pressed="false" aria-label="작은 글씨로 보기">작은 글씨</button>
+      </div>
+      <span class="easybar-hint" id="easybarHint">기본 중간 글씨</span>
+    </div>
     <div class="menu-grid">
       <div class="menu-sec">
         <h3 data-i18n="menuDisplay">화면</h3>
         <div class="row">
           <button type="button" class="btn ghost sm" data-menu="theme" data-i18n="menuTheme">🌙 다크/라이트</button>
         </div>
-        <div class="size-menu" role="group" aria-labelledby="menuSizeLbl">
-          <span class="muted small" id="menuSizeLbl" data-i18n="largeToggle">글씨 크기</span>
-          <div class="row">
-            <button type="button" class="btn ghost sm" data-menu="size:big" data-i18n-aria="sizeBigAria" aria-pressed="false" aria-label="큰 글씨로 보기">큰 글씨</button>
-            <button type="button" class="btn ghost sm" data-menu="size:mid" data-i18n-aria="sizeMidAria" aria-pressed="true" aria-label="중간 글씨로 보기">중간 글씨</button>
-            <button type="button" class="btn ghost sm" data-menu="size:small" data-i18n-aria="sizeSmallAria" aria-pressed="false" aria-label="작은 글씨로 보기">작은 글씨</button>
-          </div>
-        </div>
         <h3 data-i18n="menuLang">언어</h3>
-        <div class="row">
+        <div class="row v4p-langbox" id="v4pLangBox" role="group" aria-label="언어" data-i18n-aria="menuLang">
           <button type="button" class="btn ghost sm" data-lang="ko">한국어</button>
           <button type="button" class="btn ghost sm" data-lang="en">English</button>
           <button type="button" class="btn ghost sm" data-lang="ja">日本語</button>
@@ -799,6 +921,7 @@
           <button type="button" class="btn ghost sm" data-menu="account" data-i18n="v4nAccount">👤 내 계정</button>
           <button type="button" class="btn ghost sm" data-menu="transit" id="menuTransitBtn" data-i18n="transitGuideBtn">🚆 대중교통 가이드</button>
           <button type="button" class="btn ghost sm" data-menu="hub" data-i18n="backHub">17개 시·도 선택</button>
+          <button type="button" class="btn ghost sm" data-v4p-go="biz"><span aria-hidden="true">🤝</span> <span data-i18n="v4pQBiz">지자체·업체 협력 안내</span></button>
           <button type="button" class="btn ghost sm" data-menu="admin" id="adminBtn" data-i18n="adminTitle">🔒 관리자 잠금</button>
         </div>
       </div>
@@ -985,6 +1108,6 @@
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <button id="toTop" class="to-top" type="button" aria-label="맨 위로" data-i18n-aria="toTopAria" hidden>↑</button>
 
-<script src="assets/app.js?v=4o"></script>
+<script src="assets/app.js?v=4p"></script>
 </body>
 </html>
