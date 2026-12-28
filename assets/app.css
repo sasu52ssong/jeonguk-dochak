@@ -1727,3 +1727,9 @@ html[data-theme="dark"] .v4p-more{color:#F2C96D}
   .v4p-flash{animation:none}
   .v4p-mcard,.v4p-chip,.v4p-ncard,.v4p-bbtn{transition:none}
 }
+
+/* v4q: 반려견 동반 조건·출처 */
+.pcard-pet { margin: 6px 0 0; font-size: 11.5px; line-height: 1.45; color: var(--teal-tx); overflow-wrap: anywhere; }
+.pcard-pet .v4q-pet-cond { font-weight: 700; }
+.pcard-pet .v4q-pet-src { color: var(--muted); font-weight: 400; }
+.detail-pet-src { margin: 8px 0 0; font-size: 11.5px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }

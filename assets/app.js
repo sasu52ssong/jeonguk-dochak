@@ -428,7 +428,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ['전국도착 v4p · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 892곳(강원도착) · 제주 241곳(제주도착) · 15개 시·도 6,405곳 확충 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase) · 하단 5탭 · 반려견·외국인 특화 2축 · B2G/B2B 협력 안내', 'Jeonguk Dochak v4p · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 892 (Gangwon Dochak) · Jeju 241 (Jeju Dochak) · 6,405 places added across 15 regions · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026 · member sign-in · community · lost & found · info error reports · saved plans (Supabase) · 5 bottom tabs · pet & visitor 2-axis · B2G/B2B partnerships', '全国到着 v4p・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原892（江原到着）・済州241（済州到着）・15市・道6,405か所を拡充・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12 · 会員ログイン・コミュニティ・落とし物・情報誤り報告・日程保存（Supabase） · 下部5タブ・ペット・外国人特化2軸・B2G/B2B連携案内', '全国到达 v4p · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原892处(江原到达) · 济州241处(济州到达) · 15个市·道扩充6,405处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12 · 会员登录·社区·失物招领·信息错误报告·行程保存(Supabase) · 底部5标签 · 宠物·外国人特色2轴 · B2G/B2B合作指南'],
+    footMeta: ["전국도착 v4q · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 1,005곳(강원도착) · 제주 280곳(제주도착) · 15개 시·도 6,824곳 확충 · 반려견 동반 854곳 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase) · 하단 5탭 · 반려견·외국인 특화 2축 · B2G/B2B 협력 안내", "Jeonguk Dochak v4q · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 1,005 (Gangwon Dochak) · Jeju 280 (Jeju Dochak) · 6,824 places added across 15 regions · 854 pet-friendly places · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026 · member sign-in · community · lost & found · info error reports · saved plans (Supabase) · 5 bottom tabs · pet & visitor 2-axis · B2G/B2B partnerships", "全国到着 v4q・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原1,005（江原到着）・済州280（済州到着）・15市・道6,824か所を拡充・ペット同伴854か所・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12 · 会員ログイン・コミュニティ・落とし物・情報誤り報告・日程保存（Supabase） · 下部5タブ・ペット・外国人特化2軸・B2G/B2B連携案内", "全国到达 v4q · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原1,005处(江原到达) · 济州280处(济州到达) · 15个市·道扩充6,824处 · 可携宠物854处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12 · 会员登录·社区·失物招领·信息错误报告·行程保存(Supabase) · 底部5标签 · 宠物·外国人特色2轴 · B2G/B2B合作指南"],
     /* ── v4e: 강원도착 v47처럼 맞춘 첫 화면·지도·동선·상태 스트립·글씨 크기 ── */
     stepSearch: ['통합 검색 & 여행 시작', 'Integrated search & trip start', '統合検索＆旅のスタート', '综合搜索 & 开始旅行'],
     hubSearchPh: ['시·도·지역·별칭 검색', 'Search regions · cities · nicknames', '市・道・地域・ニックネーム検索', '搜索市·道·地区·昵称'],
@@ -935,7 +935,7 @@
     v4pBizSub: ['전국도착과 함께 지역 관광을 넓히는 두 가지 방법 — 지자체·관광재단 실증 협력과 지역 숙소·카페 입점 패키지입니다.', 'Two ways to grow local tourism with Jeonguk Dochak — a pilot partnership for local governments and tourism foundations, and a listing package for local stays and cafés.', '全国到着とともに地域観光を広げる2つの方法 — 自治体・観光財団の実証連携と、地域の宿泊・カフェ向け掲載パッケージです。', '与全国到达一起扩大地区旅游的两种方式 — 地方政府·观光财团实证合作，以及地区住宿·咖啡入驻套餐。'],
     v4pB2gBadge: ['B2G · 지자체·관광재단', 'B2G · Local gov & tourism', 'B2G · 自治体・観光財団', 'B2G · 地方政府·观光财团'],
     v4pB2gT: ['🏛️ 지자체 · 관광재단 실증 협력', '🏛️ Pilot partnership with local governments', '🏛️ 自治体・観光財団との実証連携', '🏛️ 与地方政府·观光财团实证合作'],
-    v4pB2g1: ['17개 시·도·7,538곳 데이터 구조 맞춤 구축', 'Custom data structure for 17 regions · 7,538 places', '17市・道・7,538か所のデータ構造をカスタム構築', '17个市·道·7,538处数据结构定制构建'],
+    v4pB2g1: ['17개 시·도·8,109곳 데이터 구조 맞춤 구축', 'Custom data structure for 17 regions · 8,109 places', '17市・道・8,109か所のデータ構造をカスタム構築', '17个市·道·8,109处数据结构定制构建'],
     v4pB2g2: ['4개 국어(한·EN·日·中) 관광객 로컬 안내', 'Local visitor guide in 4 languages (KO·EN·JA·ZH)', '4言語（韓・EN・日・中）の観光客向けローカル案内', '4种语言（韩·EN·日·中）游客本地指南'],
     v4pB2g3: ['GA4 익명 방문 통계 및 제보·커뮤니티 운영 지원', 'Anonymous GA4 visitor stats and report/community operation support', 'GA4匿名訪問統計と通報・コミュニティ運営を支援', 'GA4匿名访问统计及举报·社区运营支持'],
     v4pB2gStep: ['① 도입 문의 → ② 지역 데이터·기능 맞춤 → ③ 시범 운영', '① Inquiry → ② Custom data & features → ③ Pilot operation', '①導入相談 → ②地域データ・機能カスタム → ③試験運用', '①咨询引入 → ②地区数据·功能定制 → ③试运行'],
@@ -948,6 +948,39 @@
     v4pB2bTier2d: ['특화 섹션 우선 노출·4개 국어 매장 소개·공식 사진 교체 지원', 'Priority in special sections, store intro in 4 languages, help with official photos', '特化セクション優先表示・4言語の店舗紹介・公式写真差し替え支援', '特色板块优先展示·4种语言店铺介绍·协助更换官方照片'],
     v4pB2bBtn: ['입점 신청하기', 'Apply to list', '掲載を申し込む', '申请入驻'],
     v4pBizNote: ['현재 시범 운영 단계로, 유료 결제·사업자 계약 조건은 문의 후 개별 안내합니다.', 'Currently in a pilot phase — paid plans and business contract terms are explained individually after inquiry.', '現在は試験運用段階で、有料決済・事業者契約条件はお問い合わせ後に個別に案内します。', '目前处于试运行阶段，付费结算·商家合作条件将在咨询后单独说明。'],
+    /* ── v4q: 반려견 동반 조건·출처 ── */
+    v4qPetFriendly: ['반려견 동반', 'Pet-friendly', 'ペット同伴可', '可携宠物'],
+    v4qPetAll: ['전 구역', 'Entire area', '全域', '全区'],
+    v4qPetPart: ['일부 구역', 'Partial area', '一部区域', '部分区域'],
+    v4qPetCheck: ['방문 전 확인', 'Confirm before visiting', '訪問前に要確認', '访问前请确认'],
+    dPet: ['반려견 조건', 'Pet rules', 'ペット同伴条件', '携宠条件'],
+    v4qPR_size_all: ['전 견종', 'All breeds', '全犬種', '全犬种'],
+    v4qPR_size_small: ['소형견만', 'Small dogs only', '小型犬のみ', '仅限小型犬'],
+    v4qPR_size_sm: ['소형·중형견', 'Small & medium dogs', '小型・中型犬', '中小型犬'],
+    v4qPR_size_large: ['대형견 가능', 'Large dogs OK', '大型犬可', '大型犬可'],
+    v4qPR_breed_ban: ['맹견·대형견 제외', 'No large or aggressive breeds', '猛犬・大型犬不可', '烈性犬·大型犬除外'],
+    v4qPR_leash: ['목줄', 'Leash', 'リード', '牵引绳'],
+    v4qPR_muzzle: ['맹견 입마개', 'Muzzle for large breeds', '猛犬の口輪', '烈性犬口罩'],
+    v4qPR_bag: ['배변봉투', 'Waste bags', '排泄物袋', '拾便袋'],
+    v4qPR_carrier: ['이동장·케이지', 'Carrier or crate', 'キャリー・ケージ', '航空箱·笼子'],
+    v4qPR_stroller: ['유모차', 'Pet stroller', 'ペットカート', '宠物推车'],
+    v4qPR_belt: ['매너벨트', 'Belly band', 'マナーベルト', '礼貌带'],
+    v4qPR_vaccine: ['예방접종 확인', 'Vaccination required', 'ワクチン確認', '需接种疫苗'],
+    v4qPR_neuter: ['중성화 확인', 'Neutering required', '避妊・去勢確認', '需绝育'],
+    v4qPR_temper: ['입질·공격성 있는 경우 제한', 'Aggressive dogs restricted', '噛みつき・攻撃性がある場合制限', '有咬人·攻击性时受限'],
+    v4qPR_maxpets: ['두수 제한', 'Max pets per room', '頭数制限', '限带只数'],
+    v4qPR_cat_no: ['고양이 불가', 'No cats', '猫不可', '不可带猫'],
+    v4qPR_indoor: ['실내 가능', 'Indoor OK', '屋内OK', '室内可'],
+    v4qPR_outdoor: ['야외', 'Outdoor', '屋外', '室外'],
+    v4qPR_inout: ['실내·실외', 'Indoor & outdoor', '屋内・屋外', '室内·室外'],
+    v4qPR_indoor_no: ['실내 불가', 'Indoor not allowed', '屋内不可', '室内不可'],
+    v4qPR_outdoor_only: ['야외만', 'Outdoor only', '屋外のみ', '仅限室外'],
+    v4qPR_nofee: ['추가요금 없음', 'No extra fee', '追加料金なし', '无额外费用'],
+    v4qPR_fee: ['추가요금 있음', 'Extra fee applies', '追加料金あり', '有额外费用'],
+    v4qPR_beach_no_swim: ['해수욕장 입수 불가', 'No swimming at beach', '海水浴場で入水不可', '海滩不可下水'],
+    v4qPR_cert: ['등록·인식표', 'ID tag required', '登録・名札', '需登记牌'],
+    v4qPR_old: ['오래된 자료 · 방문 전 확인', 'Older data · confirm before visiting', '古い資料・訪問前に要確認', '较早资料·访问前请确认'],
+    v4qPR_check: ['방문 전 확인', 'Confirm before visiting', '訪問前に要確認', '访问前请确认'],
   };
   function t(key) {
     var row = T[key];
@@ -2914,6 +2947,7 @@
         '<p class="pcard-sum">' + v4jRecBadgeHTML() + esc(sum) + '</p>' +
         (facts.length ? v4jFactLabelHTML() : '') +
         '<div class="pcard-facts">' + facts.map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + '</div>' +
+        petCardHTML(p) +
         (v4jSrcLine(p) ? '<p class="pcard-src v4j-src">' + esc(v4jSrcLine(p)) + '</p>' : '') +
         v4lCreditHTML(p, 'card') +
         '<div class="pcard-eta" data-leg="1" data-eta-state="unset" data-eta-mode="car" aria-live="polite"></div>' +
@@ -3286,6 +3320,7 @@
     if (l === 'ko') { fact(t('dFee'), p.fee); fact(t('dPrice'), p.price); fact(t('dPeriod'), p.period); }
     fact(t('dParking'), parkingText(p));
     fact(t('dKind'), kindOf(p));
+    if (p.pet) fact(t('dPet'), petCondText(p));
     if (p.stayMin) fact(t('dStay'), p.stayMin + ' ' + t('dMin'));
     fact(t('dPhone'), p.phone);
     if (typeof p.rating === 'number') fact(t('dRating'), '★ ' + p.rating + ' · ' + t('dReviews') + ' ' + fmtNum(p.reviews));
@@ -3308,6 +3343,7 @@
       '<p class="detail-sum">' + v4jRecBadgeHTML() + esc(summaryOf(p)) + '</p>' +
       (facts.length ? v4jFactLabelHTML() : '') +
       '<dl class="detail-facts">' + facts.join('') + '</dl>' +
+      (p.pet && petSrcLine(p) ? '<p class="detail-pet-src v4j-src">🐾 ' + esc(petSrcLine(p)) + '</p>' : '') +
       (v4jSrcLine(p) ? '<p class="detail-src-line v4j-src">' + esc(v4jSrcLine(p)) + '</p>' : '') +
       v4lCreditHTML(p, 'detail') +
       '<p class="detail-trust">' + TRUST[trust].emoji + ' ' + esc(trust === 'green' ? t('trustGreenD') : trust === 'yellow' ? t('trustYellowD') : t('trustWhiteD')) + '</p>' +
@@ -5202,6 +5238,62 @@
     });
     return out.join(' · ');
   }
+  /* ═══════════ v4q: 반려견 동반 조건·출처 표기 (공개·공공데이터 확인일 2026.12.28) ═══════════ */
+  function petRuleLabel(code) {
+    var l = STATE.lang, c = String(code || '');
+    var m = /^w(\d+)$/.exec(c);
+    if (m) { var n = m[1]; return l === 'ko' ? n + 'kg 이하' : (l === 'en' ? 'Under ' + n + ' kg' : n + 'kg以下'); }
+    var row = T['v4qPR_' + c];
+    return row ? row[LIDX[l] || 0] : '';
+  }
+  function petCondText(p) {
+    if (!p || !p.pet) return '';
+    var l = STATE.lang;
+    if (p.pnoteTr && p.pnoteTr[l]) return p.pnoteTr[l];
+    if (l === 'ko' && p.pnote) return p.pnote;
+    var parts = [], check = t('v4qPetCheck');
+    if (p.petg === 'all') parts.push(t('v4qPetAll'));
+    else if (p.petg === 'part') parts.push(t('v4qPetPart'));
+    else parts.push(t('v4qPetFriendly'));
+    var rules = p.petr || [];
+    for (var i = 0; i < rules.length; i++) {
+      var s = petRuleLabel(rules[i]);
+      if (s && parts.indexOf(s) < 0) parts.push(s);
+    }
+    if (p.petg !== 'all' && parts.indexOf(check) < 0) parts.push(check);
+    if (l === 'ko' && p.pn && parts.indexOf(p.pn) < 0) parts.push(p.pn);
+    return parts.join(' · ');
+  }
+  function petSrcText(p) {
+    if (!p || !p.pet) return '';
+    var s = String(p.psrc || p.source || '').trim();
+    if (!s) return '';
+    if (STATE.lang === 'ko') return s;
+    if (/식약처|식품의약품안전처/.test(s)) return 'MFDS (Ministry of Food and Drug Safety)';
+    if (/문화정보원/.test(s)) return 'Korea Culture Information Service Agency';
+    if (/관광공사/.test(s) && /야영장/.test(s)) return 'Korea Tourism Organization campground registry';
+    if (/관광공사/.test(s)) return 'Korea Tourism Organization';
+    if (/도시공원/.test(s)) return 'Standard City Park Data';
+    if (/도로공사/.test(s)) return 'Korea Expressway Corporation';
+    if (/지자체/.test(s)) return 'Local government open data';
+    if (/강원관광재단|땡땡/.test(s)) return 'Gangwon Tourism Organization';
+    if (/강원특별자치도/.test(s)) return 'Gangwon State';
+    return t('v4jSrcPublic');
+  }
+  function petDateText(p) { return (p && (p.petd || p.verifiedAt)) || ''; }
+  function petSrcLine(p) {
+    if (!p || !p.pet) return '';
+    var src = petSrcText(p), dt = petDateText(p), bits = [];
+    if (src) bits.push(t('dSource') + ' ' + src);
+    if (dt) bits.push(t('v4jChecked') + ' ' + dt);
+    return bits.join(' · ');
+  }
+  function petCardHTML(p) {
+    if (!p || !p.pet) return '';
+    var sl = petSrcLine(p);
+    return '<p class="pcard-pet"><span class="v4q-pet-cond">🐶 ' + esc(petCondText(p)) + '</span>' +
+      (sl ? '<span class="v4q-pet-src"> · ' + esc(sl) + '</span>' : '') + '</p>';
+  }
   function v4jSrcLine(p) {
     if (!p) return '';
     var base = v4jSrcBase(p);
@@ -5329,7 +5421,7 @@
   function v4jBuildIcs(kind) {
     var stops = v4jStops(kind); if (!stops.length) return '';
     var base = v4jBaseDate();
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4p//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4q//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
       'X-WR-CALNAME:' + v4jIcsEsc(t('v4jIcsCal', base)), 'X-WR-TIMEZONE:Asia/Seoul',
       'BEGIN:VTIMEZONE', 'TZID:Asia/Seoul', 'BEGIN:STANDARD', 'DTSTART:19700101T000000', 'TZOFFSETFROM:+0900', 'TZOFFSETTO:+0900', 'TZNAME:KST', 'END:STANDARD', 'END:VTIMEZONE'];
     var stamp = v4jStamp(), n = 0;
@@ -6868,7 +6960,7 @@
 (function () {
   'use strict';
   if (window.__JD_V4P) return;
-  var W = window.__JD_V4P = { version: 'v4p', clicks: 0, recentWrites: 0 };
+  var W = window.__JD_V4P = { version: 'v4q', clicks: 0, recentWrites: 0 };
   var REC_KEY = 'jd.v4p.recent.v1';
   var REC_MAX = 8;
   var curTab = 'home';
@@ -7095,7 +7187,7 @@
     b2g: {
       kind: '지자체·기관 협력',
       product: '지자체·관광재단 실증 협력 — 도입·실증 문의',
-      msg: '지자체·관광재단 실증 협력 도입을 문의드립니다. (17개 시·도·7,538곳 데이터 맞춤 구축 · 4개 국어 안내 · GA4 익명 통계)'
+      msg: '지자체·관광재단 실증 협력 도입을 문의드립니다. (17개 시·도·8,109곳 데이터 맞춤 구축 · 4개 국어 안내 · GA4 익명 통계)'
     },
     b2b: {
       kind: '숙소·카페',
