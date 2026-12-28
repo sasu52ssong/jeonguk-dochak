@@ -428,7 +428,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ["전국도착 v4q · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 1,005곳(강원도착) · 제주 280곳(제주도착) · 15개 시·도 6,824곳 확충 · 반려견 동반 854곳 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase) · 하단 5탭 · 반려견·외국인 특화 2축 · B2G/B2B 협력 안내", "Jeonguk Dochak v4q · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 1,005 (Gangwon Dochak) · Jeju 280 (Jeju Dochak) · 6,824 places added across 15 regions · 854 pet-friendly places · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026 · member sign-in · community · lost & found · info error reports · saved plans (Supabase) · 5 bottom tabs · pet & visitor 2-axis · B2G/B2B partnerships", "全国到着 v4q・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原1,005（江原到着）・済州280（済州到着）・15市・道6,824か所を拡充・ペット同伴854か所・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12 · 会員ログイン・コミュニティ・落とし物・情報誤り報告・日程保存（Supabase） · 下部5タブ・ペット・外国人特化2軸・B2G/B2B連携案内", "全国到达 v4q · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原1,005处(江原到达) · 济州280处(济州到达) · 15个市·道扩充6,824处 · 可携宠物854处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12 · 会员登录·社区·失物招领·信息错误报告·行程保存(Supabase) · 底部5标签 · 宠物·外国人特色2轴 · B2G/B2B合作指南"],
+    footMeta: ["전국도착 v4r · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 1,005곳(강원도착) · 제주 280곳(제주도착) · 15개 시·도 6,824곳 확충 · 반려견 동반 854곳 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase) · 하단 5탭 · 반려견·외국인 특화 2축 · B2G/B2B 협력 안내", "Jeonguk Dochak v4r · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 1,005 (Gangwon Dochak) · Jeju 280 (Jeju Dochak) · 6,824 places added across 15 regions · 854 pet-friendly places · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026 · member sign-in · community · lost & found · info error reports · saved plans (Supabase) · 5 bottom tabs · pet & visitor 2-axis · B2G/B2B partnerships", "全国到着 v4r・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原1,005（江原到着）・済州280（済州到着）・15市・道6,824か所を拡充・ペット同伴854か所・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12 · 会員ログイン・コミュニティ・落とし物・情報誤り報告・日程保存（Supabase） · 下部5タブ・ペット・外国人特化2軸・B2G/B2B連携案内", "全国到达 v4r · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原1,005处(江原到达) · 济州280处(济州到达) · 15个市·道扩充6,824处 · 可携宠物854处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12 · 会员登录·社区·失物招领·信息错误报告·行程保存(Supabase) · 底部5标签 · 宠物·外国人特色2轴 · B2G/B2B合作指南"],
     /* ── v4e: 강원도착 v47처럼 맞춘 첫 화면·지도·동선·상태 스트립·글씨 크기 ── */
     stepSearch: ['통합 검색 & 여행 시작', 'Integrated search & trip start', '統合検索＆旅のスタート', '综合搜索 & 开始旅行'],
     hubSearchPh: ['시·도·지역·별칭 검색', 'Search regions · cities · nicknames', '市・道・地域・ニックネーム検索', '搜索市·道·地区·昵称'],
@@ -596,6 +596,7 @@
     v4jChoRes: ['초성 검색 결과', 'Consonant search results', '初声検索の結果', '初声搜索结果'],
     v4jRecent: ['최근 검색어', 'Recent searches', '最近の検索', '最近搜索'],
     v4jRecentClearAll: ['전체 삭제', 'Clear all', 'すべて削除', '全部删除'],
+    v4jRecentCloseAria: ['최근 검색어 닫기', 'Close recent searches', '最近の検索を閉じる', '关闭最近搜索'],
     v4jRecentEmpty: ['최근 검색어가 없어요 — 찾는 곳을 입력해 보세요.', 'No recent searches — type where you want to go.', '最近の検索はありません — 行き先を入力してみてください。', '暂无最近搜索 — 请输入想去的地方。'],
     v4jChoHint: ['초성으로 찾기 — 예: ㅅㅊ → 속초', 'Search by initial consonants — type only the first consonants of a place name, e.g. Sokcho', '初声で検索 — 地名の初声だけを入力（例：束草）', '按初声搜索 — 只输入地名的初声（例：束草）'],
     v4jFixTpl: ['이렇게 찾았어요: {0}', 'Did you mean: {0}?', 'もしかして：{0}', '你是不是要找：{0}'],
@@ -4654,7 +4655,7 @@
   var V4J_CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
   var V4J_JUNG = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ';
   var V4J_JONG = ' ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ';
-  var V4J = { dd: null, open: null, ctx: null, items: [], active: -1, idx: null, idxKey: '' };
+  var V4J = { dd: null, open: null, ctx: null, items: [], active: -1, idx: null, idxKey: '', clickUsed: false, openedAt: 0, openY: 0 };
   /* 182개 시·군·구 인덱스 — [시·도id, 시군구id, ko, full, brand, en, ja, zh, brandEn, brandJa, brandZh] (data/regions/*.json에서 생성) */
   var V4J_DIST = [
   ["seoul", "jung-gu", "중", "중구", "중구난방", "Jung-gu", "中区てんやわんや", "中区热闹翻天", "Jung-gu Mayhem", "中区てんやわんや", "中区热闹翻天", 58],
@@ -5037,10 +5038,21 @@
     if (V4J.dd) { V4J.dd.hidden = true; V4J.dd.style.display = ''; }
     V4J.open = null; V4J.active = -1; V4J.items = [];
   }
+  /* v4r: recent toggle — 헤더 ✕·빈 검색창 재터치로 닫을 때는 입력 blur(모바일 키보드 내림)까지 */
+  function v4jCloseRecents(blur) {
+    var inp = v4jActiveInput();
+    v4jCloseDd();
+    if (blur && inp) { try { inp.blur(); } catch (e) {} }
+  }
+  /* v4r: 페이지를 세로로 스크롤하면 열려 있던 드롭다운을 즉시 닫는다(열린 직후 브라우저 자동 스크롤은 무시) */
+  function v4jOnScroll() {
+    if (V4J.open && Date.now() - (V4J.openedAt || 0) > 220 && Math.abs((window.pageYOffset || 0) - (V4J.openY || 0)) > 10) { v4jCloseDd(); return; }
+    v4jPlaceDd();
+  }
   function v4jOpenRecents() {
     var inp = v4jActiveInput(); if (!inp) return;
     var arr = v4jGetRecent();
-    var h = '<div class="v4j-dd-h"><b>' + esc(t('v4jRecent')) + '</b>' + (arr.length ? '<button type="button" class="v4j-dd-clr" data-v4j-recall="1">' + esc(t('v4jRecentClearAll')) + '</button>' : '') + '</div>';
+    var h = '<div class="v4j-dd-h"><b>' + esc(t('v4jRecent')) + '</b>' + (arr.length ? '<button type="button" class="v4j-dd-clr" data-v4j-recall="1">' + esc(t('v4jRecentClearAll')) + '</button>' : '') + '<button type="button" class="v4j-dd-x" data-v4j-recclose="1" aria-label="' + esc(t('v4jRecentCloseAria')) + '">✕</button></div>';
     if (!arr.length) h += '<p class="v4j-dd-empty">' + esc(t('v4jRecentEmpty')) + '<br><small>' + esc(t('v4jChoHint')) + '</small></p>';
     else arr.forEach(function (q) {
       h += '<div class="v4j-dd-rec"><button type="button" class="v4j-dd-it" role="option" data-v4j-recent="' + esc(q) + '"><span class="v4j-dd-bd" aria-hidden="true">🕘</span><span class="v4j-dd-tx"><b>' + esc(q) + '</b></span></button>' +
@@ -5049,6 +5061,7 @@
     var d = v4jDdEl();
     d.innerHTML = h; d.setAttribute('aria-label', t('v4jRecent')); d.hidden = false; d.style.display = '';
     V4J.open = 'recent'; V4J.active = -1; V4J.items = [];
+    V4J.openedAt = Date.now(); V4J.openY = window.pageYOffset || 0;
     v4jPlaceDd();
   }
   function v4jOpenSug(q) {
@@ -5070,6 +5083,7 @@
     });
     d.innerHTML = h; d.setAttribute('aria-label', t('v4jSug')); d.hidden = false; d.style.display = '';
     V4J.open = 'sug';
+    V4J.openedAt = Date.now(); V4J.openY = window.pageYOffset || 0;
     v4jPlaceDd();
     var on = d.querySelector('.v4j-dd-it.on');
     if (on && on.scrollIntoView) { try { on.scrollIntoView({ block: 'nearest' }); } catch (e) {} }
@@ -5140,13 +5154,21 @@
     function bind(inp, ctx) {
       if (!inp) return;
       inp.addEventListener('focus', function () {
-        V4J.ctx = ctx; V4J.active = -1;
+        V4J.ctx = ctx; V4J.active = -1; V4J.clickUsed = false;
         if (V4J.noFocusOpenUntil && Date.now() < V4J.noFocusOpenUntil) return;
         if (!inp.value.trim()) setTimeout(function () { if (document.activeElement === inp) v4jOpenRecents(); }, 20);
         else setTimeout(function () { if (document.activeElement === inp) v4jOpenSug(inp.value); }, 20);
       });
       inp.addEventListener('click', function () {
-        if (!inp.value.trim() && V4J.open !== 'recent') { V4J.ctx = ctx; setTimeout(function () { if (document.activeElement === inp && !inp.value.trim()) v4jOpenRecents(); }, 10); }
+        if (inp.value.trim()) { V4J.clickUsed = true; return; }
+        V4J.ctx = ctx;
+        if (V4J.open === 'recent') {
+          // v4r: 이 탭의 focus가 연 직후의 첫 click은 그대로 두고, 열려 있는 빈 검색창을 다시 누를 때만 닫는다
+          if (V4J.clickUsed) { v4jCloseRecents(true); return; }
+          V4J.clickUsed = true; return;
+        }
+        V4J.clickUsed = true;
+        setTimeout(function () { if (document.activeElement === inp && !inp.value.trim() && V4J.open !== 'recent') v4jOpenRecents(); }, 10);
       });
       inp.addEventListener('input', function () {
         V4J.ctx = ctx; V4J.active = -1;
@@ -5157,7 +5179,7 @@
     }
     bind($('#hubSearchInput'), 'hub');
     bind($('#searchInput'), 'region');
-    window.addEventListener('scroll', v4jPlaceDd, { passive: true });
+    window.addEventListener('scroll', v4jOnScroll, { passive: true });
     window.addEventListener('resize', v4jPlaceDd);
     document.addEventListener('focusin', function (ev) {
       if (!V4J.open) return;
@@ -5206,6 +5228,8 @@
       if (rd) { ev.preventDefault(); ev.stopPropagation(); v4jDelRecent(rd.getAttribute('data-v4j-recdel') || ''); v4jOpenRecents(); toast(t('v4jRecentRemoved')); return; }
       var ra = tg.closest('[data-v4j-recall]');
       if (ra) { ev.preventDefault(); ev.stopPropagation(); v4jClearRecent(); v4jOpenRecents(); toast(t('v4jRecentCleared')); return; }
+      var rx = tg.closest('[data-v4j-recclose]');
+      if (rx) { ev.preventDefault(); ev.stopPropagation(); v4jCloseRecents(true); return; }
       if (tg.closest('#hubSearchGo')) { var hi = $('#hubSearchInput'); if (hi) v4jAddRecent(hi.value); v4jCloseDd(); }
       if (tg.closest('#searchClear')) v4jCloseDd();
       if (V4J.open && !tg.closest('#v4jDd') && !tg.closest('#hubSearchBox') && !tg.closest('.search-row')) v4jCloseDd();
@@ -5421,7 +5445,7 @@
   function v4jBuildIcs(kind) {
     var stops = v4jStops(kind); if (!stops.length) return '';
     var base = v4jBaseDate();
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4q//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4r//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
       'X-WR-CALNAME:' + v4jIcsEsc(t('v4jIcsCal', base)), 'X-WR-TIMEZONE:Asia/Seoul',
       'BEGIN:VTIMEZONE', 'TZID:Asia/Seoul', 'BEGIN:STANDARD', 'DTSTART:19700101T000000', 'TZOFFSETFROM:+0900', 'TZOFFSETTO:+0900', 'TZNAME:KST', 'END:STANDARD', 'END:VTIMEZONE'];
     var stamp = v4jStamp(), n = 0;
@@ -6960,7 +6984,7 @@
 (function () {
   'use strict';
   if (window.__JD_V4P) return;
-  var W = window.__JD_V4P = { version: 'v4q', clicks: 0, recentWrites: 0 };
+  var W = window.__JD_V4P = { version: 'v4r', clicks: 0, recentWrites: 0 };
   var REC_KEY = 'jd.v4p.recent.v1';
   var REC_MAX = 8;
   var curTab = 'home';
