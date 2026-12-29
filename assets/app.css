@@ -1824,3 +1824,22 @@ html[data-theme="dark"] .v4p-more{color:#F2C96D}
 @media (prefers-reduced-motion: reduce) {
   .v4s-entry { transition: none; }
 }
+
+/* ═══ v4t: 반려견 동반 식당·카페 분리 · 입장 조건 분류 ═══ */
+.v4t-petbar { min-width: 0; margin-top: 8px; padding: 9px 10px 8px; border-radius: 14px; border: 1px solid color-mix(in srgb, #E0A63B 45%, var(--line-2)); background: color-mix(in srgb, #E0A63B 9%, var(--card)); }
+.v4t-petbar[hidden] { display: none; }
+.v4t-petbar .chip-scroll + .chip-scroll { margin-top: 6px; }
+.v4t-petbar .chip { min-height: 34px; padding: 5px 11px; font-size: 12.5px; }
+.v4t-petbar .chip .n { font-family: var(--num); font-size: 12px; opacity: .7; }
+.v4t-petbar .v4t-chip[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--teal-ink); font-weight: 700; }
+.v4t-petbar .v4t-chip[aria-pressed="true"] .n { opacity: .9; }
+.v4t-petbar .v4t-cond-chip { border-color: color-mix(in srgb, var(--teal) 34%, var(--line-2)); }
+.v4t-petbar .v4t-kind-chip[aria-pressed="true"] { background: var(--teal); }
+.v4t-petbar .v4t-cond-chip[aria-pressed="true"] { background: color-mix(in srgb, var(--teal) 80%, #0A3A33); }
+.v4t-note { margin: 7px 0 0; font-family: var(--body); font-size: 11px; font-weight: 500; line-height: 1.45; color: var(--muted); word-break: keep-all; }
+.v4t-badges { display: inline-flex; flex-wrap: wrap; gap: 3px 4px; margin: 0 5px 3px 0; vertical-align: middle; }
+.v4t-badge { display: inline-block; padding: 1px 6px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--card); font-family: var(--body); font-size: 10.5px; font-weight: 700; line-height: 1.5; color: var(--ink-2); white-space: nowrap; }
+.v4t-badge.b-indoor { border-color: color-mix(in srgb, var(--teal) 55%, var(--line-2)); color: var(--teal-tx); }
+.v4t-badge.b-carrier { border-color: color-mix(in srgb, #E0A63B 62%, var(--line-2)); color: var(--ink-2); }
+.v4t-badge.b-check { border-style: dashed; color: var(--gold-tx); }
+.v4t-hub-break { margin-top: 1px; color: var(--teal-tx); font-weight: 600; }

@@ -61,7 +61,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
-<link rel="stylesheet" href="assets/app.css?v=4s">
+<link rel="stylesheet" href="assets/app.css?v=4t">
 <script type="application/ld+json" id="jd-jsonld">{"@context":"https://schema.org","@type":"WebApplication","name":"전국도착","alternateName":"Jeonguk Dochak","url":"https://sasu52ssong.github.io/jeonguk-dochak/","description":"대한민국 17개 시·도 여행을 한곳에서 — 지도 핀, 시군구·카테고리 필터, OSRM 도로 동선, 맞춤 일정, 경비 계산기.","applicationCategory":"TravelApplication","operatingSystem":"Web","inLanguage":["ko","en","ja","zh"]}</script>
 <meta name="naver-site-verification" content="">
 <meta name="google-site-verification" content="">
@@ -81,6 +81,7 @@
 <!-- v4q: built -->
 <!-- v4r: built -->
 <!-- v4s: built -->
+<!-- v4t: built -->
 <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
   <defs>
     <symbol id="ico-yt" viewBox="0 0 24 24">
@@ -203,6 +204,7 @@
             <b class="v4p-nt" data-i18n="v4pPetT">반려견 동반 여행</b>
             <span class="v4p-ncount" id="v4pPetCount">반려견 동반 정보 불러오는 중…</span>
             <span class="v4p-ns" data-i18n="v4pPetSub">숙소·식당·카페·명소 동반 기준 한눈에</span>
+            <span class="v4p-ns v4t-hub-break" data-i18n="v4tHubBreak">🍽️ 반려견 동반 식당 77곳 · ☕ 카페 101곳 · 🛏 숙소 136곳 · 🏞 명소 540곳</span>
           </span>
           <span class="v4p-narrow" aria-hidden="true">→</span>
         </button>
@@ -606,6 +608,12 @@
           <button id="petChip" class="chip pet-chip" type="button" aria-pressed="false" data-i18n="petChip">🐶 반려견 동반</button>
           <button id="nearMeBtn" class="chip" type="button" aria-pressed="false" data-i18n="nearMe">📍 내 주변 거리</button>
         </div></div>
+        <!-- v4t: 반려견 동반 종류(명소·식당·카페·숙소) · 입장 조건 분류 (pet 필터 ON일 때 · 실집계 런타임) -->
+        <div class="v4t-petbar" id="v4tPetBar" hidden>
+          <div class="chip-scroll"><div class="chips" id="v4tKindChips" role="group" aria-label="반려견 동반 장소 종류" data-i18n-aria="v4tKindAria"></div></div>
+          <div class="chip-scroll"><div class="chips" id="v4tCondChips" role="group" aria-label="반려견 입장 조건" data-i18n-aria="v4tCondAria"></div></div>
+          <p class="v4t-note" data-i18n="v4tNote">ℹ️ 입장 조건은 공개·공공데이터 원문 기준이에요. 현장 상황은 다를 수 있으니 방문 전에 확인하세요.</p>
+        </div>
         <p class="muted small" id="distNote" hidden></p>
         <div class="result-line"><b id="resultCount">0</b><span data-i18n="resultUnit">곳</span> <span id="resultNote" class="muted"></span></div>
       </div>
@@ -818,7 +826,7 @@
       <button id="partnerOpen" class="btn ghost sm" type="button"><span aria-hidden="true">🏢</span> <span data-i18n="partnerBtn">입점·제휴 신청</span></button>
     </div>
     <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다. 방문 통계는 Google Analytics 익명 통계로만 수집됩니다. 회원 이메일·닉네임과 게시글·댓글·분실물·정보 오류 제보·저장 일정은 Supabase(서울 리전)에 보관되며, 비밀번호는 저장하지 않습니다.</p>
-    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4s · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 1,005곳(강원도착) · 제주 280곳(제주도착) · 15개 시·도 6,824곳 확충 · 반려견 동반 854곳 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase) · 하단 5탭 · 반려견·외국인 특화 2축 · B2G/B2B 협력 안내</p>
+    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4t · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 1,005곳(강원도착) · 제주 280곳(제주도착) · 15개 시·도 6,824곳 확충 · 반려견 동반 854곳 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase) · 하단 5탭 · 반려견·외국인 특화 2축 · B2G/B2B 협력 안내</p>
   </div>
 </footer>
 
@@ -1185,6 +1193,6 @@
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <button id="toTop" class="to-top" type="button" aria-label="맨 위로" data-i18n-aria="toTopAria" hidden>↑</button>
 
-<script src="assets/app.js?v=4s"></script>
+<script src="assets/app.js?v=4t"></script>
 </body>
 </html>
