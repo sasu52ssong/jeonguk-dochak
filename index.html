@@ -61,7 +61,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
-<link rel="stylesheet" href="assets/app.css?v=4r">
+<link rel="stylesheet" href="assets/app.css?v=4s">
 <script type="application/ld+json" id="jd-jsonld">{"@context":"https://schema.org","@type":"WebApplication","name":"전국도착","alternateName":"Jeonguk Dochak","url":"https://sasu52ssong.github.io/jeonguk-dochak/","description":"대한민국 17개 시·도 여행을 한곳에서 — 지도 핀, 시군구·카테고리 필터, OSRM 도로 동선, 맞춤 일정, 경비 계산기.","applicationCategory":"TravelApplication","operatingSystem":"Web","inLanguage":["ko","en","ja","zh"]}</script>
 <meta name="naver-site-verification" content="">
 <meta name="google-site-verification" content="">
@@ -80,6 +80,7 @@
 <!--v4p:built-->
 <!-- v4q: built -->
 <!-- v4r: built -->
+<!-- v4s: built -->
 <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
   <defs>
     <symbol id="ico-yt" viewBox="0 0 24 24">
@@ -214,6 +215,12 @@
           <span class="v4p-narrow" aria-hidden="true">→</span>
         </button>
       </div>
+      <!-- v4s: 한달살이 · 워케이션 진입 배너 -->
+      <button type="button" class="v4s-entry" id="v4sEntryCard" data-v4s-go="month" aria-label="한달살이 · 워케이션 — 장기 체류 숙소·렌터카·생활 인프라 보기" data-i18n-aria="v4sEntryAria">
+        <span class="v4s-entry-ic" aria-hidden="true">🏡</span>
+        <span class="v4s-entry-tx"><b class="v4s-entry-t" data-i18n="v4sEntryT">한달살이 · 워케이션</b><span class="v4s-entry-s" data-i18n="v4sEntryS">숙소 1,154곳 · 작업 카페 971곳 · 생활 인프라 382곳 · 장기숙박·렌터카 연결</span></span>
+        <span class="v4s-entry-ar" aria-hidden="true">→</span>
+      </button>
     </section>
 
     <!-- v4p: 지금 인기 있는 여행지 2×2 (기존 검증 자유 라이선스 사진 재사용 + 출처) -->
@@ -253,6 +260,72 @@
         </article>
       </div>
     </section>
+
+    <!-- v4s: 한달살이 · 워케이션 허브 (17개 시·도 실집계 · 외부 예약 연결 · GA4 month_stay_open) -->
+    <section class="v4s-ms" id="v4sMonthStay" aria-labelledby="v4sMsTitle">
+      <div class="v4s-ms-h">
+        <p class="v4s-kicker"><span aria-hidden="true">🏡</span> <span data-i18n="v4sKicker">한달살이 · 워케이션</span> <span class="v4s-new">NEW</span></p>
+        <h2 class="v4p-h" id="v4sMsTitle" data-i18n="v4sMsTitle">🏡 한달살이 · 워케이션 — 장기 체류 숙소 · 작업 카페 · 생활 인프라</h2>
+        <p class="v4s-sub" data-i18n="v4sMsIntro">17개 시·도에서 2주~한 달 머물며 일할 곳을 찾는 분들을 위한 안내입니다. 전국도착에 등록된 숙소·카페·마트·주차·주유를 실집계로 보여 드리고, 예약은 외부 플랫폼으로 연결합니다. 요금·재고·운영은 외부 플랫폼에서 확인하세요.</p>
+        <p class="v4s-total" data-i18n="v4sTotal">17개 시·도 · 숙소 1154곳 · 작업 카페 971곳 · 생활 인프라 382곳</p>
+      </div>
+      <div class="v4s-chips" id="v4sSidoChips" role="group" aria-label="한달살이 시·도 고르기 — 17개 시·도" data-i18n-aria="v4sChipsAria">
+        <button type="button" class="v4s-chip" data-v4s-city="seoul" aria-pressed="false">서울도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="incheon" aria-pressed="false">인천도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="gyeonggi" aria-pressed="false">경기도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="gangwon" aria-pressed="false">강원도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="daejeon" aria-pressed="false">대전도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="sejong" aria-pressed="false">세종도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="chungbuk" aria-pressed="false">충북도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="chungnam" aria-pressed="false">충남도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="gwangju" aria-pressed="false">광주도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="jeonbuk" aria-pressed="false">전북도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="jeonnam" aria-pressed="false">전남도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="busan" aria-pressed="false">부산도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="daegu" aria-pressed="false">대구도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="ulsan" aria-pressed="false">울산도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="gyeongbuk" aria-pressed="false">경북도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="gyeongnam" aria-pressed="false">경남도착</button>
+        <button type="button" class="v4s-chip" data-v4s-city="jeju" aria-pressed="false">제주도착</button>
+      </div>
+      <div class="v4s-ctl">
+        <button type="button" class="v4s-pet" id="v4sPetToggle" data-v4s-pet="0" aria-pressed="false" data-i18n="v4sPetToggle">🐾 반려견 동반 가능</button>
+      </div>
+      <div class="v4s-body" id="v4sBody" aria-live="polite"><p class="v4s-empty" data-i18n="v4sPickSido">시·도를 누르면 그 시·도의 숙소·작업 카페·생활 인프라를 실집계로 보여 드립니다.</p></div>
+      <p class="v4s-tip" data-i18n="v4sMsTip">ℹ️ 와이파이·콘센트·좌석 같은 업무 환경은 매장마다 달라 방문 전에 확인하세요. 숙소 요금은 유형 기준 추정치이며 실제 요금·공실은 예약처에서 확인합니다.</p>
+      <div class="v4s-links" id="v4sLinks">
+        <h3 class="v4s-lh" data-i18n="v4sStayH">🏨 숙소 · 장기숙박 예약 연결</h3>
+        <p class="v4s-ls" data-i18n="v4sStaySub">선택한 시·도를 기준으로 연결합니다. 플랫폼에 따라 검색어·지역 페이지 주소에 시·도 이름이 들어가고, 그 외에는 전국 페이지로 연결합니다.</p>
+        <div class="v4s-lgrid v4s-lgrid-stay">
+<a class="v4s-lc v4s-lc-stay" data-v4s-lt="long_stay" data-v4s-plat="mrmention" data-v4s-city="seoul" href="https://www.mrmention.co.kr/monthly-stay/seoul" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkMrmention">미스터멘션</b><span class="v4s-lc-d" data-i18n="v4sLinkMrmentionD">한달살이 전문 · 20일 이상 장기 숙박</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+<a class="v4s-lc v4s-lc-stay" data-v4s-lt="long_stay" data-v4s-plat="liveanywhere" data-v4s-city="seoul" href="https://www.liveanywhere.me/ko/accommodations/search-result?view-category-id=4" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkLiveanywhere">리브애니웨어</b><span class="v4s-lc-d" data-i18n="v4sLinkLiveanywhereD">1주~한 달 단기임대 · 한달살기</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+<a class="v4s-lc v4s-lc-stay" data-v4s-lt="long_stay" data-v4s-plat="naver-stay" data-v4s-city="seoul" href="https://search.naver.com/search.naver?where=nexearch&amp;sm=top_hty&amp;fbm=0&amp;ie=utf8&amp;query=%EC%84%9C%EC%9A%B8%20%ED%95%9C%EB%8B%AC%EC%82%B4%EC%9D%B4%20%EC%88%99%EC%86%8C" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkNaverStay">네이버 숙소 검색</b><span class="v4s-lc-d" data-i18n="v4sLinkNaverStayD">선택한 시·도 한달살이 숙소 검색</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+<a class="v4s-lc v4s-lc-stay" data-v4s-lt="long_stay" data-v4s-plat="airbnb" data-v4s-city="seoul" href="https://www.airbnb.co.kr/s/%EC%84%9C%EC%9A%B8--%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD/homes" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkAirbnb">에어비앤비</b><span class="v4s-lc-d" data-i18n="v4sLinkAirbnbD">선택한 시·도 장기 숙박 검색</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+        </div>
+        <h3 class="v4s-lh" data-i18n="v4sCarH">🚗 렌터카 예약 · 가격 비교</h3>
+        <p class="v4s-ls" data-i18n="v4sCarSub">단기 여행부터 한 달 장기 렌트까지 — 선택한 시·도 기준으로 연결합니다.</p>
+        <div class="v4s-lgrid v4s-lgrid-car">
+<a class="v4s-lc v4s-lc-car" data-v4s-lt="rental_car" data-v4s-plat="socar" data-v4s-city="seoul" href="https://www.socar.kr/" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkSocar">쏘카</b><span class="v4s-lc-d" data-i18n="v4sLinkSocarD">단기·장기 카셰어링</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+<a class="v4s-lc v4s-lc-car" data-v4s-lt="rental_car" data-v4s-plat="carmore" data-v4s-city="seoul" href="https://carmore.kr/home/rent" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkCarmore">카모아</b><span class="v4s-lc-d" data-i18n="v4sLinkCarmoreD">렌터카 가격 비교 · 월렌트</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+<a class="v4s-lc v4s-lc-car" data-v4s-lt="rental_car" data-v4s-plat="lotte" data-v4s-city="seoul" href="https://www.lotterentacar.net/hp/kor/main/index.do" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkLotte">롯데렌터카</b><span class="v4s-lc-d" data-i18n="v4sLinkLotteD">전국 렌터카 예약</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+<a class="v4s-lc v4s-lc-car" data-v4s-lt="rental_car" data-v4s-plat="skrent" data-v4s-city="seoul" href="https://rent.skdirect.co.kr/short-rent/" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkSkrent">SK렌터카</b><span class="v4s-lc-d" data-i18n="v4sLinkSkrentD">단기 렌터카 예약</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+<a class="v4s-lc v4s-lc-car" data-v4s-lt="rental_car" data-v4s-plat="naver-rent" data-v4s-city="seoul" href="https://search.naver.com/search.naver?where=nexearch&amp;sm=top_hty&amp;fbm=0&amp;ie=utf8&amp;query=%EC%84%9C%EC%9A%B8%20%EB%A0%8C%ED%8A%B8%EC%B9%B4" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkNaverRent">네이버 렌트카 검색</b><span class="v4s-lc-d" data-i18n="v4sLinkNaverRentD">선택한 시·도 렌터카 검색</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+        </div>
+        <p class="v4s-note" data-i18n="v4sLinksNote">외부 플랫폼으로 이동해 요금·재고를 확인합니다. 전국도착은 예약·결제에 관여하지 않습니다.</p>
+        <h3 class="v4s-lh" data-i18n="v4sOffH">🏛️ 한국관광공사 · 지자체 워케이션 공식 안내</h3>
+        <p class="v4s-ls" data-i18n="v4sOffSub">한국관광공사와 지자체가 운영하는 공식 페이지입니다. 지원 사업·공고는 해마다 달라집니다.</p>
+        <div class="v4s-lgrid v4s-lgrid-off">
+<a class="v4s-lc v4s-lc-off" data-v4s-lt="official_program" data-v4s-plat="visitkorea" data-v4s-city="seoul" href="https://korean.visitkorea.or.kr/" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkVisitkorea">대한민국 구석구석</b><span class="v4s-lc-d" data-i18n="v4sLinkVisitkoreaD">한국관광공사 공식 관광 포털</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+<a class="v4s-lc v4s-lc-off" data-v4s-lt="official_program" data-v4s-plat="knto" data-v4s-city="seoul" href="https://www.knto.or.kr/" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkKnto">한국관광공사</b><span class="v4s-lc-d" data-i18n="v4sLinkKntoD">워케이션 사업 안내</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+<a class="v4s-lc v4s-lc-off" data-v4s-lt="official_program" data-v4s-plat="wk-guide" data-v4s-city="seoul" href="https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=9a344339-0781-459a-8576-395b86ff24f3" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkWkGuide">2026 전국 워케이션 안내</b><span class="v4s-lc-d" data-i18n="v4sLinkWkGuideD">대한민국 구석구석 — 전국 워케이션 신청 안내</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+<a class="v4s-lc v4s-lc-off" data-v4s-lt="official_program" data-v4s-plat="gw-worcation" data-v4s-city="seoul" href="https://worcation.co.kr/gw" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkGwWk">강원 워케이션</b><span class="v4s-lc-d" data-i18n="v4sLinkGwWkD">강원특별자치도·강원관광재단 공식 프로그램</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+<a class="v4s-lc v4s-lc-off" data-v4s-lt="official_program" data-v4s-plat="busan-worcation" data-v4s-city="seoul" href="https://www.busaness.com/" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkBusanWk">부산 워케이션</b><span class="v4s-lc-d" data-i18n="v4sLinkBusanWkD">부산광역시 워케이션 신청·안내</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+<a class="v4s-lc v4s-lc-off" data-v4s-lt="official_program" data-v4s-plat="hyuil" data-v4s-city="seoul" href="https://thehyuil.co.kr/programs/search?group=kto-workation&amp;tab=list&amp;page=1" target="_blank" rel="noopener"><span class="v4s-lc-tx"><b class="v4s-lc-n" data-i18n="v4sLinkHyuil">더휴일 · 워케이션</b><span class="v4s-lc-d" data-i18n="v4sLinkHyuilD">한국관광공사 워케이션 프로그램 검색·신청</span></span><span class="v4s-lc-go" aria-hidden="true">↗</span></a>
+        </div>
+        <p class="v4s-note" data-i18n="v4sOffNote">공고 시기·지원 조건은 지자체 공식 페이지에서 확인하세요.</p>
+      </div>
+    </section>
+
     <div class="v4p-places" id="v4pPlaces">
 
       <div class="hero-chips v4p-stats">
@@ -602,10 +675,11 @@
                 </div>
               </div>
               <div class="gwp-field"><span class="gwp-lbl"><b>03</b> <span data-i18n="dSpan">기간</span></span>
-                <div class="gwp-chips" role="group" aria-label="기간" data-i18n-aria="dSpan">
+                <div class="gwp-chips v4s-span-chips" role="group" aria-label="기간" data-i18n-aria="dSpan">
                   <button class="gwp-chip" type="button" data-dspan="0" aria-pressed="false" data-i18n="day_0">☀️ 당일</button>
                   <button class="gwp-chip" type="button" data-dspan="1" aria-pressed="true" data-i18n="day_1">🌙 1박 2일</button>
                   <button class="gwp-chip" type="button" data-dspan="2" aria-pressed="false" data-i18n="day_2">🗓 2박 3일</button>
+                  <button class="gwp-chip" type="button" data-dspan="3" aria-pressed="false" data-i18n="day_3">🗓 3박 4일</button>
                 </div>
               </div>
               <div class="gwp-field"><span class="gwp-lbl"><b>04</b> <span data-i18n="dTheme">여행 취향</span> <small>(<span data-i18n="multi">복수 선택</span>)</small></span>
@@ -744,7 +818,7 @@
       <button id="partnerOpen" class="btn ghost sm" type="button"><span aria-hidden="true">🏢</span> <span data-i18n="partnerBtn">입점·제휴 신청</span></button>
     </div>
     <p class="foot-note" data-i18n="footNote">관광 정보는 변경될 수 있으니 방문 전 운영시간·요금·휴무를 꼭 한 번 더 확인하세요. 지도 좌표·요약은 공개·공식 자료를 정리한 것이며, 도로 경로는 OSRM(실시간 교통 미반영) 기준입니다. 방문 통계는 Google Analytics 익명 통계로만 수집됩니다. 회원 이메일·닉네임과 게시글·댓글·분실물·정보 오류 제보·저장 일정은 Supabase(서울 리전)에 보관되며, 비밀번호는 저장하지 않습니다.</p>
-    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4r · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 1,005곳(강원도착) · 제주 280곳(제주도착) · 15개 시·도 6,824곳 확충 · 반려견 동반 854곳 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase) · 하단 5탭 · 반려견·외국인 특화 2축 · B2G/B2B 협력 안내</p>
+    <p class="foot-meta" id="footMeta" data-i18n="footMeta">전국도착 v4s · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 1,005곳(강원도착) · 제주 280곳(제주도착) · 15개 시·도 6,824곳 확충 · 반려견 동반 854곳 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase) · 하단 5탭 · 반려견·외국인 특화 2축 · B2G/B2B 협력 안내</p>
   </div>
 </footer>
 
@@ -876,6 +950,7 @@
         <button type="button" class="v4p-drq-btn" data-v4p-go="drlang"><span aria-hidden="true">🌐</span> <span data-i18n="v4pQLang">언어 설정</span></button>
         <button type="button" class="v4p-drq-btn" data-v4p-go="size"><span aria-hidden="true">🔍</span> <span data-i18n="v4pQSize">글씨 크기</span></button>
         <button type="button" class="v4p-drq-btn" data-v4p-go="biz"><span aria-hidden="true">🤝</span> <span data-i18n="v4pQBiz">지자체·업체 협력 안내</span></button>
+        <button type="button" class="v4p-drq-btn v4s-drq-btn" data-v4s-drawer="month"><span aria-hidden="true">🏡</span> <span data-i18n="v4sQMonth">한달살이 · 워케이션</span></button>
       </div>
       <div class="v4p-recent" id="v4pRecent" hidden></div>
     </div>
@@ -1110,6 +1185,6 @@
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <button id="toTop" class="to-top" type="button" aria-label="맨 위로" data-i18n-aria="toTopAria" hidden>↑</button>
 
-<script src="assets/app.js?v=4r"></script>
+<script src="assets/app.js?v=4s"></script>
 </body>
 </html>

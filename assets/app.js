@@ -428,7 +428,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ["전국도착 v4r · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 1,005곳(강원도착) · 제주 280곳(제주도착) · 15개 시·도 6,824곳 확충 · 반려견 동반 854곳 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase) · 하단 5탭 · 반려견·외국인 특화 2축 · B2G/B2B 협력 안내", "Jeonguk Dochak v4r · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 1,005 (Gangwon Dochak) · Jeju 280 (Jeju Dochak) · 6,824 places added across 15 regions · 854 pet-friendly places · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026 · member sign-in · community · lost & found · info error reports · saved plans (Supabase) · 5 bottom tabs · pet & visitor 2-axis · B2G/B2B partnerships", "全国到着 v4r・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原1,005（江原到着）・済州280（済州到着）・15市・道6,824か所を拡充・ペット同伴854か所・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12 · 会員ログイン・コミュニティ・落とし物・情報誤り報告・日程保存（Supabase） · 下部5タブ・ペット・外国人特化2軸・B2G/B2B連携案内", "全国到达 v4r · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原1,005处(江原到达) · 济州280处(济州到达) · 15个市·道扩充6,824处 · 可携宠物854处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12 · 会员登录·社区·失物招领·信息错误报告·行程保存(Supabase) · 底部5标签 · 宠物·外国人特色2轴 · B2G/B2B合作指南"],
+    footMeta: ["전국도착 v4s · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 1,005곳(강원도착) · 제주 280곳(제주도착) · 15개 시·도 6,824곳 확충 · 반려견 동반 854곳 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase) · 하단 5탭 · 반려견·외국인 특화 2축 · B2G/B2B 협력 안내", "Jeonguk Dochak v4s · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 1,005 (Gangwon Dochak) · Jeju 280 (Jeju Dochak) · 6,824 places added across 15 regions · 854 pet-friendly places · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026 · member sign-in · community · lost & found · info error reports · saved plans (Supabase) · 5 bottom tabs · pet & visitor 2-axis · B2G/B2B partnerships", "全国到着 v4s・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原1,005（江原到着）・済州280（済州到着）・15市・道6,824か所を拡充・ペット同伴854か所・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12 · 会員ログイン・コミュニティ・落とし物・情報誤り報告・日程保存（Supabase） · 下部5タブ・ペット・外国人特化2軸・B2G/B2B連携案内", "全国到达 v4s · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原1,005处(江原到达) · 济州280处(济州到达) · 15个市·道扩充6,824处 · 可携宠物854处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12 · 会员登录·社区·失物招领·信息错误报告·行程保存(Supabase) · 底部5标签 · 宠物·外国人特色2轴 · B2G/B2B合作指南"],
     /* ── v4e: 강원도착 v47처럼 맞춘 첫 화면·지도·동선·상태 스트립·글씨 크기 ── */
     stepSearch: ['통합 검색 & 여행 시작', 'Integrated search & trip start', '統合検索＆旅のスタート', '综合搜索 & 开始旅行'],
     hubSearchPh: ['시·도·지역·별칭 검색', 'Search regions · cities · nicknames', '市・道・地域・ニックネーム検索', '搜索市·道·地区·昵称'],
@@ -981,6 +981,78 @@
     v4qPR_beach_no_swim: ['해수욕장 입수 불가', 'No swimming at beach', '海水浴場で入水不可', '海滩不可下水'],
     v4qPR_cert: ['등록·인식표', 'ID tag required', '登録・名札', '需登记牌'],
     v4qPR_old: ['오래된 자료 · 방문 전 확인', 'Older data · confirm before visiting', '古い資料・訪問前に要確認', '较早资料·访问前请确认'],
+    /* v4s: 3박 4일 · 한달살이·워케이션 허브 · GA4 */
+    day_3: ['🗓 3박 4일', '🗓 3 nights 4 days', '🗓 3泊4日', '🗓 3晚4天'],
+    v4nSpan3n: ['3박 4일', '3 nights 4 days', '3泊4日', '4天3夜'],
+    v4sEntryT: ['한달살이 · 워케이션', 'Month-long stay · Workation', '1か月滞在・ワーケーション', '长住·工作度假'],
+    v4sEntryS: ['숙소 1,154곳 · 작업 카페 971곳 · 생활 인프라 382곳 · 장기숙박·렌터카 연결', '1,154 stays · 971 work cafés · 382 everyday amenities · long-stay & rental-car links', '宿泊1,154か所・作業カフェ971か所・生活インフラ382か所・長期宿泊・レンタカー接続', '住宿1,154处·工作咖啡971处·生活设施382处·长住与租车链接'],
+    v4sEntryAria: ['한달살이 · 워케이션 — 장기 체류 숙소·렌터카·생활 인프라 보기', 'Month-long stay · Workation — view long-stay lodging, rental cars and everyday amenities', '1か月滞在・ワーケーション — 長期滞在の宿泊・レンタカー・生活インフラを見る', '长住·工作度假 — 查看长住住宿、租车与生活设施'],
+    v4sQMonth: ['한달살이 · 워케이션', 'Month-long stay', '1か月滞在・ワーケーション', '长住·工作度假'],
+    v4sKicker: ['한달살이 · 워케이션', 'Month-long stay · Workation', '1か月滞在・ワーケーション', '长住 · 工作度假'],
+    v4sMsTitle: ['🏡 한달살이 · 워케이션 — 장기 체류 숙소 · 작업 카페 · 생활 인프라', '🏡 Month-long stay · Workation — long-stay lodging, work-friendly cafés, everyday amenities', '🏡 1か月滞在・ワーケーション — 長期滞在の宿泊・作業カフェ・生活インフラ', '🏡 长住·工作度假 — 长住住宿·工作咖啡·生活设施'],
+    v4sMsIntro: ['17개 시·도에서 2주~한 달 머물며 일할 곳을 찾는 분들을 위한 안내입니다. 전국도착에 등록된 숙소·카페·마트·주차·주유를 실집계로 보여 드리고, 예약은 외부 플랫폼으로 연결합니다. 요금·재고·운영은 외부 플랫폼에서 확인하세요.', 'For anyone staying two weeks to a month and working in all 17 regions of Korea. We show real counts of registered stays, cafés, marts, parking and fuel stops from Jeonguk Dochak data, and link reservations to outside platforms. Check prices, availability and opening hours on those platforms.', '韓国の17市・道で2週間〜1か月滞在しながら働く場所を探す方のための案内です。全国ドチャクに登録された宿泊・カフェ・スーパー・駐車場・ガソリンスタンドを実集計で表示し、予約は外部プラットフォームへ連結します。料金・在庫・営業状況は外部プラットフォームでご確認ください。', '为在韩国17个市·道停留两周至一个月并寻找工作地点的人准备的指南。展示全国到达登记的住宿、咖啡、超市、停车场与加油站的真实统计，预约链接到外部平台。价格、库存与营业情况请在外平台确认。'],
+    v4sTotal: ['17개 시·도 · 숙소 1,154곳 · 작업 카페 971곳 · 생활 인프라 382곳', '17 regions · 1,154 stays · 971 work cafés · 382 everyday amenities', '17市・道・宿泊1,154か所・作業カフェ971か所・生活インフラ382か所', '17个市·道 · 住宿1,154处 · 工作咖啡971处 · 生活设施382处'],
+    v4sChipsAria: ['한달살이 시·도 고르기 — 17개 시·도', 'Choose a region for your long stay — 17 regions', '1か月滞在の市・道を選ぶ — 17市・道', '选择长住的市·道 — 17个市·道'],
+    v4sPetToggle: ['🐾 반려견 동반 가능', '🐾 Pet-friendly allowed', '🐾 ペット同伴可', '🐾 可携宠物'],
+    v4sPickSido: ['시·도를 누르면 그 시·도의 숙소·작업 카페·생활 인프라를 실집계로 보여 드립니다.', 'Tap a region to see its stays, work-friendly cafés and everyday amenities from real data.', '市・道を押すと、その市・道の宿泊・作業カフェ・生活インフラを実集計で表示します。', '点击市·道即可查看该地区住宿、工作咖啡与生活设施的真实统计。'],
+    v4sLoading: ['불러오는 중…', 'Loading…', '読み込み中…', '加载中…'],
+    v4sLoadErr: ['시·도 데이터를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.', 'Could not load the region data. Please try again.', '市・道のデータを読み込めませんでした。しばらくしてから再試行してください。', '未能加载该地区数据，请稍后重试。'],
+    v4sRetry: ['↻ 다시 시도', '↻ Retry', '↻ 再試行', '↻ 重试'],
+    v4sMsTip: ['ℹ️ 와이파이·콘센트·좌석 같은 업무 환경은 매장마다 달라 방문 전에 확인하세요. 숙소 요금은 유형 기준 추정치이며 실제 요금·공실은 예약처에서 확인합니다.', 'ℹ️ Work amenities such as Wi-Fi, power outlets and seating vary by venue — check before you visit. Stay prices are estimates by lodging type; confirm actual rates and availability with the booking provider.', 'ℹ️ Wi-Fi・コンセント・席などの作業環境は店舗ごとに異なりますので、訪問前にご確認ください。宿泊料金は宿泊タイプ別の目安で、実際の料金・空室は予約先でご確認ください。', 'ℹ️ Wi-Fi、插座、座位等办公环境因店而异，到访前请确认。住宿价格为按类型估算的参考价，实际价格与空房请向预订处确认。'],
+    v4sStayH: ['🏨 숙소 · 장기숙박 예약 연결', '🏨 Stays · long-stay booking links', '🏨 宿泊・長期滞在の予約リンク', '🏨 住宿·长住预订链接'],
+    v4sStaySub: ['선택한 시·도를 기준으로 연결합니다. 플랫폼에 따라 검색어·지역 페이지 주소에 시·도 이름이 들어가고, 그 외에는 전국 페이지로 연결합니다.', 'Linked by the selected region. Where the platform supports it, the region name goes into the search query or region page address; otherwise the link opens the nationwide page.', '選択した市・道を基準に接続します。プラットフォームによって検索語や地域ページのアドレスに市・道名が入り、それ以外は全国ページに接続します。', '按所选市·道链接。视平台而定，市·道名称会进入搜索词或地区页面地址；否则链接到全国页面。'],
+    v4sCarH: ['🚗 렌터카 예약 · 가격 비교', '🚗 Rental cars · booking and comparison', '🚗 レンタカー予約・価格比較', '🚗 租车预约·价格比较'],
+    v4sCarSub: ['단기 여행부터 한 달 장기 렌트까지 — 선택한 시·도 기준으로 연결합니다.', 'From short trips to month-long rentals — linked by the selected region.', '短期旅行から1か月の長期レンタルまで — 選択した市・道を基準に接続します。', '从短期旅行到一个月长租 — 按所选市·道链接。'],
+    v4sLinksNote: ['외부 플랫폼으로 이동해 요금·재고를 확인합니다. 전국도착은 예약·결제에 관여하지 않습니다.', 'You will move to an outside platform to check prices and availability. Jeonguk Dochak does not take part in booking or payment.', '外部プラットフォームに移動して料金・在庫を確認します。全国ドチャクは予約・決済に関与しません。', '将跳转到外部平台查看价格与库存。全国到达不参与预约与支付。'],
+    v4sOffH: ['🏛️ 한국관광공사 · 지자체 워케이션 공식 안내', '🏛️ Official KTO · local government workation information', '🏛️ 韓国観光公社・自治体のワーケーション公式案内', '🏛️ 韩国观光公社·地方政府工作度假官方指南'],
+    v4sOffSub: ['한국관광공사와 지자체가 운영하는 공식 페이지입니다. 지원 사업·공고는 해마다 달라집니다.', 'Official pages run by the Korea Tourism Organization and local governments. Support programs and notices change every year.', '韓国観光公社と自治体が運営する公式ページです。支援事業・公告は年ごとに変わります。', '由韩国观光公社与地方政府运营的官方页面。扶持项目与公告每年不同。'],
+    v4sOffNote: ['공고 시기·지원 조건은 지자체 공식 페이지에서 확인하세요.', 'Check notice dates and eligibility conditions on the official local government pages.', '公告時期・支援条件は自治体の公式ページでご確認ください。', '公告时间·支持条件请在地方自治团体官方页面确认。'],
+    v4sLinkMrmention: ['미스터멘션', 'Mr. Mention', 'ミスターメンション', 'Mr. Mention'],
+    v4sLinkMrmentionD: ['한달살이 전문 · 20일 이상 장기 숙박', 'Long-stay specialist · 20+ day stays', '1か月滞在専門・20日以上の長期宿泊', '长住专门·20天以上长期住宿'],
+    v4sLinkLiveanywhere: ['리브애니웨어', 'LiveAnywhere', 'リブエニウェア', 'LiveAnywhere'],
+    v4sLinkLiveanywhereD: ['1주~한 달 단기임대 · 한달살기', '1 week to 1 month short-term rentals · month-long stays', '1週間〜1か月の短期賃貸・1か月滞在', '一周至一个月短租·长住'],
+    v4sLinkNaverStay: ['네이버 숙소 검색', 'Naver stay search', 'Naver 宿泊検索', 'Naver 住宿搜索'],
+    v4sLinkNaverStayD: ['선택한 시·도 한달살이 숙소 검색', 'Search long-stay lodging in the selected region', '選択した市・道の1か月滞在宿泊を検索', '搜索所选市·道的长住住宿'],
+    v4sLinkAirbnb: ['에어비앤비', 'Airbnb', 'Airbnb', 'Airbnb'],
+    v4sLinkAirbnbD: ['선택한 시·도 장기 숙박 검색', 'Search long stays in the selected region', '選択した市・道の長期宿泊を検索', '搜索所选市·道的长住'],
+    v4sLinkSocar: ['쏘카', 'SOCAR', 'SOCAR', 'SOCAR'],
+    v4sLinkSocarD: ['단기·장기 카셰어링', 'Short- and long-term car sharing', '短期・長期カーシェアリング', '短期·长期共享汽车'],
+    v4sLinkCarmore: ['카모아', 'Carmore', 'カモア', 'Carmore'],
+    v4sLinkCarmoreD: ['렌터카 가격 비교 · 월렌트', 'Rental car price comparison · monthly rent', 'レンタカー価格比較・月レンタル', '租车价格比较·月租'],
+    v4sLinkLotte: ['롯데렌터카', 'Lotte Rent-a-Car', 'ロッテレンタカー', '乐天租车'],
+    v4sLinkLotteD: ['전국 렌터카 예약', 'Nationwide rental car booking', '全国レンタカー予約', '全国租车预约'],
+    v4sLinkSkrent: ['SK렌터카', 'SK Rent-a-Car', 'SKレンタカー', 'SK租车'],
+    v4sLinkSkrentD: ['단기 렌터카 예약', 'Short-term rental car booking', '短期レンタカー予約', '短期租车预约'],
+    v4sLinkNaverRent: ['네이버 렌트카 검색', 'Naver rental car search', 'Naver レンタカー検索', 'Naver 租车搜索'],
+    v4sLinkNaverRentD: ['선택한 시·도 렌터카 검색', 'Search rental cars in the selected region', '選択した市・道のレンタカーを検索', '搜索所选市·道的租车'],
+    v4sLinkVisitkorea: ['대한민국 구석구석', 'Visit Korea', '大韓民国ぐるり旅', '韩国旅游指南'],
+    v4sLinkVisitkoreaD: ['한국관광공사 공식 관광 포털', 'Official Korea Tourism Organization travel portal', '韓国観光公社の公式観光ポータル', '韩国观光公社官方旅游门户'],
+    v4sLinkKnto: ['한국관광공사', 'Korea Tourism Organization', '韓国観光公社', '韩国观光公社'],
+    v4sLinkKntoD: ['워케이션 사업 안내', 'Workation program information', 'ワーケーション事業案内', '工作度假事业介绍'],
+    v4sLinkWkGuide: ['2026 전국 워케이션 안내', '2026 nationwide workation guide', '2026年全国ワーケーション案内', '2026全国工作度假指南'],
+    v4sLinkWkGuideD: ['대한민국 구석구석 — 전국 워케이션 신청 안내', 'Visit Korea — how to apply for nationwide workation programs', '大韓民国ぐるり旅 — 全国ワーケーション申込案内', '韩国旅游指南 — 全国工作度假申请指南'],
+    v4sLinkGwWk: ['강원 워케이션', 'Gangwon Workation', '江原ワーケーション', '江原工作度假'],
+    v4sLinkGwWkD: ['강원특별자치도·강원관광재단 공식 프로그램', 'Official program of Gangwon State and the Gangwon Tourism Organization', '江原特別自治道・江原観光財団の公式プログラム', '江原特别自治道·江原观光财团官方项目'],
+    v4sLinkBusanWk: ['부산 워케이션', 'Busan Workation', '釜山ワーケーション', '釜山工作度假'],
+    v4sLinkBusanWkD: ['부산광역시 워케이션 신청·안내', 'Busan workation application and information', '釜山広域市ワーケーションの申込・案内', '釜山广域市工作度假申请·指南'],
+    v4sLinkHyuil: ['더휴일 · 워케이션', 'The Hyuil · Workation', 'ザ・ヒュイル・ワーケーション', 'The Hyuil · 工作度假'],
+    v4sLinkHyuilD: ['한국관광공사 워케이션 프로그램 검색·신청', 'Search and apply for Korea Tourism Organization workation programs', '韓国観光公社ワーケーションプログラムの検索・申込', '韩国观光公社工作度假项目搜索·申请'],
+    v4sTStay: ['🏨 숙소', '🏨 Stays', '🏨 宿泊', '🏨 住宿'],
+    v4sTCafe: ['💻 작업하기 좋은 카페', '💻 Work-friendly cafés', '💻 作業しやすいカフェ', '💻 适合工作的咖啡厅'],
+    v4sTInfra: ['🛒 생활 인프라', '🛒 Everyday amenities', '🛒 生活インフラ', '🛒 生活设施'],
+    v4sTMart: ['🛒 마트·시장', '🛒 Marts · markets', '🛒 スーパー・市場', '🛒 超市·市场'],
+    v4sTPark: ['🅿️ 주차', '🅿️ Parking', '🅿️ 駐車場', '🅿️ 停车场'],
+    v4sTFuel: ['⛽ 주유·휴게소', '⛽ Fuel · rest stops', '⛽ ガソリンスタンド・休憩所', '⛽ 加油站·服务区'],
+    v4sPn: ['({0}곳)', '({0})', '({0}か所)', '({0}处)'],
+    v4sCity: ['🏡 {0} 한달살이', '🏡 {0} long stay', '🏡 {0}の1か月滞在', '🏡 {0}长住'],
+    v4sSum: ['숙소 {0}곳 · 작업 카페 {1}곳 · 생활 인프라 {2}곳', '{0} stays · {1} work cafés · {2} everyday amenities', '宿泊{0}か所・作業カフェ{1}か所・生活インフラ{2}か所', '住宿{0}处·工作咖啡{1}处·生活设施{2}处'],
+    v4sPetOn: ['🐾 반려견 동반 가능만 표시 중 — 숙소 {0}곳 · 카페 {1}곳', '🐾 Pet-friendly only — {0} stays · {1} cafés', '🐾 ペット同伴可のみ表示中 — 宿泊{0}か所・カフェ{1}か所', '🐾 仅显示可携宠物 — 住宿{0}处·咖啡{1}处'],
+    v4sLegend: ['🐾 = 반려견 동반 가능', '🐾 = pet-friendly', '🐾 = ペット同伴可', '🐾 = 可携宠物'],
+    v4sNone: ['등록 없음', 'None listed', '登録なし', '暂无登记'],
+    v4sNoStay: ['이 시·도에 등록된 숙소가 아직 없어요. 아래 외부 예약처에서 확인해 보세요.', 'No stays registered in this region yet. Check the booking sites below.', 'この市・道に登録された宿泊はまだありません。下の予約サイトでご確認ください。', '该市·道尚无登记的住宿。请在下方预订网站查看。'],
+    v4sNoCafe: ['이 시·도에 등록된 카페가 아직 없어요.', 'No cafés registered in this region yet.', 'この市・道に登録されたカフェはまだありません。', '该市·道尚无登记的咖啡厅。'],
+    v4sPetNoStay: ['이 시·도에는 반려견 동반 가능 숙소 등록이 없어요. 외부 예약처에서 동반 여부를 확인해 보세요.', 'No pet-friendly stays registered in this region yet. Check pet policy on the booking sites below.', 'この市・道にはペット同伴可の宿泊の登録がありません。下の予約サイトで同伴の可否をご確認ください。', '该市·道暂无登记的宠物友好住宿。请在下方预订网站确认是否允许携带宠物。'],
+    v4sPetNoCafe: ['이 시·도에는 반려견 동반 가능 카페 등록이 없어요.', 'No pet-friendly cafés registered in this region yet.', 'この市・道にはペット同伴可のカフェの登録がありません。', '该市·道暂无登记的宠物友好咖啡厅。'],
     v4qPR_check: ['방문 전 확인', 'Confirm before visiting', '訪問前に要確認', '访问前请确认'],
   };
   function t(key) {
@@ -3123,7 +3195,7 @@
         return '<button class="opt-chip" type="button" ' + attr + '="' + k + '" aria-pressed="' + (cur === k) + '">' + esc(t(k)) + '</button>';
       }).join('');
     }
-    row($('#itinDays'), ['day_0', 'day_1', 'day_2'], 'day_' + STATE.itin.days, 'data-days');
+    row($('#itinDays'), ['day_0', 'day_1', 'day_2', 'day_3'], 'day_' + STATE.itin.days, 'data-days');
     row($('#itinTheme'), THEMES.map(function (x) { return 'th_' + x; }), 'th_' + STATE.itin.theme, 'data-theme');
     row($('#itinWho'), WHOS.map(function (x) { return 'who_' + x; }), 'who_' + STATE.itin.who, 'data-who');
   }
@@ -3249,8 +3321,9 @@
       dayArr.push({ stops: dayItems, km: dayKm });
     }
     STATE.itinIds = flat; STATE.itinData = { days: dayArr, totalKm: totalKm, totalMin: totalMin, mode: STATE.itinMode, days_n: days };
+    var cnEl = $('#calcNights'); if (cnEl) { cnEl.value = days; try { updateCalc(); } catch (eC) {} }
     try { if (STATE.regionId) LS.set('jd.itin.v1.' + STATE.regionId, { ids: flat.slice(), at: new Date().toISOString().slice(0, 16).replace('T', ' '), mode: STATE.itinMode, days: days }); } catch (e) {}
-    var spanTxt = days === 0 ? t('itinDayTrip') : (days === 1 ? (l === 'ko' ? '1박 2일' : l === 'en' ? '1 night 2 days' : l === 'ja' ? '1泊2日' : '1晚2天') : (l === 'ko' ? '2박 3일' : l === 'en' ? '2 nights 3 days' : l === 'ja' ? '2泊3日' : '2晚3天'));
+    var spanTxt = days === 0 ? t('itinDayTrip') : t('day_' + Math.min(3, days)).replace(/^\S+\s+/, '');
     var html = '<div class="itin-total">' + esc(t('itinSummary', spanTxt, flat.length, totalKm.toFixed(1), durTxt(totalMin))) + '</div>';
     var trMode = tmodeNow();
     html += '<div class="itin-note" id="itinNote">' + esc(t(trMode === 'bus' ? 'itinNoteBus' : trMode === 'walk' ? 'itinNoteWalk' : 'itinNoteCar')) + '</div>';
@@ -5445,7 +5518,7 @@
   function v4jBuildIcs(kind) {
     var stops = v4jStops(kind); if (!stops.length) return '';
     var base = v4jBaseDate();
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4r//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4s//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
       'X-WR-CALNAME:' + v4jIcsEsc(t('v4jIcsCal', base)), 'X-WR-TIMEZONE:Asia/Seoul',
       'BEGIN:VTIMEZONE', 'TZID:Asia/Seoul', 'BEGIN:STANDARD', 'DTSTART:19700101T000000', 'TZOFFSETFROM:+0900', 'TZOFFSETTO:+0900', 'TZNAME:KST', 'END:STANDARD', 'END:VTIMEZONE'];
     var stamp = v4jStamp(), n = 0;
@@ -6622,7 +6695,7 @@
     if (!STATE.itinIds || !STATE.itinIds.length) return null;
     var ids = STATE.itinIds.slice(0, 40);
     var days = (STATE.itinData && STATE.itinData.days_n) || STATE.itin.days || 0;
-    var span = days >= 2 ? 'v4nSpan2n' : (days === 1 ? 'v4nSpan1n' : 'v4nSpanDay');
+    var span = days >= 3 ? 'v4nSpan3n' : days >= 2 ? 'v4nSpan2n' : (days === 1 ? 'v4nSpan1n' : 'v4nSpanDay');
     return {
       title: (brand ? brand + ' · ' : '') + t(span) + ' ' + t('v4nTabItinShort') + '', summary: t('v4nPlanMeta', ids.length, tmodeLabel(tmodeNow())),
       region_keys: [STATE.regionId], transport_mode: mode,
@@ -6737,7 +6810,7 @@
         scrollToEl('#routeCard');
       } else {
         STATE.itinMode = 'simple';
-        STATE.itin.days = Math.min(2, Math.max(0, Number(pl.days) || 0));
+        STATE.itin.days = Math.min(3, Math.max(0, Number(pl.days) || 0));
         STATE.itin.theme = pl.theme || 'all'; STATE.itin.who = pl.who || 'any';
         renderItinOptions(); buildItinerary(); scrollToEl('#itinCard');
       }
@@ -6984,7 +7057,7 @@
 (function () {
   'use strict';
   if (window.__JD_V4P) return;
-  var W = window.__JD_V4P = { version: 'v4r', clicks: 0, recentWrites: 0 };
+  var W = window.__JD_V4P = { version: 'v4s', clicks: 0, recentWrites: 0 };
   var REC_KEY = 'jd.v4p.recent.v1';
   var REC_MAX = 8;
   var curTab = 'home';
@@ -7409,3 +7482,457 @@
   W.record = record; W.recentList = readRec; W.renderRecent = renderRecent; W.toggleRecent = toggleRecent; W.clearRecent = clearRecent;
   W.petCounts = petCounts; W.updatePetCount = updatePetCount;
 })();
+
+/* v4s:built */
+/* ══ 전국도착 v4s — 3박 4일 코스 · 한달살이·워케이션 허브 · GA4 전환 이벤트 ══
+   ① 3박 4일: T.day_3 · #itinDays · #itinDetail [data-dspan="3"] · buildItinerary 4일 · .ics 4일 · 공유 DAY 4 · 저장/복원 days=3
+   ② 한달살이·워케이션 허브(#v4sMonthStay): 17개 시·도 칩(별칭) · 🐾 반려견 토글 · 실집계 숙소·작업 카페·생활 인프라 · 숙소4·렌터카5·공식6 외부 연결
+   ③ GA4(G-75JMC6HYLZ · PII 0): place_click · external_link_click · month_stay_open · b2g_inquiry_submit · b2b_inquiry_submit · pet_hub_open · lang_switch
+   기존 window.__JD / window.__JD_STATE / window.__JD_T / window.__JD_V4P 만 사용한다. */
+(function () {
+  'use strict';
+  if (window.__JD_V4S) return;
+  var VER = 'v4s';
+  var GA_ID = 'G-75JMC6HYLZ';
+  var COUNTS = {"total":{"stays":1154,"cafes":971,"infra":382,"petStays":136,"petCafes":101},"bySido":{"seoul":{"stays":92,"cafes":107,"infra":18,"petStays":3,"petCafes":7},"incheon":{"stays":65,"cafes":68,"infra":10,"petStays":13,"petCafes":5},"gyeonggi":{"stays":118,"cafes":93,"infra":24,"petStays":8,"petCafes":3},"gangwon":{"stays":112,"cafes":97,"infra":132,"petStays":64,"petCafes":42},"daejeon":{"stays":48,"cafes":41,"infra":12,"petStays":2,"petCafes":3},"sejong":{"stays":28,"cafes":59,"infra":5,"petStays":2,"petCafes":3},"chungbuk":{"stays":56,"cafes":35,"infra":9,"petStays":3,"petCafes":3},"chungnam":{"stays":72,"cafes":60,"infra":9,"petStays":5,"petCafes":4},"gwangju":{"stays":48,"cafes":56,"infra":12,"petStays":2,"petCafes":3},"jeonbuk":{"stays":64,"cafes":34,"infra":13,"petStays":4,"petCafes":5},"jeonnam":{"stays":72,"cafes":31,"infra":13,"petStays":5,"petCafes":4},"busan":{"stays":87,"cafes":77,"infra":14,"petStays":3,"petCafes":3},"daegu":{"stays":60,"cafes":56,"infra":11,"petStays":4,"petCafes":5},"ulsan":{"stays":55,"cafes":32,"infra":10,"petStays":3,"petCafes":3},"gyeongbuk":{"stays":78,"cafes":54,"infra":13,"petStays":4,"petCafes":3},"gyeongnam":{"stays":65,"cafes":55,"infra":14,"petStays":4,"petCafes":3},"jeju":{"stays":34,"cafes":16,"infra":63,"petStays":7,"petCafes":2}}};
+  var W = window.__JD_V4S = { version: VER, sent: 0, events: {}, counts: COUNTS };
+
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function ST() { return (window.__JD && window.__JD.state) ? window.__JD.state : null; }
+  function lang() {
+    var s = ST(); if (s && s.lang) return s.lang;
+    var d = String(document.documentElement.getAttribute('lang') || 'ko');
+    return d.indexOf('zh') === 0 ? 'zh' : (d === 'en' || d === 'ja') ? d : 'ko';
+  }
+  function T(k) {
+    try {
+      var d = window.__JD_T;
+      if (d && d[k]) {
+        var i = lang() === 'en' ? 1 : lang() === 'ja' ? 2 : lang() === 'zh' ? 3 : 0;
+        var v = d[k][i] != null ? d[k][i] : d[k][0];
+        if (v != null) return String(v);
+      }
+    } catch (e) {}
+    return k;
+  }
+  function TF(k, a, b, c) {
+    return String(T(k)).replace(/\{0\}/g, a == null ? '' : a).replace(/\{1\}/g, b == null ? '' : b).replace(/\{2\}/g, c == null ? '' : c);
+  }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function str(v, n) {
+    v = (v == null ? '' : String(v)).replace(/[\r\n\t]+/g, ' ').replace(/\s+/g, ' ').replace(/^ +| +$/g, '');
+    n = n || 100;
+    return v.length > n ? v.slice(0, n) : v;
+  }
+  function motion() { try { return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'; } catch (e) { return 'smooth'; } }
+
+  /* ── ⓪ GA4 전송 레이어 — gtag 있으면 실제 전송, 없으면(미니앱 오프라인) 큐에만 적재 ── */
+  var A = window.__JD_ANALYTICS;
+  if (!A) {
+    A = window.__JD_ANALYTICS = { version: '1.0', id: GA_ID, queue: [], max: 300, sent: 0 };
+    A.send = function (name, params) {
+      var p = params || {}, q = {}, k;
+      for (k in p) if (Object.prototype.hasOwnProperty.call(p, k)) q[k] = p[k];
+      q.ts = Date.now();
+      if (A.queue.length >= A.max) A.queue.shift();
+      A.queue.push([name, q]);
+      try {
+        if (typeof window.gtag === 'function') window.gtag('event', name, p);
+        else if (window.dataLayer && window.dataLayer.push) { var o = { event: name }; for (k in p) if (Object.prototype.hasOwnProperty.call(p, k)) o[k] = p[k]; window.dataLayer.push(o); }
+      } catch (e) {}
+      A.sent++;
+      return true;
+    };
+    A.flush = function () { return 0; };
+  }
+  var lastSig = '', lastAt = 0;
+  function send(name, params) {
+    var p = params || {};
+    var sig = name + '|' + JSON.stringify(p);
+    var now = Date.now();
+    if (sig === lastSig && now - lastAt < 450) return false;
+    lastSig = sig; lastAt = now;
+    try { A.send(name, p); } catch (e) { return false; }
+    W.sent++; W.events[name] = (W.events[name] || 0) + 1;
+    return true;
+  }
+  W.send = send; W.analytics = A; W.str = str; W.lang = lang;
+
+  /* ── ① place_click — 카드·TOP6·일정·동선·최근 본 여행지 → 상세 (장소 id·이름·지역·구·분류만) ── */
+  function findPlace(id) {
+    var s = ST();
+    var ps = (s && s.region && s.region.places) || [];
+    for (var i = 0; i < ps.length; i++) if (ps[i] && ps[i].id === id) return ps[i];
+    return null;
+  }
+  document.addEventListener('click', function (ev) {
+    var t = ev.target; if (!t || !t.closest) return;
+    try {
+      var rec = t.closest('[data-v4p-rgo]');
+      if (rec) {
+        var rb = rec.querySelector('b');
+        send('place_click', { place_id: str(rec.getAttribute('data-v4p-rgo') || '', 100), label: str(rb ? rb.textContent : '', 100), region: str(rec.getAttribute('data-v4p-rsido') || '', 40), source: 'recent' });
+        return;
+      }
+      var jd = t.closest('.js-detail');
+      if (jd) {
+        var pid = jd.getAttribute('data-id');
+        var host = jd.closest('[data-id]');
+        if (!pid && host) pid = host.getAttribute('data-id');
+        if (!pid || pid.indexOf('hub:') === 0) return;
+        var src = jd.closest('#top6Sec') ? 'top6' : jd.closest('.itin-out') ? 'itin' : jd.closest('#routeCard') ? 'route' : jd.closest('.pcard') ? 'card' : 'detail';
+        var p = findPlace(pid), s = ST();
+        send('place_click', {
+          place_id: str(pid, 100), label: str(p ? p.name : '', 100), region: str((s && s.regionId) || '', 40),
+          city: str(p ? (p.district || '') : '', 40), category: str(p ? (p.cat || '') : '', 30), source: src
+        });
+      }
+    } catch (e) {}
+  }, true);
+
+  /* ── ② external_link_click — 외부 예약·지도·공식 페이지 (tel:/mailto: 는 link_type 만 · 번호·주소 금지) ── */
+  var CREDIT_HOST = { 'commons.wikimedia.org': 1, 'creativecommons.org': 1, 'web.archive.org': 1, 'www.kogl.or.kr': 1, 'flickr.com': 1, 'www.flickr.com': 1, '500px.com': 1, 'www.500px.com': 1, 'en.wikipedia.org': 1, 'ko.wikipedia.org': 1, 'www.wikidata.org': 1 };
+  function hostType(host, path) {
+    if (host === 'map.naver.com' || host === 'map.kakao.com' || host === 'm.map.kakao.com' || host === 'maps.google.com' || (host === 'www.google.com' && path.indexOf('/maps') === 0)) return 'map';
+    if (host === 'search.naver.com') return 'search';
+    if (host === 'www.youtube.com' || host === 'youtube.com' || host === 'youtu.be' || host === 'www.instagram.com' || host === 'instagram.com') return 'sns';
+    if (/(^|\.)(go\.kr|or\.kr)$/.test(host)) return 'official';
+    return 'web';
+  }
+  function extTrack(a) {
+    var href = String(a.getAttribute('href') || '').replace(/^\s+|\s+$/g, '');
+    if (!href) return false;
+    var low = href.toLowerCase();
+    if (low.indexOf('tel:') === 0) { send('external_link_click', { link_type: 'tel' }); return true; }
+    if (low.indexOf('mailto:') === 0) { send('external_link_click', { link_type: 'email' }); return true; }
+    if (low.indexOf('http:') !== 0 && low.indexOf('https:') !== 0) return false;
+    var u; try { u = new URL(href, location.href); } catch (e) { return false; }
+    if (u.origin === location.origin) return false;
+    var host = (u.hostname || '').toLowerCase();
+    if (!host || CREDIT_HOST[host]) return false;
+    if (host === 'docs.google.com' || host === 'script.google.com' || host === 'fonts.googleapis.com' || host === 'fonts.gstatic.com' || host === 'www.googletagmanager.com' || host === 'www.google-analytics.com') return false;
+    if (a.closest && a.closest('#adminPanel,#v30AdminReqList,#v49mAdminBody')) return false;
+    var type = hostType(host, u.pathname || '');
+    if (a.classList && a.classList.contains('book-btn')) type = 'booking';
+    var lt = a.getAttribute('data-v4s-lt') || '';
+    if (lt) type = lt;
+    var label = str(a.getAttribute('aria-label') || a.textContent || '', 90);
+    var ep = { link_type: type, host: host, label: label };
+    if (lt) { var c = a.getAttribute('data-v4s-city') || ''; if (c) ep.city = str(c, 40); }
+    else { var s = ST(); if (s && s.regionId) ep.region = str(s.regionId, 40); }
+    send('external_link_click', ep);
+    return true;
+  }
+  document.addEventListener('click', function (ev) {
+    var t = ev.target; if (!t || !t.closest) return;
+    try { var a = t.closest('a[href]'); if (a) extTrack(a); } catch (e) {}
+  }, true);
+
+  /* ── ③ pet_hub_open · lang_switch ── */
+  document.addEventListener('click', function (ev) {
+    var t = ev.target; if (!t || !t.closest) return;
+    try {
+      var g = t.closest('[data-v4p-go="pet"]');
+      if (g) {
+        var src = g.closest('#menuModal') ? 'drawer' : (g.id === 'v4pPetCard' ? 'niche_card' : 'link');
+        send('pet_hub_open', { source: src });
+      }
+    } catch (e) {}
+    try {
+      var lb = t.closest('[data-lang]');
+      if (lb) {
+        var to = lb.getAttribute('data-lang') || '';
+        if (to === 'ko' || to === 'en' || to === 'ja' || to === 'zh') {
+          var from = lang();
+          if (from !== to) send('lang_switch', { from_lang: from, to_lang: to });
+        }
+      }
+    } catch (e2) {}
+  }, true);
+
+  /* ── ④ b2g_inquiry_submit · b2b_inquiry_submit — #partnerForm 제출 시 유형·시·도만 (PII 0) ── */
+  document.addEventListener('submit', function (ev) {
+    var f = ev.target;
+    if (!f || f.id !== 'partnerForm') return;
+    try {
+      if (f.getAttribute('aria-busy') !== 'true') return;
+      var blob = String(($('#pKind') || {}).value || '') + ' ' + String(($('#pProduct') || {}).value || '') + ' ' + String(($('#pMsg') || {}).value || '');
+      var type = /지자체|관광재단|실증/.test(blob) ? 'b2g' : (/입점|파트너/.test(blob) ? 'b2b' : '');
+      if (!type) return;
+      var sv = String(($('#pSido') || {}).value || '');
+      var s = ST(), sid = 'other', arr = (s && s.sidos) || [];
+      for (var i = 0; i < arr.length; i++) if (arr[i].ko === sv || arr[i].id === sv) { sid = arr[i].id; break; }
+      send(type === 'b2g' ? 'b2g_inquiry_submit' : 'b2b_inquiry_submit', { city: str(sid, 40), inquiry_type: type });
+    } catch (e) {}
+  }, false);
+
+  /* ══════════ 한달살이 · 워케이션 허브 ══════════ */
+  var CAFE_RE = /카페|커피|로스터리|베이커리|북카페|디저트|찻집|제과/;
+  var S = { sido: '', pet: false, loading: false, err: false, req: 0, cache: {} };
+  var PLAT_BRAND = {
+    mrmention: 'v4sLinkMrmention', liveanywhere: 'v4sLinkLiveanywhere', 'naver-stay': 'v4sLinkNaverStay', airbnb: 'v4sLinkAirbnb',
+    socar: 'v4sLinkSocar', carmore: 'v4sLinkCarmore', lotte: 'v4sLinkLotte', skrent: 'v4sLinkSkrent', 'naver-rent': 'v4sLinkNaverRent',
+    visitkorea: 'v4sLinkVisitkorea', knto: 'v4sLinkKnto', 'wk-guide': 'v4sLinkWkGuide', 'gw-worcation': 'v4sLinkGwWk',
+    'busan-worcation': 'v4sLinkBusanWk', hyuil: 'v4sLinkHyuil'
+  };
+
+  function hasData() { var s = ST(); return !!(s && s.sidos && s.sidos.length >= 17); }
+  function sidMeta(id) {
+    var s = ST(), arr = (s && s.sidos) || [];
+    for (var i = 0; i < arr.length; i++) if (arr[i].id === id) return arr[i];
+    return null;
+  }
+  function sidoName(id) {
+    var m = sidMeta(id); if (!m) return id;
+    var l = lang();
+    return l === 'en' ? (m.en || m.short) : l === 'ja' ? (m.ja || m.short) : l === 'zh' ? (m.zh || m.short) : m.short;
+  }
+  function sidoBrand(id) {
+    var m = sidMeta(id); if (!m) return id;
+    var l = lang();
+    return l === 'en' ? (m.brandEn || m.short) : l === 'ja' ? (m.brandJa || m.short) : l === 'zh' ? (m.brandZh || m.short) : m.brand;
+  }
+  function aggregate(region) {
+    var o = { stays: [], cafes: [], mart: [], market: [], park: [], fuel: [] };
+    var ps = (region && region.places) || [];
+    for (var i = 0; i < ps.length; i++) {
+      var p = ps[i]; if (!p) continue;
+      var c = p.cat;
+      if (c === 'stay') o.stays.push(p);
+      else if (c === 'eat' && CAFE_RE.test((p.summary || '') + ' ' + (p.name || '') + ' ' + (p.kind || ''))) o.cafes.push(p);
+      else if (c === 'mart') o.mart.push(p);
+      else if (c === 'market') o.market.push(p);
+      else if (c === 'park') o.park.push(p);
+      else if (c === 'fuel') o.fuel.push(p);
+    }
+    return o;
+  }
+  function statsFor(region) {
+    var a = aggregate(region), ps = 0, pc = 0, i;
+    for (i = 0; i < a.stays.length; i++) if (a.stays[i].pet === true) ps++;
+    for (i = 0; i < a.cafes.length; i++) if (a.cafes[i].pet === true) pc++;
+    return { a: a, nStay: a.stays.length, nCafe: a.cafes.length, infra: a.mart.length + a.market.length + a.park.length + a.fuel.length, petStays: ps, petCafes: pc };
+  }
+  function distLabel(region, did) {
+    var ds = (region && region.districts) || [];
+    for (var i = 0; i < ds.length; i++) if (ds[i].id === did) {
+      var d = ds[i], l = lang();
+      if (l === 'ko') return d.brand || d.ko || did;
+      var b = d.brandTr || {};
+      return b[l] || b.en || d.brand || d.ko || did;
+    }
+    return '';
+  }
+  function pName(p) { var l = lang(); if (l !== 'ko' && p.nameTr && p.nameTr[l]) return p.nameTr[l]; return p.name || ''; }
+  function pKind(p) { var l = lang(); if (l !== 'ko') { var k = p.kindTr && (p.kindTr[l] || p.kindTr.en); return k || ''; } return p.kind || ''; }
+  function itemHTML(p, region, sid) {
+    var tag = distLabel(region, p.district), kd = pKind(p), meta = [];
+    if (kd) meta.push(kd);
+    if (typeof p.rating === 'number') meta.push('★ ' + p.rating);
+    var h = '<li class="v4s-it"><button type="button" class="v4s-it-b" data-v4s-place="' + esc(p.id) + '" data-v4s-psid="' + esc(sid) + '">';
+    h += '<span class="v4s-it-h"><b class="v4s-it-n">' + esc(pName(p)) + '</b>';
+    if (tag) h += '<span class="v4s-it-tag">' + esc(tag) + '</span>';
+    if (p.pet === true) h += '<span class="v4s-it-pet" aria-hidden="true">🐾</span>';
+    h += '</span>';
+    if (meta.length) h += '<span class="v4s-it-m">' + esc(meta.join(' · ')) + '</span>';
+    return h + '</button></li>';
+  }
+  function linkFor(plat, sid) {
+    var m = sidMeta(sid) || { short: '' };
+    var short = m.short || '';
+    if (plat === 'mrmention') return MR_SLUG[sid] ? ('https://www.mrmention.co.kr/monthly-stay/' + MR_SLUG[sid]) : 'https://www.mrmention.co.kr/';
+    if (plat === 'liveanywhere') return 'https://www.liveanywhere.me/ko/accommodations/search-result?view-category-id=4';
+    if (plat === 'naver-stay') return 'https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=' + encodeURIComponent((short || '한국') + ' 한달살이 숙소');
+    if (plat === 'airbnb') return 'https://www.airbnb.co.kr/s/' + encodeURIComponent((short || '대한민국') + '--대한민국') + '/homes';
+    if (plat === 'socar') return 'https://www.socar.kr/';
+    if (plat === 'carmore') return 'https://carmore.kr/home/rent';
+    if (plat === 'lotte') return 'https://www.lotterentacar.net/hp/kor/main/index.do';
+    if (plat === 'skrent') return 'https://rent.skdirect.co.kr/short-rent/';
+    if (plat === 'naver-rent') return 'https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=' + encodeURIComponent((short || '한국') + ' 렌트카');
+    if (plat === 'visitkorea') return 'https://korean.visitkorea.or.kr/';
+    if (plat === 'knto') return 'https://www.knto.or.kr/';
+    if (plat === 'wk-guide') return 'https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=9a344339-0781-459a-8576-395b86ff24f3';
+    if (plat === 'gw-worcation') return 'https://worcation.co.kr/gw';
+    if (plat === 'busan-worcation') return 'https://www.busaness.com/';
+    if (plat === 'hyuil') return 'https://thehyuil.co.kr/programs/search?group=kto-workation&tab=list&page=1';
+    return '';
+  }
+  var MR_SLUG = { seoul: 'seoul', busan: 'busan', gangwon: 'gangwon', jeju: 'jeju' };
+
+  function paintChips() {
+    var cs = $$('.v4s-chip[data-v4s-city]');
+    for (var i = 0; i < cs.length; i++) {
+      var id = cs[i].getAttribute('data-v4s-city'), tx = sidoBrand(id);
+      if (cs[i].textContent !== tx) cs[i].textContent = tx;
+      cs[i].setAttribute('aria-pressed', id === S.sido ? 'true' : 'false');
+    }
+    var pb = $('#v4sPetToggle');
+    if (pb) { pb.setAttribute('aria-pressed', S.pet ? 'true' : 'false'); pb.setAttribute('data-v4s-pet', S.pet ? '1' : '0'); }
+  }
+  function updateLinks() {
+    var sid = S.sido || 'seoul';
+    var as = $$('a[data-v4s-lt]');
+    for (var i = 0; i < as.length; i++) {
+      var a = as[i], plat = a.getAttribute('data-v4s-plat') || '';
+      var href = linkFor(plat, sid); if (href) a.setAttribute('href', href);
+      a.setAttribute('data-v4s-city', sid);
+      var key = PLAT_BRAND[plat] || '';
+      var nm = key ? T(key) : plat;
+      a.setAttribute('aria-label', a.getAttribute('data-v4s-lt') === 'official_program' ? nm : (nm + ' · ' + sidoName(sid)));
+    }
+  }
+  function render() {
+    var body = $('#v4sBody'); if (!body) return;
+    if (!S.sido) { body.innerHTML = '<p class="v4s-empty">' + esc(T('v4sPickSido')) + '</p>'; return; }
+    if (S.loading && !S.cache[S.sido]) { body.innerHTML = '<p class="v4s-empty">' + esc(T('v4sLoading')) + '</p>'; return; }
+    if (S.err && !S.cache[S.sido]) {
+      body.innerHTML = '<div class="v4s-err"><p class="v4s-empty">' + esc(T('v4sLoadErr')) + '</p><button type="button" class="btn ghost sm" data-v4s-retry="1">' + esc(T('v4sRetry')) + '</button></div>';
+      return;
+    }
+    var region = S.cache[S.sido]; if (!region) { body.innerHTML = ''; return; }
+    var st = statsFor(region), a = st.a;
+    var stays = a.stays, cafes = a.cafes;
+    if (S.pet) {
+      stays = stays.filter(function (p) { return p.pet === true; });
+      cafes = cafes.filter(function (p) { return p.pet === true; });
+    }
+    var infraN = st.infra;
+    var h = '<p class="v4s-cur"><span class="v4s-cur-c">' + esc(TF('v4sCity', sidoName(S.sido))) + '</span> <span class="v4s-cur-s">' + esc(TF('v4sSum', stays.length, cafes.length, infraN)) + '</span></p>';
+    if (S.pet) h += '<p class="v4s-petnote">' + esc(TF('v4sPetOn', st.petStays, st.petCafes)) + '</p>';
+    h += '<div class="v4s-grid">';
+    h += '<section class="v4s-col v4s-col-stay"><h3 class="v4s-ch">' + esc(T('v4sTStay')) + ' <b class="v4s-n">' + esc(TF('v4sPn', stays.length)) + '</b></h3>';
+    h += stays.length ? ('<ul class="v4s-list">' + stays.map(function (p) { return itemHTML(p, region, S.sido); }).join('') + '</ul>') : ('<p class="v4s-empty">' + esc(T(S.pet ? 'v4sPetNoStay' : 'v4sNoStay')) + '</p>');
+    h += '</section>';
+    h += '<section class="v4s-col v4s-col-cafe"><h3 class="v4s-ch">' + esc(T('v4sTCafe')) + ' <b class="v4s-n">' + esc(TF('v4sPn', cafes.length)) + '</b></h3>';
+    h += cafes.length ? ('<ul class="v4s-list">' + cafes.map(function (p) { return itemHTML(p, region, S.sido); }).join('') + '</ul>') : ('<p class="v4s-empty">' + esc(T(S.pet ? 'v4sPetNoCafe' : 'v4sNoCafe')) + '</p>');
+    h += '</section>';
+    h += '<section class="v4s-col v4s-col-infra"><h3 class="v4s-ch">' + esc(T('v4sTInfra')) + ' <b class="v4s-n">' + esc(TF('v4sPn', infraN)) + '</b></h3>';
+    var groups = [
+      ['v4sTMart', a.mart.concat(a.market).sort(function (x, y) { return (y.rating || 0) - (x.rating || 0); })],
+      ['v4sTPark', a.park], ['v4sTFuel', a.fuel]
+    ];
+    for (var g = 0; g < groups.length; g++) {
+      var gk = groups[g][0], arr = groups[g][1];
+      h += '<div class="v4s-ing"><p class="v4s-inh">' + esc(T(gk)) + ' <b class="v4s-n">' + esc(TF('v4sPn', arr.length)) + '</b></p>';
+      h += arr.length ? ('<ul class="v4s-list v4s-list-sm">' + arr.map(function (p) { return itemHTML(p, region, S.sido); }).join('') + '</ul>') : ('<p class="v4s-empty v4s-empty-sm">' + esc(T('v4sNone')) + '</p>');
+      h += '</div>';
+    }
+    h += '</section>';
+    h += '</div><p class="v4s-legend">' + esc(T('v4sLegend')) + '</p>';
+    body.innerHTML = h;
+  }
+  function defaultSido() {
+    try { var v = localStorage.getItem('jd.v4s.month.sido'); if (v && sidMeta(v)) return v; } catch (e) {}
+    return 'seoul';
+  }
+  function loadSido(sid) {
+    if (!sid || !hasData()) return;
+    if (!sidMeta(sid)) sid = 'seoul';
+    S.sido = sid;
+    try { localStorage.setItem('jd.v4s.month.sido', sid); } catch (e) {}
+    paintChips(); updateLinks();
+    if (S.cache[sid]) { S.loading = false; S.err = false; render(); return; }
+    var req = ++S.req;
+    S.loading = true; S.err = false;
+    render();
+    var pr;
+    try { pr = (window.__JD && window.__JD.fetchRegionJson) ? window.__JD.fetchRegionJson(sid) : Promise.reject(new Error('no-fetch')); } catch (e) { pr = Promise.reject(e); }
+    Promise.resolve(pr).then(function (region) {
+      if (req !== S.req) return;
+      if (!region || !region.places) { S.loading = false; S.err = true; render(); return; }
+      S.cache[sid] = region; S.loading = false; S.err = false;
+      render();
+    }, function () {
+      if (req !== S.req) return;
+      S.loading = false; S.err = true;
+      render();
+    });
+  }
+  function ensureDefault() {
+    if (!hasData()) { setTimeout(ensureDefault, 220); return; }
+    if (S.sido) { if (!S.cache[S.sido] && !S.loading && !S.err) loadSido(S.sido); else { paintChips(); updateLinks(); render(); } return; }
+    loadSido(defaultSido());
+  }
+
+  /* 진입 — 특화 2축 아래 배너 카드 · 드로어 빠른 메뉴 · 직접 해시(#v4sMonthStay) */
+  function scrollHub() {
+    var sec = document.getElementById('v4sMonthStay');
+    if (sec && sec.scrollIntoView) { try { sec.scrollIntoView({ behavior: motion(), block: 'start' }); } catch (e) { try { sec.scrollIntoView(); } catch (e2) {} } }
+  }
+  function goMonth(source) {
+    send('month_stay_open', { source: source });
+    var s = ST();
+    var go = function () { scrollHub(); ensureDefault(); };
+    if (s && s.regionId) { try { window.__JD.backToHub(); } catch (e) {} setTimeout(go, 380); } else go();
+  }
+  document.addEventListener('click', function (ev) {
+    var t = ev.target; if (!t || !t.closest) return;
+    if (t.closest('[data-v4s-go="month"]')) { ev.preventDefault(); goMonth('niche_card'); return; }
+    var dr = t.closest('[data-v4s-drawer="month"]');
+    if (dr) {
+      ev.preventDefault();
+      try { if (window.__JD && window.__JD.closeModal) window.__JD.closeModal('menuModal'); } catch (e) {}
+      setTimeout(function () { goMonth('drawer'); }, 70);
+      return;
+    }
+  }, false);
+  function directOpen() {
+    try {
+      if (location.hash === '#v4sMonthStay') {
+        send('month_stay_open', { source: 'direct' });
+        ensureDefault();
+      }
+    } catch (e) {}
+  }
+  try { window.addEventListener('hashchange', directOpen); } catch (e) {}
+
+  document.addEventListener('click', function (ev) {
+    var t = ev.target; if (!t || !t.closest) return;
+    var ch = t.closest('.v4s-chip[data-v4s-city]');
+    if (ch) { ev.preventDefault(); loadSido(ch.getAttribute('data-v4s-city')); return; }
+    if (t.closest('#v4sPetToggle')) { ev.preventDefault(); S.pet = !S.pet; paintChips(); render(); return; }
+    if (t.closest('[data-v4s-retry]')) { ev.preventDefault(); var sid = S.sido || defaultSido(); S.cache[sid] = null; loadSido(sid); return; }
+    var pl = t.closest('[data-v4s-place]');
+    if (pl) {
+      ev.preventDefault();
+      var pid = pl.getAttribute('data-v4s-place'), psid = pl.getAttribute('data-v4s-psid');
+      if (pid && psid && window.__JD && window.__JD.openSido) window.__JD.openSido(psid, pid);
+    }
+  }, false);
+
+  function onLang() { if (!hasData()) return; paintChips(); updateLinks(); render(); }
+  try {
+    if (window.MutationObserver) new MutationObserver(function () { setTimeout(onLang, 90); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  } catch (e) {}
+  document.addEventListener('click', function (ev) {
+    var t = ev.target; if (t && t.closest && t.closest('[data-lang]')) { setTimeout(onLang, 180); setTimeout(onLang, 600); }
+  }, true);
+
+  var tries = 0;
+  function boot() {
+    if (!document.getElementById('v4sMonthStay')) return;
+    if (!hasData() && tries < 100) { tries++; setTimeout(boot, 150); return; }
+    paintChips(); updateLinks(); render();
+    directOpen();
+    try {
+      if (window.IntersectionObserver) {
+        var sec0 = document.getElementById('v4sMonthStay');
+        if (sec0) {
+          var io = new IntersectionObserver(function (ents) {
+            for (var i = 0; i < ents.length; i++) if (ents[i].isIntersecting) { io.disconnect(); ensureDefault(); break; }
+          }, { threshold: 0.15 });
+          io.observe(sec0);
+        }
+      }
+    } catch (e3) {}
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+
+  W.setSido = loadSido; W.setPet = function (v) { S.pet = !!v; paintChips(); render(); };
+  W.state = function () { return { sido: S.sido, pet: S.pet, loading: !!S.loading, err: !!S.err, sent: W.sent, events: W.events }; };
+  W.aggregate = aggregate; W.linkFor = linkFor; W.ensureDefault = ensureDefault; W.render = render;
+  W.stats = function (sid) { var r = S.cache[sid]; if (!r) return null; var st = statsFor(r); return { stays: st.nStay, cafes: st.nCafe, infra: st.infra, petStays: st.petStays, petCafes: st.petCafes }; };
+  W.goMonth = goMonth;
+})();
+
