@@ -1999,6 +1999,7 @@
       STATE.heroId = null; // 지역을 열 때마다 히어로 실사진을 새로 랜덤 선택
       STATE.filters = { district: 'all', cat: 'all', q: '', sort: 'rec', distKm: 0, pet: false, petKind: 'all', petCond: 'all' };
       STATE.limit = 24; STATE.selectedId = null; STATE.itinIds = []; STATE.itinData = null;
+      var ito0 = $('#itinOut'); if (ito0) { ito0.hidden = true; ito0.innerHTML = ''; }
       STATE.dhc = { open: false, district: null, eta: null, seq: 0, tabs: null };
       var dhubCard = $('#districtHubCard'); if (dhubCard) dhubCard.hidden = true;
       var valid = {}; region.places.forEach(function (p) { valid[p.id] = 1; });
