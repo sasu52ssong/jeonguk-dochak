@@ -90,7 +90,7 @@
     heroT2: ['한곳에서', 'in one place', 'ひとつに', '尽在一处'],
     heroSub: ['17개 시·도 {0}곳 · 검색부터 맞춤 일정까지', '17 regions · {0} places — from search to a tailored itinerary', '17市・道 {0}か所 · 検索からおまかせ日程まで', '17个市·道 {0}处 · 从搜索到定制行程'],
     statSido: ['개 시·도', 'regions', '市・道', '个市·道'],
-    statPlaces: ['곳 장소', 'places', 'か所', '处地点'],
+    statPlaces: ['곳 전체', 'places in total', 'か所（全体）', '处·总计'],
     statLangs: ['개 언어', 'languages', '言語', '种语言'],
     statTrust: ['신뢰도 3단계', 'trust levels', '信頼度3段階', '3级可信度'],
     hubHint: ['권역을 누르면 아래 시·도가 걸러집니다 · 시·도 카드를 누르면 바로 열립니다', 'Tap a group to filter the regions · tap a region card to open it', '圏域を押すと下の市・道が絞り込まれます・カードを押すとすぐ開きます', '点击区域可筛选下方市·道 · 点击市·道卡片立即打开'],
@@ -428,7 +428,7 @@
     verify7: ['⑦ 한/영/일/중 번역', '⑦ KO/EN/JA/ZH translation', '⑦ 韓・英・日・中翻訳', '⑦ 韩/英/日/中翻译'],
     parkingNear: ['인근 주차 가능', 'Parking nearby', '近くに駐車場あり', '附近有停车场'],
     sourcePublic: ['공개 관광 자료', 'Official & public tourism data', '公式・公開観光資料', '官方及公开旅游资料'],
-    footMeta: ["전국도착 v4t · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 1,005곳(강원도착) · 제주 280곳(제주도착) · 15개 시·도 6,824곳 확충 · 반려견 동반 854곳 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase) · 하단 5탭 · 반려견·외국인 특화 2축 · B2G/B2B 협력 안내", "Jeonguk Dochak v4t · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 1,005 (Gangwon Dochak) · Jeju 280 (Jeju Dochak) · 6,824 places added across 15 regions · 854 pet-friendly places · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026 · member sign-in · community · lost & found · info error reports · saved plans (Supabase) · 5 bottom tabs · pet & visitor 2-axis · B2G/B2B partnerships", "全国到着 v4t・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原1,005（江原到着）・済州280（済州到着）・15市・道6,824か所を拡充・ペット同伴854か所・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12 · 会員ログイン・コミュニティ・落とし物・情報誤り報告・日程保存（Supabase） · 下部5タブ・ペット・外国人特化2軸・B2G/B2B連携案内", "全国到达 v4t · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原1,005处(江原到达) · 济州280处(济州到达) · 15个市·道扩充6,824处 · 可携宠物854处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12 · 会员登录·社区·失物招领·信息错误报告·行程保存(Supabase) · 底部5标签 · 宠物·外国人特色2轴 · B2G/B2B合作指南"],
+    footMeta: ["전국도착 v4u · 17개 시·도 182개 시·군·구 교통 거점·캐릭터 · 겉바속초 네이밍 · 강원 1,005곳(강원도착) · 제주 280곳(제주도착) · 15개 시·도 6,824곳 확충 · 반려견 동반 854곳 · 외국인 친화 대중교통 가이드 · 이동 수단 3종(자가용·대중교통·도보) · 초성·자동완성 검색 · 일정 .ics 캘린더 · 데이터 출처 표기 · 좌표 OpenStreetMap·위키데이터 · 사진 Google Maps·위키미디어 공용 · 위키미디어 사진 저작자·라이선스 표기 · 2026.12 · 회원 로그인·커뮤니티·분실물·정보 오류 제보·일정 저장(Supabase) · 하단 5탭 · 반려견·외국인 특화 2축 · B2G/B2B 협력 안내", "Jeonguk Dochak v4u · transport hubs and characters for all 182 districts across 17 regions · nicknames · Gangwon 1,005 (Gangwon Dochak) · Jeju 280 (Jeju Dochak) · 6,824 places added across 15 regions · 854 pet-friendly places · visitor-friendly transit guide · 3 transport modes (car · transit · walk) · consonant autocomplete search · .ics calendar export · data sources shown · Coordinates OpenStreetMap & Wikidata · Photos Google Maps & Wikimedia Commons · Wikimedia photo author & license credits · Dec 2026 · member sign-in · community · lost & found · info error reports · saved plans (Supabase) · 5 bottom tabs · pet & visitor 2-axis · B2G/B2B partnerships", "全国到着 v4u・17市・道182市・郡・区の代表交通拠点・キャラクター・ネーミング・江原1,005（江原到着）・済州280（済州到着）・15市・道6,824か所を拡充・ペット同伴854か所・外国人にやさしい公共交通ガイド・移動手段3種（車・公共交通・徒歩）・初声・自動補完検索・日程.icsカレンダー・出典表示・座標OpenStreetMap・ウィキデータ・写真Googleマップ・ウィキメディア・コモンズ・ウィキメディア写真の著作者・ライセンス表示・2026.12 · 会員ログイン・コミュニティ・落とし物・情報誤り報告・日程保存（Supabase） · 下部5タブ・ペット・外国人特化2軸・B2G/B2B連携案内", "全国到达 v4u · 17个市·道182个市·郡·区交通枢纽·角色 · 昵称 · 江原1,005处(江原到达) · 济州280处(济州到达) · 15个市·道扩充6,824处 · 可携宠物854处 · 外籍游客友好公共交通指南 · 3种出行方式(自驾·公共交通·步行) · 初声·自动补全搜索 · 行程.ics日历 · 数据来源标注 · 坐标OpenStreetMap·维基数据 · 照片Google地图·维基共享资源 · 维基共享资源照片作者·许可协议标注 · 2026.12 · 会员登录·社区·失物招领·信息错误报告·行程保存(Supabase) · 底部5标签 · 宠物·外国人特色2轴 · B2G/B2B合作指南"],
     /* ── v4e: 강원도착 v47처럼 맞춘 첫 화면·지도·동선·상태 스트립·글씨 크기 ── */
     stepSearch: ['통합 검색 & 여행 시작', 'Integrated search & trip start', '統合検索＆旅のスタート', '综合搜索 & 开始旅行'],
     hubSearchPh: ['시·도·지역·별칭 검색', 'Search regions · cities · nicknames', '市・道・地域・ニックネーム検索', '搜索市·道·地区·昵称'],
@@ -1070,6 +1070,38 @@
     v4tBLarge: ['중·대형견 가능', 'Large dogs OK', '中・大型犬可', '中大型犬可'],
     v4tNote: ['ℹ️ 입장 조건은 공개·공공데이터 원문 기준이에요. 현장 상황은 다를 수 있으니 방문 전에 확인하세요.', 'ℹ️ Entry conditions are based on public and open data. Rules can differ on site — please check before visiting.', 'ℹ️ 入場条件は公開・公共データの原文に基づきます。現地で異なる場合があるため、訪問前にご確認ください。', 'ℹ️ 入场条件依据公开·公共数据原文整理，现场情况可能不同，请访问前确认。'],
     v4tHubBreak: ['🍽️ 반려견 동반 식당 77곳 · ☕ 카페 101곳 · 🛏 숙소 136곳 · 🏞 명소 540곳', '🍽️ 77 pet-friendly restaurants · ☕ 101 cafés · 🛏 136 stays · 🏞 540 sights', '🍽️ ペット同伴可の飲食店77か所・☕ カフェ101か所・🛏 宿泊136か所・🏞 名所540か所', '🍽️ 可携宠物餐厅77处 · ☕ 咖啡厅101处 · 🛏 住宿136处 · 🏞 景点540处'],
+    v4uThemesT: ['테마별 여행', 'Travel by theme', 'テーマ別旅行', '主题旅行'],
+    v4uSwipe: ['밀어서 더 보기 →', 'Swipe for more →', '横にスワイプして続きを見る →', '滑动查看更多 →'],
+    v4uChipsAria: ['테마별 여행 바로가기 — 가족여행·커플여행·반려견 동반·겨울여행·당일치기', 'Theme travel shortcuts — family, couples, pet-friendly, winter, one-day trips', 'テーマ別旅行ショートカット — 家族・カップル・ペット同伴・冬・日帰り', '主题旅行快捷入口 — 家庭·情侣·携宠同行·冬季·一日游'],
+    v4uChipFamily: ['가족여행', 'Family trip', '家族旅行', '家庭旅行'],
+    v4uChipCouple: ['커플여행', 'Couples trip', 'カップル旅行', '情侣旅行'],
+    v4uChipDog: ['반려견 동반', 'Pet-friendly', 'ペット同伴', '携宠同行'],
+    v4uChipWinter: ['겨울여행', 'Winter trip', '冬の旅', '冬季旅行'],
+    v4uChipDay: ['당일치기', 'One-day trip', '日帰り', '一日游'],
+    v4uChipFamilyAria: ['가족여행 — 시·도를 고르면 가족 테마 일정을 바로 짜 드려요', 'Family trip — pick a region and a family-themed itinerary is built right away', '家族旅行 — 市・道を選ぶと家族テーマの日程をすぐに作成します', '家庭旅行 — 选择市·道后立即生成家庭主题行程'],
+    v4uChipCoupleAria: ['커플여행 — 시·도를 고르면 커플 테마 일정을 바로 짜 드려요', 'Couples trip — pick a region and a couples-themed itinerary is built right away', 'カップル旅行 — 市・道を選ぶとカップルテーマの日程をすぐに作成します', '情侣旅行 — 选择市·道后立即生成情侣主题行程'],
+    v4uChipDogAria: ['반려견 동반 — 시·도를 고르면 반려견 동반 장소만 골라 보여 드려요', 'Pet-friendly — pick a region and only pet-friendly places are shown', 'ペット同伴 — 市・道を選ぶとペット同伴の場所だけを表示します', '携宠同行 — 选择市·道后只显示可携宠物的地点'],
+    v4uChipWinterAria: ['겨울여행 — 시·도를 고르면 눈·비에 실내 위주로 겨울 일정을 짜 드려요', 'Winter trip — pick a region and an indoor-first itinerary for snow and rain is built', '冬の旅 — 市・道を選ぶと雪・雨の日に屋内中心の冬の日程を作成します', '冬季旅行 — 选择市·道后生成雨雪天室内优先的冬季行程'],
+    v4uChipDayAria: ['당일치기 — 시·도를 고르면 당일 코스를 바로 짜 드려요', 'One-day trip — pick a region and a same-day course is built right away', '日帰り — 市・道を選ぶと日帰りコースをすぐに作成します', '一日游 — 选择市·道后立即生成当日路线'],
+    v4uPickFamily: ['👨‍👩‍👧‍👦 가족여행 — 아래에서 시·도를 누르면 가족 테마 일정을 바로 짜 드려요', '👨‍👩‍👧‍👦 Family trip — tap a region below and a family-themed itinerary is built right away', '👨‍👩‍👧‍👦 家族旅行 — 下から市・道を押すと家族テーマの日程をすぐに作成します', '👨‍👩‍👧‍👦 家庭旅行 — 点击下方市·道，立即生成家庭主题行程'],
+    v4uPickCouple: ['💑 커플여행 — 아래에서 시·도를 누르면 커플 테마 일정을 바로 짜 드려요', '💑 Couples trip — tap a region below and a couples-themed itinerary is built right away', '💑 カップル旅行 — 下から市・道を押すとカップルテーマの日程をすぐに作成します', '💑 情侣旅行 — 点击下方市·道，立即生成情侣主题行程'],
+    v4uPickDog: ['🐶 반려견 동반 — 아래에서 시·도를 누르면 반려견 동반 장소만 골라 보여 드려요', '🐶 Pet-friendly — tap a region below and only pet-friendly places are shown', '🐶 ペット同伴 — 下から市・道を押すとペット同伴の場所だけを表示します', '🐶 携宠同行 — 点击下方市·道，只显示可携宠物的地点'],
+    v4uPickWinter: ['❄️ 겨울여행 — 아래에서 시·도를 누르면 눈·비에 실내 위주로 겨울 일정을 짜 드려요', '❄️ Winter trip — tap a region below and an indoor-first itinerary for snow and rain is built', '❄️ 冬の旅 — 下から市・道を押すと雪・雨の日に屋内中心の冬の日程を作成します', '❄️ 冬季旅行 — 点击下方市·道，生成雨雪天室内优先的冬季行程'],
+    v4uPickDay: ['☀️ 당일치기 — 아래에서 시·도를 누르면 당일 코스를 바로 짜 드려요', '☀️ One-day trip — tap a region below and a same-day course is built right away', '☀️ 日帰り — 下から市・道を押すと日帰りコースをすぐに作成します', '☀️ 一日游 — 点击下方市·道，立即生成当日路线'],
+    v4uDoneFamily: ['👨‍👩‍👧‍👦 가족여행 일정을 짰어요 · {0}곳', '👨‍👩‍👧‍👦 Family itinerary ready · {0} places', '👨‍👩‍👧‍👦 家族旅行の日程を作りました・{0}か所', '👨‍👩‍👧‍👦 已生成家庭旅行行程 · {0}处'],
+    v4uDoneCouple: ['💑 커플여행 일정을 짰어요 · {0}곳', '💑 Couples itinerary ready · {0} places', '💑 カップル旅行の日程を作りました・{0}か所', '💑 已生成情侣旅行行程 · {0}处'],
+    v4uDoneDog: ['🐶 반려견 동반 {0}곳만 보여 드려요', '🐶 Showing only the {0} pet-friendly places', '🐶 ペット同伴の{0}か所だけを表示します', '🐶 仅显示可携宠物的{0}处'],
+    v4uDoneWinter: ['❄️ 겨울 일정(눈·비 — 실내 우선)을 짰어요 · {0}곳', '❄️ Winter itinerary (snow/rain — indoor first) ready · {0} places', '❄️ 冬の日程（雪・雨 — 屋内優先）を作りました・{0}か所', '❄️ 已生成冬季行程（雨雪—室内优先）· {0}处'],
+    v4uDoneDay: ['☀️ 당일치기 코스를 짰어요 · {0}곳', '☀️ One-day course ready · {0} places', '☀️ 日帰りコースを作りました・{0}か所', '☀️ 已生成一日游路线 · {0}处'],
+    v4uTravelT: ['여행 · 탐색', 'Travel & Explore', '旅行・探索', '旅行·探索'],
+    v4uTravelS: ['관광객용 — 여행 준비부터 장소 탐색, 내 일정까지', 'For travelers — trip prep, place search and my plans', '旅行者向け — 旅行準備からスポット探し、マイ日程まで', '面向游客 — 行程准备·地点搜索·我的行程'],
+    v4uOpsT: ['운영 · 제휴 · 안내', 'Operations · Partnerships · Info', '運営・提携・案内', '运营·合作·指南'],
+    v4uOpsS: ['운영자·지역 업체·기관을 위한 제휴·안내와 앱 설정', 'Partnerships, guides and app settings for operators, local businesses and agencies', '運営者・地域事業者・機関向けの提携・案内とアプリ設定', '面向运营者·当地商家·机构的合作·指南与应用设置'],
+    v4uOpsBiz: ['제휴 · 입점', 'Partnerships · Listings', '提携・掲載', '合作·入驻'],
+    v4uOpsSet: ['앱 설정 · 운영', 'App settings · Admin', 'アプリ設定・運営', '应用设置·运营'],
+    v4uQuickAria: ['여행 빠른 메뉴', 'Travel shortcuts', '旅行ショートカット', '旅行快捷菜单'],
+    v4uOpsQuickAria: ['운영 · 설정 빠른 메뉴', 'Operations & settings shortcuts', '運営・設定ショートカット', '运营·设置快捷菜单'],
+    v4uNumLine: ['전체 8,109곳 · 명소 3,140곳 · 맛집·카페 3,099곳 · 숙소 1,154곳 · 액티비티·시장·주차 등 716곳', '8,109 places in total · 3,140 attractions · 3,099 restaurants & cafés · 1,154 stays · 716 activities, markets, parking & more', '全8,109か所 · 名所3,140か所 · グルメ・カフェ3,099か所 · 宿泊1,154か所 · アクティビティ・市場・駐車場など716か所', '共8,109处 · 景点3,140处 · 美食·咖啡3,099处 · 住宿1,154处 · 体验·市场·停车等716处'],
   };
   function t(key) {
     var row = T[key];
@@ -1986,7 +2018,7 @@
       if (pendD && pendD.sido === id) { try { selectHubDistrict(pendD.did, false); } catch (ePend) {} }
       if (placeId) {
         setTimeout(function () { openDetail(placeId); }, 120);
-      }
+      } else { try { if (window.__JD_V4U) window.__JD_V4U.onRegion(id); } catch (e4u) {} }
     }).catch(function (err) {
       if (seq !== STATE.regionSeq || STATE.regionId !== id) return;
       // 특정 시·도 실패는 이 지역 화면에만 격리 — 다른 시·도·허브 데이터는 그대로 둔다
@@ -3580,6 +3612,7 @@
     try { v4jOnLang(); } catch (e4j) {}
     try { v4nOnLang(); } catch (e5n) {}
     try { if (window.__JD_V4T) window.__JD_V4T.sync(); } catch (e4t) {}
+    try { if (window.__JD_V4U) window.__JD_V4U.sync(); } catch (e4u) {}
     updateState({});
   }
 
@@ -5545,7 +5578,7 @@
   function v4jBuildIcs(kind) {
     var stops = v4jStops(kind); if (!stops.length) return '';
     var base = v4jBaseDate();
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4t//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeongukDochak//v4u//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
       'X-WR-CALNAME:' + v4jIcsEsc(t('v4jIcsCal', base)), 'X-WR-TIMEZONE:Asia/Seoul',
       'BEGIN:VTIMEZONE', 'TZID:Asia/Seoul', 'BEGIN:STANDARD', 'DTSTART:19700101T000000', 'TZOFFSETFROM:+0900', 'TZOFFSETTO:+0900', 'TZNAME:KST', 'END:STANDARD', 'END:VTIMEZONE'];
     var stamp = v4jStamp(), n = 0;
@@ -7085,7 +7118,7 @@
 (function () {
   'use strict';
   if (window.__JD_V4P) return;
-  var W = window.__JD_V4P = { version: 'v4t', clicks: 0, recentWrites: 0 };
+  var W = window.__JD_V4P = { version: 'v4u', clicks: 0, recentWrites: 0 };
   var REC_KEY = 'jd.v4p.recent.v1';
   var REC_MAX = 8;
   var curTab = 'home';
@@ -7520,7 +7553,7 @@
 (function () {
   'use strict';
   if (window.__JD_V4S) return;
-  var VER = 'v4t';
+  var VER = 'v4u';
   var GA_ID = 'G-75JMC6HYLZ';
   var COUNTS = {"total":{"stays":1154,"cafes":971,"infra":382,"petStays":136,"petCafes":101},"bySido":{"seoul":{"stays":92,"cafes":107,"infra":18,"petStays":3,"petCafes":7},"incheon":{"stays":65,"cafes":68,"infra":10,"petStays":13,"petCafes":5},"gyeonggi":{"stays":118,"cafes":93,"infra":24,"petStays":8,"petCafes":3},"gangwon":{"stays":112,"cafes":97,"infra":132,"petStays":64,"petCafes":42},"daejeon":{"stays":48,"cafes":41,"infra":12,"petStays":2,"petCafes":3},"sejong":{"stays":28,"cafes":59,"infra":5,"petStays":2,"petCafes":3},"chungbuk":{"stays":56,"cafes":35,"infra":9,"petStays":3,"petCafes":3},"chungnam":{"stays":72,"cafes":60,"infra":9,"petStays":5,"petCafes":4},"gwangju":{"stays":48,"cafes":56,"infra":12,"petStays":2,"petCafes":3},"jeonbuk":{"stays":64,"cafes":34,"infra":13,"petStays":4,"petCafes":5},"jeonnam":{"stays":72,"cafes":31,"infra":13,"petStays":5,"petCafes":4},"busan":{"stays":87,"cafes":77,"infra":14,"petStays":3,"petCafes":3},"daegu":{"stays":60,"cafes":56,"infra":11,"petStays":4,"petCafes":5},"ulsan":{"stays":55,"cafes":32,"infra":10,"petStays":3,"petCafes":3},"gyeongbuk":{"stays":78,"cafes":54,"infra":13,"petStays":4,"petCafes":3},"gyeongnam":{"stays":65,"cafes":55,"infra":14,"petStays":4,"petCafes":3},"jeju":{"stays":34,"cafes":16,"infra":63,"petStays":7,"petCafes":2}}};
   var W = window.__JD_V4S = { version: VER, sent: 0, events: {}, counts: COUNTS };
@@ -7973,7 +8006,7 @@
 (function () {
   'use strict';
   if (window.__JD_V4T) return;
-  var VER = 'v4t';
+  var VER = 'v4u';
   var CAFE_RE = /카페|커피|로스터리|베이커리|북카페|디저트|찻집|제과/;
   var IND_NO_RE = /실내[^·]{0,10}(불가|제외|제한)|실내 시설 제외|실내 시설은 동반 불가/;
   var KINDS = ['all', 'spot', 'eat', 'cafe', 'stay'];
@@ -8127,3 +8160,174 @@
   W.badgesHTML = badgesHTML; W.facet = facet; W.sync = sync;
 })();
 
+/* v4u:built */
+/* ══ 전국도착 v4u — 테마별 여행 5칩 · 전체 메뉴 관광객/운영 분리 · 숫자 라벨 통일 ══
+   ① #v4uChips 5칩(가족여행·커플여행·반려견 동반·겨울여행·당일치기) → W.pending + #v4uPickNote(시·도 안내) →
+      시·도가 열리면 openSido 완료 시 자동 적용 (기존 기능만 호출 — 새 데이터·이미지 0)
+      family : 간편 일정 th_family + who_family → 일정 짜기   couple : 간편 일정 th_all + who_couple → 일정 짜기
+      dog    : __JD_V4P.goPet() 반려견 필터                  winter : 상세 일정 날씨 rain(눈·비 — 실내 우선) → 일정 짜기
+      day    : 간편 일정 day_0(당일) → 일정 짜기
+   ② GA4 theme_chip_click {theme, position} — __JD_V4S.send (PII 0)
+   ③ 언어 전환 시 안내 문구·스와이프 힌트 갱신 */
+(function () {
+  'use strict';
+  if (window.__JD_V4U) return;
+  var VER = 'v4u';
+  var W = window.__JD_V4U = { version: VER, clicks: 0, pending: '', applied: '', region: '' };
+  var THEMES = ['family', 'couple', 'dog', 'winter', 'day'];
+  var NOTE_KEY = { family: 'v4uPickFamily', couple: 'v4uPickCouple', dog: 'v4uPickDog', winter: 'v4uPickWinter', day: 'v4uPickDay' };
+  var DONE_KEY = { family: 'v4uDoneFamily', couple: 'v4uDoneCouple', dog: 'v4uDoneDog', winter: 'v4uDoneWinter', day: 'v4uDoneDay' };
+
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function ST() { return (window.__JD && window.__JD.state) ? window.__JD.state : null; }
+  function lang() {
+    var s = ST(); if (s && s.lang) return s.lang;
+    var d = String(document.documentElement.getAttribute('lang') || 'ko');
+    return d.indexOf('zh') === 0 ? 'zh' : (d === 'en' || d === 'ja') ? d : 'ko';
+  }
+  function T(k) {
+    try {
+      var d = window.__JD_T, row = d && d[k];
+      if (!row) return k;
+      var l = lang(), i = l === 'en' ? 1 : l === 'ja' ? 2 : l === 'zh' ? 3 : 0;
+      var v = row[i] != null ? row[i] : row[0];
+      return String(v == null ? k : v);
+    } catch (e) { return k; }
+  }
+  function T1(k, a) { return T(k).replace(/\{0\}/g, a == null ? '' : String(a)); }
+  function motion() { try { return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'; } catch (e) { return 'smooth'; } }
+  function toast(m) { try { window.__JD.toast(m); } catch (e) {} }
+  function flash(el) {
+    if (!el || !el.classList) return;
+    try { el.classList.remove('v4u-flash'); void el.offsetWidth; el.classList.add('v4u-flash'); setTimeout(function () { try { el.classList.remove('v4u-flash'); } catch (e) {} }, 1500); } catch (e2) {}
+  }
+  function scrollToEl(el, top) {
+    if (!el) return;
+    if (top != null) el.style.scrollMarginTop = top + 'px';
+    try { el.scrollIntoView({ behavior: motion(), block: 'start' }); } catch (e) { try { el.scrollIntoView(); } catch (e2) {} }
+  }
+  function clickSel(sel) { var b = $(sel); if (!b) return false; try { b.click(); } catch (e) {} return true; }
+
+  /* ── ② GA4 theme_chip_click {theme, position} ── */
+  function track(theme, pos) {
+    var p = { theme: String(theme || '').slice(0, 20), position: pos };
+    try { if (window.__JD_V4S && typeof window.__JD_V4S.send === 'function') { window.__JD_V4S.send('theme_chip_click', p); return true; } } catch (e) {}
+    return false;
+  }
+
+  /* ── ① 칩 상태·안내 문구 ── */
+  function paintNote() {
+    var note = $('#v4uPickNote'); if (!note) return;
+    var tx = note.querySelector('.v4u-pick-tx');
+    if (W.pending && NOTE_KEY[W.pending]) {
+      if (tx) tx.textContent = T(NOTE_KEY[W.pending]);
+      note.setAttribute('data-v4u-for', W.pending);
+      note.hidden = false;
+    } else {
+      note.hidden = true;
+      note.removeAttribute('data-v4u-for');
+    }
+  }
+  function setPending(theme) {
+    W.pending = (theme && THEMES.indexOf(theme) >= 0) ? theme : '';
+    var chips = $$('#v4uChips [data-v4u-theme]'), i;
+    for (i = 0; i < chips.length; i++) chips[i].setAttribute('aria-pressed', chips[i].getAttribute('data-v4u-theme') === W.pending ? 'true' : 'false');
+    paintNote();
+  }
+  function pickScroll() {
+    var note = $('#v4uPickNote'); if (!note || note.hidden) return;
+    scrollToEl(note, 76); flash(note);
+    /* 한달살이 섹션은 화면에 들어올 때 렌더되며 높이가 바뀐다 → 스크롤이 멈춘 뒤 목표 위치를 한 번 더 맞춘다 */
+    var tries = 0;
+    setTimeout(function settle() {
+      if (!note || note.hidden) return;
+      var top = note.getBoundingClientRect().top;
+      if (top < 40 || top > 140) { try { note.scrollIntoView({ behavior: 'auto', block: 'start' }); } catch (e) {} }
+      if (++tries < 7) setTimeout(settle, 200);
+    }, 500);
+  }
+  function fitHint() {
+    var c = $('#v4uChips'), h = $('#v4uSwipe'); if (!c) return;
+    var ov = c.scrollWidth > c.clientWidth + 1;
+    if (ov) { c.classList.remove('v4u-fit'); if (h) h.hidden = false; }
+    else { c.classList.add('v4u-fit'); if (h) h.hidden = true; }
+  }
+  document.addEventListener('click', function (ev) {
+    var t = ev.target; if (!t || !t.closest) return;
+    var el = t.closest('#v4uChips [data-v4u-theme]'); if (!el) return;
+    ev.preventDefault();
+    var theme = el.getAttribute('data-v4u-theme') || '';
+    if (THEMES.indexOf(theme) < 0) return;
+    var all = $$('#v4uChips [data-v4u-theme]'), pos = 0, i;
+    for (i = 0; i < all.length; i++) { if (all[i] === el) { pos = i + 1; break; } }
+    W.clicks++;
+    track(theme, pos);
+    if (W.pending === theme) { setPending(''); return; }
+    setPending(theme);
+    setTimeout(pickScroll, 40);
+  }, false);
+
+  /* ── ① 시·도가 열리면 대기 중인 테마를 기존 기능으로 실행 ── */
+  function applyItin(theme) {
+    clickSel('#itinMode [data-itinmode="simple"]');
+    if (theme === 'family') { clickSel('#itinTheme [data-theme="th_family"]'); clickSel('#itinWho [data-who="who_family"]'); }
+    else if (theme === 'couple') { clickSel('#itinTheme [data-theme="th_all"]'); clickSel('#itinWho [data-who="who_couple"]'); }
+    else if (theme === 'day') { clickSel('#itinDays [data-days="day_0"]'); }
+    if (!clickSel('#itinGo')) return false;
+    var s = ST(), n = (s && s.itinIds) ? s.itinIds.length : 0;
+    var out = $('#itinOut');
+    setTimeout(function () {
+      if (out && !out.hidden) { scrollToEl(out, 84); flash(out); }
+      toast(T1(DONE_KEY[theme], n));
+    }, 140);
+    return true;
+  }
+  function applyWinter() {
+    clickSel('#itinMode [data-itinmode="detail"]');
+    clickSel('#itinDetail [data-dw="rain"]');
+    clickSel('#itinDetail [data-dspan="1"]');
+    if (!clickSel('#itinGo')) return false;
+    var s = ST(), n = (s && s.itinIds) ? s.itinIds.length : 0;
+    var out = $('#itinOut');
+    setTimeout(function () {
+      if (out && !out.hidden) { scrollToEl(out, 84); flash(out); }
+      toast(T1('v4uDoneWinter', n));
+    }, 140);
+    return true;
+  }
+  function applyDog() {
+    try { if (window.__JD_V4P && typeof window.__JD_V4P.goPet === 'function') window.__JD_V4P.goPet(); } catch (e) {}
+    setTimeout(function () {
+      var n = (window.__JD_STATE && window.__JD_STATE.filtered) || 0;
+      var el = $('#listTitle') || $('#top6Sec');
+      scrollToEl(el, 80); flash(el);
+      toast(T1(DONE_KEY.dog, n));
+    }, 300);
+    return true;
+  }
+  function apply(theme) {
+    var s = ST(); if (!s || !s.region || !s.regionId) return false;
+    if (theme === 'family' || theme === 'couple' || theme === 'day') return applyItin(theme);
+    if (theme === 'winter') return applyWinter();
+    if (theme === 'dog') return applyDog();
+    return false;
+  }
+  function onRegion(sido) {
+    if (!W.pending) return false;
+    var theme = W.pending;
+    var dm = $('#detailModal'); if (dm && !dm.hidden) return false;
+    setPending('');
+    W.applied = theme; W.region = sido || '';
+    setTimeout(function () { apply(theme); }, 80);
+    return true;
+  }
+
+  function sync() { paintNote(); fitHint(); }
+  window.addEventListener('resize', function () { fitHint(); });
+  window.addEventListener('hashchange', function () { fitHint(); });
+  setTimeout(fitHint, 60); setTimeout(fitHint, 600); setTimeout(fitHint, 1800);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sync); else sync();
+
+  W.setPending = setPending; W.onRegion = onRegion; W.apply = apply; W.track = track; W.fitHint = fitHint; W.sync = sync;
+})();
