@@ -1885,3 +1885,10 @@ html[data-theme="dark"] .v4p-more{color:#F2C96D}
 }
 html[data-theme="dark"] .v4u-grp-travel>.v4u-grp-head{border-left-color:#4FD1C5}
 html[data-theme="dark"] .v4u-grp-ops>.v4u-grp-head{border-left-color:#E0A63B}
+
+/* v4u: 좁은 화면 JA — 공백 없는 日本語 제목('外国人のための4言語案内')이 v4pLangCard(172px)를 밀어내지 않도록 줄바꿈 허용 */
+.v4p-nlang .v4p-ntx{min-width:0;max-width:100%}
+.v4p-nlang .v4p-nt,.v4p-nlang .v4p-ncount{overflow-wrap:anywhere}
+/* v4u: 좁은 화면 JA — keep-all 日本語 문장이 .hub-features 그리드 트랙을 밀어내지 않도록 */
+.hub-features .feat{min-width:0}
+.hub-features .feat h3,.hub-features .feat p{overflow-wrap:anywhere}
